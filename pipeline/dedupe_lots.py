@@ -23,6 +23,19 @@ KEEP_PREFIX = ('sais', 'saist', 'lot')
 # pinned, so Siracusa->Catania on a Sunday fell from 3 runs to 2 (tests/unit/direct-fallback.test.js).
 # lot2-140 was held back for a day and is back since its stops were pinned (geocode-overrides.json).
 HELD_BACK = {}
+
+# Older routes the town/operator match pairs with a lot sheet that is a different, longer line;
+# superseding them would delete real service (checked by hand 2026-11-26: trip counts, end towns,
+# Sundays). The end-town test that would catch these is too noisy here: place() reads street and
+# square names (PIAZZA DUOMO, C.SO UMBERTO TERMINAL BUS) as towns.
+KEEP_OLD = {
+    'ast-prov-di-ct-orari-p25': 'Mirabella-Catania (23 trips, Sundays) vs Mineo-Palagonia-Catania (8, no Sundays)',
+    'ast-prov-di-rg-orari-664': 'Modica town route (18 trips) vs Ragusa-Modica-Ispica-Pachino (7)',
+    'ast-prov-di-rg-orari-664x': 'Pozzallo-Ragusa (15) vs Ragusa-Pachino (7); Pozzallo is not on the lot line',
+    'ast-prov-di-rg-orari-679': 'Santa Croce Camerina-Modica; Santa Croce is not on Ragusa-Pachino',
+    'ast-prov-di-sr-orari-p15': 'Buccheri-Siracusa (22 trips) vs Siracusa-Palazzolo-Vizzini-Caltagirone (2)',
+    'scionti-scionti-orari-p5': 'Catania-Priolo industrial zone (6 trips) vs Catania-Augusta (3)',
+}
 STOPWORDS = {'SRL', 'SPA', 'SNC', 'SAS', 'S', 'R', 'L', 'P', 'A', 'C', 'E', 'DI', 'AUTOLINEE', 'AUTOSERVIZI',
              'AUTOTRASPORTI', 'TRASPORTI', 'VIAGGI', 'SERVIZI', 'TURISTICI', 'FLLI', 'F', 'LLI', 'CONSORZIO', 'LOTTO'}
 
@@ -85,7 +98,7 @@ def main():
                     key=len, reverse=True)
     old = {k: r for k, r in routes.items() if not k.startswith(KEEP_PREFIX) and r.get('directions')}
     lot_info = {k: (towns_of(r)[0], op_words(r['operator']), timed(r)) for k, r in lots.items()}
-    superseded, lines = {}, []
+    superseded, lines, kept = {}, [], []
     for ok, r in sorted(old.items()):
         t_old, (a, b) = towns_of(r)
         if len(t_old) < 2 or not a or not b:
@@ -105,6 +118,10 @@ def main():
                     best = (score, lk, cov, share, same_op)
         if best:
             _, lk, cov, share, same_op = best
+            # a hand-checked false match (KEEP_OLD): the lot sheet is a different line
+            if ok in KEEP_OLD:
+                kept.append(f'| {ok} | {r["name"][:40]} | {lk} | {lots[lk]["name"][:40]} | {KEEP_OLD[ok]} |')
+                continue
             superseded[ok] = lk
             lines.append(f'| {ok} | {r["operator"]} | {r["name"][:40]} | {lk} | {lots[lk]["operator"]} | {cov:.0%} | {share:.0%} | {"yes" if same_op else "no"} |')
     # One name per agency: a lot operator that matches an older sheet's operator (an "Srl" or a
@@ -146,8 +163,12 @@ def main():
         fh.write(f'{len(superseded)} of {len(old)} older routes (SAIS untouched). emit_gtfs.py skips them.\n\n')
         fh.write('| old route | old operator | name | lot route | lot operator | town cover | (town,time) shared | same operator |\n|---|---|---|---|---|---|---|---|\n')
         fh.write('\n'.join(lines) + '\n')
+        if kept:
+            fh.write('\n## Matched on towns but kept (a different line: the end towns differ)\n\n')
+            fh.write('| old route | name | lot route | lot name | old ends | lot ends |\n|---|---|---|---|---|---|\n')
+            fh.write('\n'.join(kept) + '\n')
     print(f'dedupe: {len(credit)} unnamed lot sheets credited to their running operator')
-    print(f'dedupe: {len(superseded)} older routes superseded by lot routes (report {os.path.relpath(REPORT, ROOT)})')
+    print(f'dedupe: {len(superseded)} older routes superseded by lot routes, {len(kept)} matched but kept (report {os.path.relpath(REPORT, ROOT)})')
 
 
 if __name__ == '__main__':
