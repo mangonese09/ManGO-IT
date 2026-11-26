@@ -985,6 +985,9 @@ async function runSearch() {
         el('button', { class: 'btn btn-ghost btn-small', text: 'Try again', onclick: () => runSearch() }),
       ]));
     }
+    // 1.22.3 (audit 2026-11-25, P1): the live region stayed on "Finding routes" after a failure,
+    // so a screen reader heard nothing. Say what the screen says.
+    announceResults(ok ? resultsSummary() : [...results.querySelectorAll('.empty-state p')].map((p) => p.textContent).join(' ') || 'No routes found');
   }
 }
 

@@ -879,7 +879,10 @@ body { font-size: 1rem; }
 .map-chip .chip-hub-glyph img { width: 12px; height: 12px; object-fit: contain; }
 /* dimming means "family switched off" — the search chip is an action, not a
    toggle, so it always renders at the enabled look (full opacity + mango ring) */
-.map-chip:not(.on):not(.map-search-btn) { opacity: 0.5; }
+/* 1.22.3 (audit 2026-11-25, P1): "off" was opacity .5 on the whole chip, 2.93:1 text in light. The
+   label stays full strength; off shows as a grey faded icon, on as a mango tint + border (aria-pressed too). */
+.map-chip:not(.on):not(.map-search-btn) .mode-img-sm, .map-chip:not(.on):not(.map-search-btn) .chip-hub-glyph { opacity: 0.45; filter: grayscale(1); }
+.map-chip.on:not(.map-search-btn) { background-image: linear-gradient(rgba(240, 165, 0, 0.22), rgba(240, 165, 0, 0.22)); }
 /* hub-board chip for a mode with no departures: greyed out and inert */
 .map-chip.chip-none:not(.on) { opacity: 0.3; cursor: default; }
 .map-chip.chip-none .mode-img-sm { filter: grayscale(1); }
