@@ -38,7 +38,11 @@ test('Siracusa→Catania festivo services surface on a Sunday', () => {
   // only the app was still serving it. Recovering the run means fixing the
   // geocode (the interpolate override is not producing a sane coordinate), not
   // loosening the gate — tracked in reports/gated-trips.md.
-  assert.ok(results.some((r) => r.dep === '16:00'), 'the 16:00 festivo run is missing');
+  // 2026-11-26: the Region's 2026 Lot 2 sheet (orario_b2d178879e.pdf p59, route lot2-140) replaces the
+  // 2025 Interbus Portopalo-Siracusa-Catania timetable this fixture was frozen from. Its FESTIVA runs
+  // leave the Siracusa terminal at 08:00 and 17:00 (the 2025 sheet had 16:00 and 18:00).
+  assert.ok(results.some((r) => r.dep === '08:00'), 'the 08:00 festivo run is missing');
+  assert.ok(results.some((r) => r.dep === '17:00'), 'the 17:00 festivo run is missing');
   assert.ok(results.every((r) => r.operator === 'Interbus'), 'unexpected operator in fixture corridor');
 });
 

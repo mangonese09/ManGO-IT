@@ -214,9 +214,9 @@
   "note": "route-context recovery (was 98km from route)"
  },
  "S.STEFANO Q.": {
-  "lat": 38.0154435,
-  "lon": 14.3490272,
-  "note": "route-context recovery (was 92km from route)"
+  "lat": 37.6245,
+  "lon": 13.4895,
+  "note": "2026-11-26 route-context review: Santo Stefano Quisquina (AG), on the Prizzi-Bivona road; route-context had put it 100 km away in the Nebrodi"
  },
  "P.ZZA DUOMO": {
   "lat": 37.5670858,
@@ -573,14 +573,12 @@
   "note": "route-context recovery (was 104km from route)"
  },
  "S.S.189": {
-  "lat": 38.0113303,
-  "lon": 14.5991486,
-  "note": "route-context recovery (was 94km from route)"
+  "interpolate": true,
+  "note": "2026-11-26 route-context review: a point somewhere on SS189 (Palermo-Agrigento); route-context had put it on the Nebrodi (110 km off). Interpolated between neighbours instead"
  },
  "S.S. 189": {
-  "lat": 38.0113303,
-  "lon": 14.5991486,
-  "note": "route-context recovery (was 94km from route)"
+  "interpolate": true,
+  "note": "2026-11-26 route-context review: a point somewhere on SS189 (Palermo-Agrigento); route-context had put it on the Nebrodi (110 km off). Interpolated between neighbours instead"
  },
  "PIAZZA MODICA": {
   "lat": 38.1288365,
@@ -999,9 +997,9 @@
   "note": "route-context recovery (was 91km from route)"
  },
  "VILLABATE": {
-  "lat": 37.2686823,
-  "lon": 13.5923172,
-  "note": "route-context recovery (was 71km from route)"
+  "lat": 38.077,
+  "lon": 13.4444,
+  "note": "2026-11-26 route-context review: Villabate (PA); route-context had put it near Agrigento"
  },
  "VIA CALANDRINO, 12": {
   "lat": 37.9722295,
@@ -1231,5 +1229,55 @@
   "lat": 36.8283,
   "lon": 14.5249,
   "note": "2026-11-26: the town fallback put Santa Croce Camerina (RG) on Agrigento P.le Rosselli; piazza Quasimodo, Santa Croce Camerina"
+ },
+ "C.SO UMBERTO/TERMINAL BUS (SIRACUSA P.)": {
+  "lat": 37.0706,
+  "lon": 15.2851,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Siracusa bus terminal, Corso Umberto (departure row); was km-interpolated 16 km off"
+ },
+ "C.SO UMBERTO/TERMINAL BUS (SIRACUSA A.)": {
+  "lat": 37.0706,
+  "lon": 15.2851,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Siracusa bus terminal, Corso Umberto (arrival row); was km-interpolated 21 km off"
+ },
+ "C.SO UMBERTO/TERMINAL BUS (CATANIA)": {
+  "lat": 37.5072,
+  "lon": 15.099,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: the sheet's Catania end: the bus terminal by Catania Centrale (via D'Amico / via Archimede); the Corso Umberto prefix is the Siracusa row spilling over"
+ },
+ "VIA ARCHIMEDE": {
+  "lat": 37.5072,
+  "lon": 15.099,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Catania bus terminal, via Archimede (first stop from Catania)"
+ },
+ "VIA NAZIONALE, 189 (CASSIBILE)": {
+  "lat": 36.9763,
+  "lon": 15.1977,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Cassibile, via Nazionale; was km-interpolated 21 km off"
+ },
+ "VIA UNITÀ (PACHINO)": {
+  "lat": 36.7152,
+  "lon": 15.0914,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Pachino; was km-interpolated 13 km north toward Noto (17 trips speed-gated)"
+ },
+ "VIA CALLERI, 15 (MARZAMEMI)": {
+  "lat": 36.7369,
+  "lon": 15.1173,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Marzamemi; was interpolated onto Pachino centre"
+ },
+ "VIA P.PE DI PIEMONTE (NOTO)": {
+  "lat": 36.8907,
+  "lon": 15.0697,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Noto, via Principe di Piemonte (bus stop by the public gardens); was km-interpolated onto the Noto-Pachino road"
+ },
+ "VIA TARANTO (PACHINO)": {
+  "lat": 36.7128,
+  "lon": 15.0938,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Pachino, via Taranto; the geocoder matched via Taranto in Palermo (220 km off), which made km vetting drop every stop after Noto"
+ },
+ "P.ZZA VITT. VENETO/P.ZZA TRIESTE (AVOLA)": {
+  "lat": 36.9093,
+  "lon": 15.1376,
+  "note": "2026-11-26 lot2-140 (p59) re-parse: Avola, piazza Vittorio Veneto / piazza Trieste; had no geocode"
  }
 }

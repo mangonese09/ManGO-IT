@@ -73,7 +73,8 @@ def geocode_name(name):
             # geocoded neighbours (localities Nominatim doesn't know, e.g.
             # FALLICA on the Tumino S. Croce Camerina sheets)
             return None
-        return {'lat': o['lat'], 'lon': o['lon'], 'precision': 'override'}
+        # pinned: a hand-placed stop km vetting may never drop (2026-11-26)
+        return {'lat': o['lat'], 'lon': o['lon'], 'precision': 'override', 'pinned': True}
     if key in cache:
         return cache[key]
     town, detail = split_stop(name)
@@ -215,13 +216,19 @@ def km_vet(names, coords, kms, mins=None):
             if lim is None:
                 continue
             over = hav_km(out[i], out[j]) - lim
+            if out[i].get('pinned') and out[j].get('pinned'):
+                continue  # two hand pins: the sheet's minutes are what is wrong
             if over > 0 and (worst is None or over > worst[0]):
                 worst = (over, i, j)
         if not worst:
             break
         _, i, j = worst
         ri, rj = rank.get(out[i].get('precision'), 0), rank.get(out[j].get('precision'), 0)
-        if ri != rj:
+        # 2026-11-26: a pin never loses. lot2-140's representative minutes run backwards (trips start
+        # at different stops), which made Noto -> Pachino look 8 minutes long and dropped the Pachino pin
+        if out[i].get('pinned') or out[j].get('pinned'):
+            out[j if out[i].get('pinned') else i] = None
+        elif ri != rj:
             out[i if ri < rj else j] = None
         else:  # same trust: drop the one that also disagrees with its other neighbour
             p = placed.index(i)
@@ -269,7 +276,7 @@ def main():
             for n, c in zip(names, coords):
                 key = re.sub(r'\s+', ' ', n.upper().strip())
                 if key not in stops_out or (c and stops_out[key] is None):
-                    stops_out[key] = c
+                    stops_out[key] = {k: v for k, v in c.items() if k != 'pinned'} if c else c
         json.dump(cache, open(CACHE_F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     resolved = {k: v for k, v in stops_out.items() if v}
     missing = [k for k, v in stops_out.items() if not v]

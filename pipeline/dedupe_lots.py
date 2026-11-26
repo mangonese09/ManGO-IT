@@ -21,7 +21,8 @@ KEEP_PREFIX = ('sais', 'saist', 'lot')
 # route they would replace keeps running). 2026-11-26: lot2-140 (Portopalo-Pachino-Siracusa-Catania,
 # p59) puts its Siracusa terminal rows 16-21 km off and loses 39 trips to the speed gate once they are
 # pinned, so Siracusa->Catania on a Sunday fell from 3 runs to 2 (tests/unit/direct-fallback.test.js).
-HELD_BACK = {'lot2-140': 'Siracusa terminal rows misparsed (p59); interbus-ppl-ct keeps running'}
+# lot2-140 was held back for a day and is back since its stops were pinned (geocode-overrides.json).
+HELD_BACK = {}
 STOPWORDS = {'SRL', 'SPA', 'SNC', 'SAS', 'S', 'R', 'L', 'P', 'A', 'C', 'E', 'DI', 'AUTOLINEE', 'AUTOSERVIZI',
              'AUTOTRASPORTI', 'TRASPORTI', 'VIAGGI', 'SERVIZI', 'TURISTICI', 'FLLI', 'F', 'LLI', 'CONSORZIO', 'LOTTO'}
 
