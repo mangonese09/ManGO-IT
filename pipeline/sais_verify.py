@@ -13,7 +13,8 @@ from datetime import date
 
 ROOT = os.path.dirname(__file__)
 BASE = 'https://api.saisautolinee.it'
-UA = 'ManGO-IT/0.5.0 (+https://it.mangonese.dev; miconsig@gmail.com)'
+# contact: the site; an address only when MANGOIT_CONTACT is set (as geocode.py)
+UA = 'ManGO-IT/0.5.0 (+https://it.mangonese.dev' + ('; ' + os.environ['MANGOIT_CONTACT'] if os.environ.get('MANGOIT_CONTACT') else '') + ')'
 ZIP = os.path.join(ROOT, 'dist', 'sicily-coaches.gtfs.zip')
 
 # lineId -> route code, chosen across lots + an urban pool; probe dates are

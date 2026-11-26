@@ -25,7 +25,8 @@ from audit_csa import Network
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CACHE_DIR = os.path.join(ROOT, 'docs', 'audit', 'matrix-cache')
 OUT = os.path.join(ROOT, 'docs', 'audit', 'matrix-results.json')
-UA = 'ManGO-IT/0.6 audit (+https://it.mangonese.dev; miconsig@gmail.com)'
+# contact: the site; an address only when MANGOIT_CONTACT is set (as geocode.py)
+UA = 'ManGO-IT/0.6 audit (+https://it.mangonese.dev' + ('; ' + os.environ['MANGOIT_CONTACT'] if os.environ.get('MANGOIT_CONTACT') else '') + ')'
 TRANSITOUS = 'https://api.transitous.org/api/v3/plan'
 
 # (lat, lon) query points: terminal / station areas

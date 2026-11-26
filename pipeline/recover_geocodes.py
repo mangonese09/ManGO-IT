@@ -18,7 +18,8 @@ ROOT = os.path.dirname(__file__)
 ROUTES = os.path.join(ROOT, 'data', 'routes')
 OVERRIDES_F = os.path.join(ROOT, 'geocode-overrides.json')
 
-UA = 'ManGO-IT-gtfs-pipeline/0.2 (personal project; miconsig@gmail.com)'
+# contact: the site; an address only when MANGOIT_CONTACT is set (as geocode.py)
+UA = 'ManGO-IT-gtfs-pipeline/0.2 (+https://it.mangonese.dev' + ('; ' + os.environ['MANGOIT_CONTACT'] if os.environ.get('MANGOIT_CONTACT') else '') + ')'
 SUSPECT_KM = 40
 ACCEPT_KM = 40
 
