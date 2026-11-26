@@ -82,11 +82,15 @@ def apply_renames(route):
         return route
     def fix(name):
         return m.get(re.sub(r'\s+', ' ', name.upper().strip()), name)
-    for d in route['directions']:
-        d['stops'] = [fix(s) for s in d['stops']]
+    # '_by_row': {direction index: {row index: name}} for a sheet where one spelling names two
+    # different stops (lot2-140: 'CATANIA' is both the airport and via Archimede; 2026-11-26)
+    by_row = m.get('_by_row') or {}
+    for di, d in enumerate(route['directions']):
+        rows = {int(k): v for k, v in (by_row.get(str(di)) or {}).items()}
+        d['stops'] = [rows.get(i) or fix(s) for i, s in enumerate(d['stops'])]
         for t in d['trips']:
             for s in t['stops']:
-                s['stop'] = fix(s['stop'])
+                s['stop'] = rows.get(s.get('idx')) or fix(s['stop'])
     return route
 
 

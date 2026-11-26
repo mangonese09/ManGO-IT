@@ -10,7 +10,7 @@
 import collections, json, math, os, re
 
 from gates import is_junk_stop, speed_violation, span_violation, route_local_hols
-from stopnorm import canon_key, display_score, sig_tokens, polish_display, MERGE_M
+from stopnorm import canon_key, display_score, sig_tokens, polish_display, MERGE_M, apply_renames
 
 ROOT = os.path.dirname(__file__)
 
@@ -46,8 +46,15 @@ def main():
     canon_registry = {}
     trips = []
     dropped = {'junk-collapsed': 0, 'speed': 0, 'span': 0, 'short': 0}
+    # 2026-11-26: read routes the way emit_gtfs.py does. This used to skip neither the routes the
+    # 2026 lot sheets replace (lots-superseded.json) nor the per-route stop renames, so the app
+    # served 326 trips the feed had dropped (stale timetables next to their replacements).
+    sup_path = os.path.join(ROOT, 'data', 'lots-superseded.json')
+    superseded = json.load(open(sup_path, encoding='utf-8')) if os.path.exists(sup_path) else {}
     for f in sorted(os.listdir(os.path.join(ROOT, 'data', 'routes'))):
-        r = json.load(open(os.path.join(ROOT, 'data', 'routes', f), encoding='utf-8'))
+        r = apply_renames(json.load(open(os.path.join(ROOT, 'data', 'routes', f), encoding='utf-8')))
+        if r.get('route_id') in superseded:
+            continue
         for d in r['directions']:
             for t in d['trips']:
                 if not t['valid']: continue
