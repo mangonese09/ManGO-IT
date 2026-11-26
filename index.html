@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://mangonese.dev">
   <link rel="preconnect" href="https://mangonese.dev" crossorigin>
   <link rel="stylesheet" href="https://mangonese.dev/shared/mangonese.css">
-  <link rel="stylesheet" href="/css/styles.css?v=1.22.1">
+  <link rel="stylesheet" href="/css/styles.css?v=1.22.2">
 </head>
 <body>
   <header class="app-header">
@@ -36,8 +36,9 @@
   <main>
     <!-- ── HOME ── -->
     <section id="view-home">
-      <div class="search-box card">
-        <button id="search-summary" class="search-summary" aria-label="Edit search" hidden></button>
+      <!-- 1.22.2: the first paint is the idle "Plan a trip" bar search.js draws, not the open form -->
+      <div class="search-box card collapsed idle">
+        <button id="search-summary" class="search-summary" aria-label="Plan a trip" aria-expanded="false"><span class="ss-lens"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.6" y1="15.6" x2="21" y2="21"/></svg></span><span class="ss-text"><span class="ss-route">Plan a trip</span><span class="ss-when muted">Trains, buses and coaches across Sicily</span></span></button>
         <div class="endpoint-stack">
           <div class="endpoint-row">
             <input id="from-input" type="text" placeholder="From" aria-label="From" autocomplete="off" enterkeyhint="search">
@@ -229,6 +230,6 @@
       });
     }
   </script>
-  <script type="module" src="/js/app.js?v=1.22.1"></script>
+  <script type="module" src="/js/app.js?v=1.22.2"></script>
 </body>
 </html>

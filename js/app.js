@@ -3,7 +3,7 @@ import { initSearch } from './search.js';
 import { initBoard, setBoardVisible } from './board.js';
 import { renderSaved } from './saved.js';
 // the map module (Leaflet glue, 70 KB) loads the first time the Map tab opens
-import { initSettings } from './settings.js';
+import { initSettings, startUpdateChecks, onSettingsShown } from './settings.js';
 import { initSync } from './sync.js';
 import { closeSheet, anySheetOpen, consumeSheetPop } from './ui.js';
 import { pruneCache, getPref, setPref } from './store.js';
@@ -35,6 +35,7 @@ function setView(view, fromHistory = false) {
   }
   viewScroll[current] = window.scrollY;
   current = view;
+  if (view === 'settings') onSettingsShown();
   // survive a page reload on the same tab
   setPref('view', view);
   for (const v of VIEWS) {
@@ -116,17 +117,8 @@ function boot() {
   // so disarm that (swReloaded is a global var there) and ask instead. The inline script stays
   // byte-identical: the enforced CSP pins its hash.
   window.swReloaded = true;
-  if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
-    navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (document.querySelector('.update-bar')) return;
-      const bar = document.createElement('div');
-      bar.className = 'update-bar'; bar.setAttribute('role', 'status');
-      const msg = document.createElement('span'); msg.textContent = 'ManGO:IT was updated';
-      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn btn-primary btn-small'; btn.textContent = 'Reload';
-      btn.addEventListener('click', () => location.reload());
-      bar.append(msg, btn); document.body.appendChild(bar);
-    });
-  }
+  // 2026-11-25 shared update standard: settings.js checks version.json and offers the update in a toast
+  startUpdateChecks();
   // offline: one strip under the header, and a toast when the connection is back
   const strip = document.getElementById('offline-strip');
   const paintOffline = () => { if (strip) strip.hidden = navigator.onLine !== false; };

@@ -130,9 +130,8 @@ export function initSettings() {
     try { importBackup(obj); location.reload(); } catch { toast('Could not restore that backup', 'warn'); }
   });
 
-  document.getElementById('check-updates')?.addEventListener('click', checkForUpdates);
-  const ver = document.getElementById('current-version');
-  if (ver) ver.textContent = `v${APP_VERSION}`;
+  document.getElementById('check-updates')?.addEventListener('click', () => { if (upd.phase === 'ready') installUpdate(); else checkForUpdates(); });
+  paintUpdateRow();
   document.getElementById('data-info')?.addEventListener('click', openDataSheet);
   wireAccount();
   document.getElementById('about-open')?.addEventListener('click', openAboutSheet);
@@ -328,29 +327,81 @@ function openAboutSheet() {
   openSheet(body, { title: 'About' });
 }
 
+// ── UPDATES ── the shared standard (user 2026-11-25), identical in all seven apps: a quiet check
+// ~3 s after launch and on return (at most every 30 min); a newer version is offered once per
+// session in a toast; opening Settings checks; nothing ever reloads on its own.
+const upd = { phase: 'idle', version: null, at: 0 };
+function verNewer(a, b) {
+  const pa = String(a).split('.'), pb = String(b).split('.');
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) { const d = (parseInt(pa[i], 10) || 0) - (parseInt(pb[i], 10) || 0); if (d) return d > 0; }
+  return false;
+}
+function paintUpdateRow() {
+  const btn = document.getElementById('check-updates'), sub = document.getElementById('update-sub'), ver = document.getElementById('current-version');
+  if (ver) ver.textContent = APP_VERSION;
+  if (!btn || !sub) return;
+  const ready = upd.phase === 'ready' || upd.phase === 'updating';
+  sub.textContent = { checking: 'Checking…', latest: 'You’re on the latest version', offline: 'You’re offline',
+    error: 'Couldn’t check. Try again.', ready: `Version ${upd.version} is ready`, updating: `Version ${upd.version} is ready` }[upd.phase] || '';
+  sub.classList.toggle('upd-ready', ready);
+  btn.classList.toggle('upd-ready', ready);
+  btn.textContent = upd.phase === 'updating' ? 'Updating…' : ready ? 'Update' : upd.phase === 'checking' ? 'Checking…' : 'Check for updates';
+  btn.disabled = upd.phase === 'checking' || upd.phase === 'updating';
+}
+function setUpd(phase, version) { upd.phase = phase; if (version !== undefined) upd.version = version; paintUpdateRow(); }
 async function checkForUpdates() {
-  const btn = document.getElementById('check-updates');
-  if (btn.disabled) return;
-  btn.disabled = true;
-  setTimeout(() => { btn.disabled = false; }, 2500);
+  if (upd.phase === 'checking' || upd.phase === 'updating') return;
+  upd.at = Date.now();
+  if (navigator.onLine === false) { setUpd('offline'); return; }
+  setUpd('checking');
   try {
     const res = await fetch(`/version.json?t=${Date.now()}`, { cache: 'no-store' });
-    const { version } = await res.json();
-    if (version === APP_VERSION) { const sub = document.getElementById('update-sub'); if (sub) sub.textContent = 'You’re on the latest version'; toast(`Up to date (v${APP_VERSION})`, 'info'); return; }
-    toast(`Updating to v${version}…`, 'info');
-    const reg = await navigator.serviceWorker?.getRegistration();
-    if (!reg) { location.reload(); return; }
-    // Reload the moment the NEW worker takes control — that's when the fresh
-    // assets are actually in place. The old code reloaded on a blind 800ms
-    // timer that often fired mid-install, so the reload was served from the OLD
-    // cache and nothing changed. A generous fallback covers a stuck install.
-    let done = false;
-    const finish = () => { if (done) return; done = true; location.reload(); };
-    navigator.serviceWorker.addEventListener('controllerchange', finish);
-    await reg.update();
-    if (reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' }); // activate an already-installed worker
-    setTimeout(finish, 10000);
-  } catch {
-    toast('Could not check for updates', 'warn');
-  }
+    if (!res.ok) throw new Error('http ' + res.status);
+    const j = await res.json();
+    const v = j && j.version ? String(j.version) : null;
+    if (v && verNewer(v, APP_VERSION)) { setUpd('ready', v); offerUpdate(); } else setUpd('latest', null);
+  } catch { setUpd(navigator.onLine === false ? 'offline' : 'error'); }
+}
+// never over an open sheet, or on Settings (whose row already says it)
+const updBusy = () => document.body.classList.contains('sheet-open') || location.hash === '#settings' || document.visibilityState !== 'visible';
+function offerUpdate() {
+  const v = upd.version;
+  if (upd.phase !== 'ready' || !v) return;
+  try { if (sessionStorage.getItem('mangoit.updOffered') === v) return; } catch { /* storage blocked */ }
+  if (updBusy()) { setTimeout(offerUpdate, 60000); return; }
+  try { sessionStorage.setItem('mangoit.updOffered', v); } catch { /* storage blocked */ }
+  toast(`ManGO:IT ${v} is ready`, 'info', 10000, { action: { label: 'Update', fn: installUpdate } });
+}
+// the new worker takes over and the page reloads; if that has not happened in 6 s, drop every
+// worker and cache and load fresh
+async function installUpdate() {
+  if (upd.phase === 'updating') return;
+  if (navigator.onLine === false) { toast('You’re offline. Connect, then try again.', 'warn'); return; }
+  setUpd('updating');
+  let done = false;
+  const soft = () => { if (done) return; done = true; location.reload(); };
+  const hard = async () => {
+    if (done) return; done = true;
+    try { const regs = await navigator.serviceWorker.getRegistrations(); await Promise.all(regs.map((r) => r.unregister())); } catch { /* none */ }
+    try { const ks = await caches.keys(); await Promise.all(ks.map((k) => caches.delete(k))); } catch { /* none */ }
+    location.replace('/?_=' + Date.now());
+  };
+  if (!('serviceWorker' in navigator)) { soft(); return; }
+  navigator.serviceWorker.addEventListener('controllerchange', soft);
+  setTimeout(hard, 6000);
+  try {
+    const reg = await navigator.serviceWorker.getRegistration();
+    if (!reg) { hard(); return; }
+    await reg.update().catch(() => {});
+    const w = reg.waiting || reg.installing; if (w) w.postMessage({ type: 'SKIP_WAITING' });
+  } catch { hard(); }
+}
+export function startUpdateChecks() {
+  setTimeout(checkForUpdates, 3000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - upd.at > 30 * 60e3) checkForUpdates(); });
+}
+// Settings opened: paint the row, and check when the last check is over a minute old
+export function onSettingsShown() {
+  paintUpdateRow();
+  if (upd.phase !== 'ready' && Date.now() - upd.at > 60000) checkForUpdates();
 }

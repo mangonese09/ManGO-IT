@@ -1661,3 +1661,10 @@ h1.logo { margin: 0; font-size: 1.125rem; font-weight: 700; line-height: 1.2; }
 button.badge::after { content: ""; position: absolute; inset: -11px -4px; }
 /* large text: the destination wraps instead of collapsing to "102 → …" */
 .sched-row .sl-main, .sched-row .sched-dest { min-width: 0; overflow-wrap: anywhere; }
+
+/* the shared update row and toast action (2026-11-25): one 44 px button, outline or mango */
+#check-updates { min-height: 44px; }
+#check-updates.upd-ready { background: var(--mango, #f0a500); border-color: var(--mango, #f0a500); color: var(--on-mango); }
+.setting-sub.upd-ready { color: var(--mango-ink); }
+.toast.has-action { display: flex; align-items: center; gap: 12px; padding-right: 6px; }
+.toast-action { min-height: 36px; padding: 0 12px; border: 0; border-radius: 999px; background: none; color: var(--mango-ink); font: 600 0.875rem var(--font-sans, inherit); cursor: pointer; }
