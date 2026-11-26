@@ -1,4 +1,9 @@
 {
+ "12": {
+  "lat": 37.569123,
+  "lon": 14.2697374,
+  "note": "route-context recovery (was 80km from route)"
+ },
  "BORGATA S. MICHELE": {
   "lat": 37.3656,
   "lon": 13.6292,
@@ -18,11 +23,6 @@
   "lat": 37.3114,
   "lon": 13.5872,
   "note": "audit 2026-08-01: Piazzale Rosselli Agrigento (same pin as 'Agrigento (P.le Rosselli)')"
- },
- "12": {
-  "lat": 37.569123,
-  "lon": 14.2697374,
-  "note": "route-context recovery (was 80km from route)"
  },
  "(PIAZZA MUNICIPIO)": {
   "lat": 37.2745695,
@@ -269,9 +269,9 @@
   "note": "validate city-gate: was 107km off; station square"
  },
  "MARSALA": {
-  "lat": 37.3123419,
-  "lon": 13.5729419,
-  "note": "route-context recovery (was 80km from route)"
+  "lat": 37.79861,
+  "lon": 12.43556,
+  "note": "2026-11-26 re-score P0: route-context recovery had put Marsala on Agrigento P.le Rosselli (114 km off), so Palermo-Marsala coaches answered Palermo -> Agrigento. Marsala bus terminal at the FS station, same pin as MARSALA (VIA A. FAZIO - STAZIONE FS)"
  },
  "S.S. 114": {
   "lat": 37.5076646,
@@ -1226,5 +1226,10 @@
   "lat": 37.7415,
   "lon": 15.1861,
   "note": "research 2026-11-25: Santa Maria la Strada, suburb of Giarre (Nominatim \"Santa Maria la Strada, Giarre\"); the bare name matched a place near Siracusa, 65 km off"
+ },
+ "SANTA CROCE C. (P.ZA QUASIMODO)": {
+  "lat": 36.8283,
+  "lon": 14.5249,
+  "note": "2026-11-26: the town fallback put Santa Croce Camerina (RG) on Agrigento P.le Rosselli; piazza Quasimodo, Santa Croce Camerina"
  }
 }

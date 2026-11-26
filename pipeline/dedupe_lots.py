@@ -17,6 +17,11 @@ ROUTES = os.path.join(ROOT, 'data', 'routes')
 OUT = os.path.join(ROOT, 'data', 'lots-superseded.json')
 REPORT = os.path.join(ROOT, 'data', 'reports', 'lots-dedupe.md')
 KEEP_PREFIX = ('sais', 'saist', 'lot')
+# Lot sheets whose parse is not trusted yet: they supersede nothing and are not shipped (the older
+# route they would replace keeps running). 2026-11-26: lot2-140 (Portopalo-Pachino-Siracusa-Catania,
+# p59) puts its Siracusa terminal rows 16-21 km off and loses 39 trips to the speed gate once they are
+# pinned, so Siracusa->Catania on a Sunday fell from 3 runs to 2 (tests/unit/direct-fallback.test.js).
+HELD_BACK = {'lot2-140': 'Siracusa terminal rows misparsed (p59); interbus-ppl-ct keeps running'}
 STOPWORDS = {'SRL', 'SPA', 'SNC', 'SAS', 'S', 'R', 'L', 'P', 'A', 'C', 'E', 'DI', 'AUTOLINEE', 'AUTOSERVIZI',
              'AUTOTRASPORTI', 'TRASPORTI', 'VIAGGI', 'SERVIZI', 'TURISTICI', 'FLLI', 'F', 'LLI', 'CONSORZIO', 'LOTTO'}
 
@@ -74,7 +79,7 @@ def main():
         if f.endswith('.json'):
             r = json.load(open(os.path.join(ROUTES, f), encoding='utf-8'))
             routes[r['route_id']] = r
-    lots = {k: r for k, r in routes.items() if k.startswith('lot')}
+    lots = {k: r for k, r in routes.items() if k.startswith('lot') and k not in HELD_BACK}
     GAZ[:] = sorted({town(s) for r in lots.values() for d in r['directions'] for s in d['stops'] if len(town(s)) >= 3},
                     key=len, reverse=True)
     old = {k: r for k, r in routes.items() if not k.startswith(KEEP_PREFIX) and r.get('directions')}
@@ -132,6 +137,8 @@ def main():
         r = lots[lk]
         r['operator'] = op
         json.dump(r, open(os.path.join(ROUTES, f'{lk}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for lk, why in HELD_BACK.items():   # emit_gtfs.py skips every key here, so a held-back sheet ships nothing
+        superseded[lk] = 'held back: ' + why
     json.dump(dict(sorted(superseded.items())), open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(REPORT, 'w', encoding='utf-8') as fh:
         fh.write('# Older routes superseded by the 2026 lot sheets\n\n')
