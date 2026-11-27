@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://mangonese.dev">
   <link rel="preconnect" href="https://mangonese.dev" crossorigin>
   <link rel="stylesheet" href="https://mangonese.dev/shared/mangonese.css">
-  <link rel="stylesheet" href="/css/styles.css?v=1.24.0">
+  <link rel="stylesheet" href="/css/styles.css?v=1.25.0">
 </head>
 <body>
   <header class="app-header">
@@ -153,59 +153,56 @@
         </div>
       </section>
 
-      <h3 class="settings-group">Preferences</h3>
-      <div class="card settings-card">
-        <button id="map-style-row" class="setting-row setting-link" aria-haspopup="dialog">
-          <span>Map style</span>
-          <span class="setting-value"><span id="map-style-value"></span><span class="setting-chevron" aria-hidden="true">›</span></span>
+      <!-- 1.25.0 (user 2026-11-27, mockup PKKwo7kCKejiv3y1xrFqQj): Android-style Settings —
+           groups of rounded tiles, a coloured circle icon each, the current value as the subtitle -->
+      <div class="st-grp" role="group" aria-label="Preferences">
+        <button id="map-style-row" class="setting-row setting-link st-tile" aria-haspopup="dialog">
+          <span class="st-dot st-dot--mango" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span>
+          <span class="st-txt"><span class="st-t">Map style</span><span class="st-s" id="map-style-value"></span></span>
         </button>
-        <div class="setting-sep"></div>
-        <button id="span-row" class="setting-row setting-link" aria-haspopup="dialog">
-          <span>Search results</span>
-          <span class="setting-value"><span id="span-value"></span><span class="setting-chevron" aria-hidden="true">›</span></span>
+        <button id="span-row" class="setting-row setting-link st-tile" aria-haspopup="dialog">
+          <span class="st-dot st-dot--mango" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
+          <span class="st-txt"><span class="st-t">Search results</span><span class="st-s" id="span-value"></span></span>
         </button>
-        <div class="setting-sep"></div>
-        <button id="data-info" class="setting-row setting-link" aria-haspopup="dialog">
-          <span>Data &amp; schedules</span>
-          <span class="setting-chevron" aria-hidden="true">›</span>
+        <button id="data-info" class="setting-row setting-link st-tile" aria-haspopup="dialog">
+          <span class="st-dot st-dot--teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
+          <span class="st-txt"><span class="st-t">Data &amp; schedules</span><span class="st-s">Where the timetables come from</span></span>
         </button>
       </div>
 
-      <h3 class="settings-group">App</h3>
-      <div class="card settings-card">
-        <button id="theme-row" class="setting-row setting-link" aria-haspopup="dialog">
-          <span>Theme</span>
-          <span class="setting-value"><span id="theme-value"></span><span class="setting-chevron" aria-hidden="true">›</span></span>
+      <div class="st-grp" role="group" aria-label="App">
+        <button id="theme-row" class="setting-row setting-link st-tile" aria-haspopup="dialog">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></span>
+          <span class="st-txt"><span class="st-t">Theme</span><span class="st-s" id="theme-value"></span></span>
         </button>
-        <div class="setting-sep"></div>
-        <div class="setting-row">
-          <span>ManGO:IT <span id="current-version"></span><span class="setting-sub" id="update-sub"></span></span>
-          <button id="check-updates" class="acct-btn" type="button">Check for updates</button>
+        <div class="setting-row st-tile st-static">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span>
+          <span class="st-txt"><span class="st-t">App updates</span><span class="st-s">ManGO:IT <span id="current-version"></span> · <span id="update-sub">Not checked yet</span></span></span>
+          <button id="check-updates" class="acct-btn st-pill" type="button">Check</button>
         </div>
-        <div class="setting-sep"></div>
-        <button id="about-open" class="setting-row setting-link" aria-haspopup="dialog">
-          <span>About ManGO:IT</span>
-          <span class="setting-chevron" aria-hidden="true">›</span>
+        <button id="about-open" class="setting-row setting-link st-tile" aria-haspopup="dialog">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg></span>
+          <span class="st-txt"><span class="st-t">About ManGO:IT</span><span class="st-s">Version, sources, privacy</span></span>
         </button>
       </div>
 
-      <h3 class="settings-group">Data</h3>
-      <div class="card settings-card">
-        <button id="backup-data" class="setting-row setting-link">
-          <span>Back up my data</span>
+      <div class="st-grp" role="group" aria-label="Data">
+        <button id="backup-data" class="setting-row setting-link st-tile">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
+          <span class="st-txt"><span class="st-t">Back up my data</span><span class="st-s">Save your places, stops and lines to a file</span></span>
         </button>
-        <div class="setting-sep"></div>
-        <button id="restore-data" class="setting-row setting-link">
-          <span>Restore from backup</span>
+        <button id="restore-data" class="setting-row setting-link st-tile">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg></span>
+          <span class="st-txt"><span class="st-t">Restore from backup</span><span class="st-s">Load a backup file</span></span>
         </button>
         <input id="restore-file" type="file" accept="application/json,.json" class="when-native" aria-hidden="true" tabindex="-1">
-        <div class="setting-sep"></div>
-        <button id="clear-cache" class="setting-row setting-link">
-          <span>Clear cached schedules</span>
+        <button id="clear-cache" class="setting-row setting-link st-tile">
+          <span class="st-dot st-dot--grey" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></span>
+          <span class="st-txt"><span class="st-t">Clear cached schedules</span><span class="st-s">They download again when needed</span></span>
         </button>
-        <div class="setting-sep"></div>
-        <button id="erase-all" class="setting-row setting-link setting-danger">
-          <span>Erase all data<span class="setting-sub" id="erase-sub">On this phone</span></span>
+        <button id="erase-all" class="setting-row setting-link setting-danger st-tile">
+          <span class="st-dot st-dot--danger" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 9l6 6M15 9l-6 6"/></svg></span>
+          <span class="st-txt"><span class="st-t">Erase all data</span><span class="st-s" id="erase-sub">On this phone</span></span>
         </button>
       </div>
     </section>
@@ -240,6 +237,6 @@
       });
     }
   </script>
-  <script type="module" src="/js/app.js?v=1.24.0"></script>
+  <script type="module" src="/js/app.js?v=1.25.0"></script>
 </body>
 </html>
