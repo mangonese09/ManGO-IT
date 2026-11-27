@@ -20,7 +20,7 @@ for (const vp of ['/var/www/mangoit/version.json', path.join(__dirname, '..', 'v
 
 const TRANSITOUS = 'https://api.transitous.org';
 const VT = 'http://www.viaggiatreno.it/infomobilita/resteasy/viaggiatreno';
-const UA = `ManGO-IT/${APP_VERSION} (+https://it.mangonese.dev; miconsig@gmail.com)`;
+const UA = `ManGO-IT/${APP_VERSION} (+https://it.mangonese.dev)`;
 
 // per-day upstream request counter (Transitous asks consumers to know their volume)
 const dayCounts = {};
@@ -45,6 +45,32 @@ try {
 try {
   coachTrips = JSON.parse(fs.readFileSync(path.join(__dirname, 'coach-trips.json'), 'utf8'));
 } catch { /* not generated yet */ }
+
+// ── STATION FIXES ── Trenitalia ships some Sicilian stations 250 m–2 km from the
+// platforms (Giampilieri sits on Ponte Schiavo, Alì Terme in the sea). station-fixes.json
+// holds the OSM/RFI positions keyed by Transitous stopId (see docs/sicily-transit-reference.md
+// §6). Data file, so new corrections ship without a proxy upload. Display/search/map only:
+// Transitous still routes walking legs from its own point.
+let stationFixes = {};
+try {
+  stationFixes = JSON.parse(fs.readFileSync(path.join(__dirname, 'station-fixes.json'), 'utf8')).stops || {};
+} catch { /* optional */ }
+function fixPos(o, id = o && o.stopId) {
+  const f = id && stationFixes[id];
+  if (f) { o.lat = f.lat; o.lon = f.lon; }
+  return o;
+}
+// A bbox query is answered on Transitous's (wrong) points: drop a corrected station that
+// only matched because of its old point, add one whose real point is inside the box.
+function fixBox(list, minLat, minLon, maxLat, maxLon) {
+  const inBox = (s) => s.lat >= minLat && s.lat <= maxLat && s.lon >= minLon && s.lon <= maxLon;
+  const out = list.map((s) => fixPos({ ...s })).filter((s) => !stationFixes[s.stopId] || inBox(s));
+  const have = new Set(out.map((s) => s.stopId));
+  for (const [stopId, f] of Object.entries(stationFixes)) {
+    if (!have.has(stopId) && inBox(f)) out.push({ stopId, name: f.name, lat: f.lat, lon: f.lon, modes: ['REGIONAL_RAIL'] });
+  }
+  return out;
+}
 
 // #5 Tidy line labels at the data layer so EVERY consumer (direct rows, coach
 // board, map trace) serves clean names — not just the map legend. Strips the
@@ -724,6 +750,7 @@ function romeNowString(now = new Date()) {
 // ── SLIMMERS ── (the user is on foreign roaming; send only what the UI uses)
 function slimPlace(p) {
   if (!p) return null;
+  p = fixPos({ ...p });
   return {
     name: p.name, stopId: p.stopId || null, lat: p.lat, lon: p.lon,
     arrival: p.arrival || null, departure: p.departure || null,
@@ -1160,7 +1187,7 @@ function outOfCoverage(lat, lon) {
 async function transitStopsInRadius(lat, lon, r) {
   const dLat = r / 111320, dLon = r / (111320 * Math.cos((lat * Math.PI) / 180));
   const { data } = await upstream(`${TRANSITOUS}/api/v1/map/stops?min=${lat - dLat},${lon - dLon}&max=${lat + dLat},${lon + dLon}`);
-  return (data || []).filter((s) => !outOfCoverage(s.lat, s.lon)).map((s) => ({
+  return fixBox((data || []).filter((s) => !outOfCoverage(s.lat, s.lon)), lat - dLat, lon - dLon, lat + dLat, lon + dLon).map((s) => ({
     stopId: s.stopId, name: s.name, lat: s.lat, lon: s.lon,
     modes: s.modes || [], dist: Math.round(haversineM(lat, lon, s.lat, s.lon)),
   }));
@@ -1199,7 +1226,7 @@ async function tripShape(tripId) {
   const { data } = await upstream(`${TRANSITOUS}/api/v1/trip?tripId=${encodeURIComponent(tripId)}`);
   const leg = ((data && data.legs) || []).find((l) => l.mode !== 'WALK');
   if (!leg) throw httpError(404, 'no transit leg on this trip');
-  const pts = [leg.from, ...(leg.intermediateStops || []), leg.to].filter((p) => p && isFinite(p.lat) && isFinite(p.lon));
+  const pts = [leg.from, ...(leg.intermediateStops || []), leg.to].filter((p) => p && isFinite(p.lat) && isFinite(p.lon)).map((p) => fixPos({ ...p }));
   const shape = {
     name: leg.routeShortName || leg.displayName || '', mode: leg.mode,
     operator: leg.agencyName || null, headsign: leg.headsign || '',
@@ -1433,6 +1460,7 @@ const routes = {
         const town = areas.find((a) => a.adminLevel === 8)?.name
           || areas.find((a) => a.default)?.name || null;
         const province = areas.find((a) => a.adminLevel === 6)?.name || null;
+        fixPos(r = { ...r }, r.type === 'STOP' ? r.id : null);
         return {
           type: r.type, name: r.name, id: r.id, lat: r.lat, lon: r.lon,
           modes: r.modes || [], category: r.category || null,
@@ -1575,7 +1603,7 @@ const routes = {
     if (hit) return hit;
     const url = `${TRANSITOUS}/api/v1/map/stops?min=${lat - dLat},${lon - dLon}&max=${lat + dLat},${lon + dLon}`;
     const { data } = await upstream(url);
-    const out = (data || []).map((s) => ({
+    const out = fixBox(data || [], lat - dLat, lon - dLon, lat + dLat, lon + dLon).map((s) => ({
       name: s.name, stopId: s.stopId, parentId: s.parentId || null,
       lat: s.lat, lon: s.lon, modes: s.modes || [],
       dist: Math.round(haversineM(lat, lon, s.lat, s.lon)),
@@ -1726,13 +1754,14 @@ const routes = {
         if (!leg) continue;
         const stops = [leg.from, ...(leg.intermediateStops || []), leg.to]
           .filter((p) => p && isFinite(p.lat) && isFinite(p.lon))
+          .map((p) => fixPos({ ...p }))
           .map((p) => ({ name: p.name, lat: p.lat, lon: p.lon }));
         if (stops.length >= 2) routes.push({ name: t.route, mode: t.mode, stops });
       } catch { /* skip a trip that won't resolve */ }
     }
     // Road-snap bus lines only — trains/trams don't follow the road network.
     await Promise.all(routes.map(async (rt) => { if (isRoadMode(rt.mode)) rt.path = await snapToRoads(rt.stops); }));
-    const o = data.stopTimes?.[0]?.place;
+    const o = data.stopTimes?.[0]?.place && fixPos({ ...data.stopTimes[0].place });
     const out = { origin: o ? { name: o.name, lat: o.lat, lon: o.lon } : null, routes };
     cacheSet(key, out, 10 * 60 * 1000);
     return out;

@@ -104,12 +104,21 @@ Trapani Birgi, Comiso — pinned in `geocode-overrides.json`.
 
 ## 6. Open items
 
-- **Trenitalia station offsets** (Trenitalia GTFS via Transitous): Alì Terme 1.3 km (the
-  Trenitalia point looks to be offshore), Mascali 1.06 km, Nizza di Sicilia 690 m
-  (a new Nizza–Alì station is under construction on OSM), Torregrotta / Spadafora /
-  Carruba / Mili Marina 550–630 m, Acireale, Palermo Aeroporto, Palermo Giachery,
-  Piraineto, Lascari, Imperatore Federico 320–420 m. Fix options: a station-correction
-  table in `server/proxy.js` (display + walking), or report to Trenitalia / Transitous.
+- **Trenitalia station offsets — corrected 2026-11-27** in `server/station-fixes.json`,
+  applied by `server/proxy.js` (`fixPos` / `fixBox`: stop lists, map, search, trip shapes,
+  line traces). Method: OSM `railway=station|halt` matched by **`uic_ref` = "83" +
+  Trenitalia's stop code** (161 of 181 match exactly), cross-checked with Wikidata P625
+  (all within 175 m). 20 stations over 250 m off: Giampilieri 2.0 km (sat on Ponte
+  Schiavo), Contesse / Tremestieri 1.4 km (each on its neighbour), Alì Terme 1.3 km
+  (offshore), Nizza 1.2 km, Mascali 1.06 km, Palermo De Gasperi 1.0 km (shipped on Palermo
+  Francia's exact point), Caltagirone 784 m, Torregrotta / Spadafora / Carruba / Mili
+  Marina 550–630 m, Acireale, Palermo Aeroporto / Imperatore Federico / Fiera / Giachery,
+  Piraineto, Lascari, Carini Torre Ciachea 285–420 m. Independent agreement: ATM's
+  "Giampilieri Staz. FFSS" bus stop 33 m from the fix (2 km from Trenitalia's), likewise
+  Caltagirone 87 m, Acireale 40 m, Lascari 100 m. 100–250 m offsets are left alone: that is
+  platform-centre vs station-node noise. Limits: Transitous still routes walking legs from its
+  own point. Google Maps was not used — its terms forbid storing geocoded positions.
+  Upstream report to Trenitalia/Transitous still worth sending.
 - **`data/reports/townguard.md` "For review"** (~120 rows): stops outside their named
   town that no rule may move — districts with no OSM node (Matarocco, Scifazzo, Case
   Floridia, Botteghelle), beaches and campsites (Terrasini, Castellammare), and a few

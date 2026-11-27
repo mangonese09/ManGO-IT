@@ -1,0 +1,145 @@
+{
+ "_about": "Station position corrections for Transitous stops, applied by server/proxy.js (display, map, search, trip shapes). Keyed by Transitous stopId. Source: OpenStreetMap railway=station/halt matched by RFI uic_ref (83 + Trenitalia code), cross-checked with Wikidata P625 (all within 175 m). Only offsets > 250 m. Built 2026-11-27 from pipeline/data checks; re-run before editing.",
+ "stops": {
+  "it-trenitalia_12003": {
+   "name": "Mili Marina",
+   "lat": 38.124367,
+   "lon": 15.518101,
+   "offM": 550,
+   "src": "OSM node/7526450831 (uic_ref 8312003), Wikidata Q16609427"
+  },
+  "it-trenitalia_12018": {
+   "name": "Lascari",
+   "lat": 38.0101,
+   "lon": 13.925094,
+   "offM": 331,
+   "src": "OSM node/9062977729, Wikidata Q28670488"
+  },
+  "it-trenitalia_12048": {
+   "name": "Spadafora",
+   "lat": 38.219478,
+   "lon": 15.383607,
+   "offM": 622,
+   "src": "OSM node/7237356065, Wikidata Q22324837"
+  },
+  "it-trenitalia_12061": {
+   "name": "Torregrotta",
+   "lat": 38.206695,
+   "lon": 15.35157,
+   "offM": 627,
+   "src": "OSM node/7237356039 (uic_ref 8312061), Wikidata Q3971157"
+  },
+  "it-trenitalia_12065": {
+   "name": "Palermo De Gasperi",
+   "lat": 38.147678,
+   "lon": 13.328882,
+   "offM": 1008,
+   "src": "OSM node (Palermo De Gasperi), Wikidata Q54932959; Trenitalia ships it on Palermo Francia's exact point"
+  },
+  "it-trenitalia_12125": {
+   "name": "Piraineto",
+   "lat": 38.171815,
+   "lon": 13.141645,
+   "offM": 336,
+   "src": "OSM node/9063306504 (uic_ref 8312125), Wikidata Q3970499"
+  },
+  "it-trenitalia_12133": {
+   "name": "Palermo Aeroporto",
+   "lat": 38.187305,
+   "lon": 13.105834,
+   "offM": 399,
+   "src": "OSM node/9063329632 (uic_ref 8312133), Wikidata Q3970622"
+  },
+  "it-trenitalia_12136": {
+   "name": "Palermo Imperatore Federico",
+   "lat": 38.145207,
+   "lon": 13.349234,
+   "offM": 380,
+   "src": "OSM node/1746597335 (uic_ref 8312136), Wikidata Q3969588"
+  },
+  "it-trenitalia_12137": {
+   "name": "Palermo Fiera",
+   "lat": 38.141048,
+   "lon": 13.353622,
+   "offM": 354,
+   "src": "OSM node/1746597333 (uic_ref 8312137), Wikidata Q3969600"
+  },
+  "it-trenitalia_12138": {
+   "name": "Palermo Giachery",
+   "lat": 38.135315,
+   "lon": 13.358071,
+   "offM": 338,
+   "src": "OSM node/12152993489 (uic_ref 8312138), Wikidata Q3969725"
+  },
+  "it-trenitalia_12270": {
+   "name": "Caltagirone",
+   "lat": 37.228886,
+   "lon": 14.528035,
+   "offM": 784,
+   "src": "OSM node/946233973 (uic_ref 8312270), Wikidata Q3969162"
+  },
+  "it-trenitalia_12303": {
+   "name": "Tremestieri",
+   "lat": 38.138063,
+   "lon": 15.526931,
+   "offM": 1396,
+   "src": "OSM node/3028789480 (uic_ref 8312303), Wikidata Q16609990"
+  },
+  "it-trenitalia_12308": {
+   "name": "Giampilieri",
+   "lat": 38.063905,
+   "lon": 15.47978,
+   "offM": 2037,
+   "src": "OSM node/3625908049 (uic_ref 8312308), Wikidata Q16609257"
+  },
+  "it-trenitalia_12310": {
+   "name": "Alì Terme",
+   "lat": 38.005194,
+   "lon": 15.423519,
+   "offM": 1297,
+   "src": "OSM node/7526450839 (uic_ref 8312310), Wikidata Q3968868"
+  },
+  "it-trenitalia_12311": {
+   "name": "Nizza di Sicilia",
+   "lat": 37.986168,
+   "lon": 15.404283,
+   "offM": 1244,
+   "src": "OSM node/7526450840 (uic_ref 8312311), Wikidata Q18590155"
+  },
+  "it-trenitalia_12323": {
+   "name": "Mascali",
+   "lat": 37.755104,
+   "lon": 15.190133,
+   "offM": 1057,
+   "src": "OSM node/7526450849 (uic_ref 8312323), Wikidata Q3970059"
+  },
+  "it-trenitalia_12326": {
+   "name": "Carruba",
+   "lat": 37.6888,
+   "lon": 15.191487,
+   "offM": 620,
+   "src": "OSM node/1956455745 (uic_ref 8312326), Wikidata Q18420506"
+  },
+  "it-trenitalia_12328": {
+   "name": "Acireale",
+   "lat": 37.595706,
+   "lon": 15.161757,
+   "offM": 423,
+   "src": "OSM node/5324492776 (uic_ref 8312328), Wikidata Q3968813"
+  },
+  "it-trenitalia_12355": {
+   "name": "Contesse",
+   "lat": 38.150128,
+   "lon": 15.535172,
+   "offM": 1400,
+   "src": "OSM node/7526450829 (uic_ref 8312355), Wikidata Q16609084"
+  },
+  "it-trenitalia_12799": {
+   "name": "Carini Torre Ciachea",
+   "lat": 38.163498,
+   "lon": 13.218192,
+   "offM": 285,
+   "src": "OSM node/9063329689 (uic_ref 8312799), Wikidata Q3969227"
+  }
+ }
+}
