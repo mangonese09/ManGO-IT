@@ -1718,3 +1718,7 @@ body.settings-page #view-settings { animation: settingsUp .22s ease-out; }
 #view-settings .st-pill { flex: none; min-width: 96px; min-height: 40px; border-radius: 40px; padding: 0 16px; }
 #view-settings #update-sub.upd-ready { color: var(--mango-ink); }
 #view-settings .acct-card { border-radius: 20px; margin-bottom: 16px; }
+
+/* user 2026-11-27: the update tile is one short line, "<version> · Up to date" */
+#view-settings .upd-st:not(:empty)::before { content: " · "; }
+#view-settings .st-pill { min-width: 120px; }   /* fits "Checking…" so the pill never changes width mid-check */

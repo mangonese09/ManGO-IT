@@ -341,8 +341,8 @@ function paintUpdateRow() {
   if (ver) ver.textContent = APP_VERSION;
   if (!btn || !sub) return;
   const ready = upd.phase === 'ready' || upd.phase === 'updating';
-  sub.textContent = { checking: 'Checking…', latest: 'You’re on the latest version', offline: 'You’re offline',
-    error: 'Couldn’t check. Try again.', ready: `Version ${upd.version} is ready`, updating: `Version ${upd.version} is ready` }[upd.phase] || '';
+  sub.textContent = { checking: 'Checking…', latest: 'Up to date', offline: 'Offline',
+    error: 'Couldn’t check', ready: `Version ${upd.version} is ready`, updating: `Version ${upd.version} is ready` }[upd.phase] || '';
   sub.classList.toggle('upd-ready', ready);
   btn.classList.toggle('upd-ready', ready);
   btn.textContent = upd.phase === 'updating' ? 'Updating…' : ready ? 'Update' : upd.phase === 'checking' ? 'Checking…' : 'Check';
