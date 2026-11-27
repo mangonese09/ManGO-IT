@@ -45,6 +45,7 @@ function setView(view, fromHistory = false) {
     if (v === view) nb.setAttribute('aria-current', 'page'); else nb.removeAttribute('aria-current');
   }
   setBoardVisible(view === 'home');
+  document.body.classList.toggle('settings-page', view === 'settings');   // 1.23.0: full page, no header/nav
   // pull-to-refresh (and its Android overscroll stretch) only on Home
   document.body.classList.toggle('no-ptr', view !== 'home');
   if (view === 'saved') renderSaved();
@@ -112,6 +113,12 @@ function boot() {
     // the gear toggles: tapping it on Settings goes back to where you were
     document.getElementById(`nav-${v}`).addEventListener('click', () => { if (v === 'settings' && current === 'settings') history.back(); else setView(v); });
   }
+  // 1.23.0: Settings' X goes back to the tab it opened from; the logo goes Home from anywhere
+  document.getElementById('settings-close').addEventListener('click', () => { if (current === 'settings') history.back(); });
+  document.getElementById('logo-home').addEventListener('click', (e) => {
+    e.preventDefault();
+    if (current === 'home') scrollTo({ top: 0, behavior: 'smooth' }); else setView('home');
+  });
   // 1.20.0: never reload under someone mid-search. The inline script in index.html reloads on a
   // new service worker so a torn shell can repair itself; once the app has booted it is healthy,
   // so disarm that (swReloaded is a global var there) and ask instead. The inline script stays

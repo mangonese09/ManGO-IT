@@ -1671,3 +1671,19 @@ button.badge::after { content: ""; position: absolute; inset: -11px -4px; }
 .setting-sub.upd-ready { color: var(--mango-ink); }
 .toast.has-action { display: flex; align-items: center; gap: 12px; padding-right: 6px; }
 .toast-action { min-height: 36px; padding: 0 12px; border: 0; border-radius: 999px; background: none; color: var(--mango-ink); font: 600 0.875rem var(--font-sans, inherit); cursor: pointer; }
+
+/* 1.23.0 (user 2026-11-27): Settings is a full page with a close X in every Mangonese app;
+   the logo is a Home button */
+body.settings-page .app-header, body.settings-page .bottom-nav, body.settings-page .offline-strip { display: none; }
+body.settings-page main { padding-top: env(safe-area-inset-top); }
+body.settings-page #view-settings { animation: settingsUp .22s ease-out; }
+@keyframes settingsUp { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { body.settings-page #view-settings { animation: none; } }
+.settings-page-head { position: sticky; top: env(safe-area-inset-top); z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 8px 0; background: var(--bg-primary, #141414); }
+.settings-page-head h2 { margin: 0; }
+.settings-x { width: 44px; height: 44px; margin-right: -8px; display: grid; place-items: center; border: 0; border-radius: 999px;
+  background: none; color: var(--text-primary, #f2f2f2); cursor: pointer; }
+.settings-x:focus-visible, .logo-home:focus-visible { outline: 2px solid var(--focus-ring, #f0a500); outline-offset: 2px; }
+.logo-home { display: inline-flex; align-items: center; gap: inherit; min-height: 44px; padding: 0; margin: 0; border: 0; background: none;
+  color: inherit; font: inherit; cursor: pointer; text-decoration: none; }

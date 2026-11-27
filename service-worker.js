@@ -1,12 +1,12 @@
 // ── SERVICE WORKER ──
 // App shell cache-first; /api/* never cached here (js/api.js owns API caching
 // with staleness stamps). Bump CACHE on every deploy.
-const CACHE = 'mangoit-v1223';
+const CACHE = 'mangoit-v1230';
 const SHELL = [
   '/',
   '/index.html',
-  '/css/styles.css?v=1.22.3',
-  '/js/app.js?v=1.22.3',
+  '/css/styles.css?v=1.23.0',
+  '/js/app.js?v=1.23.0',
   '/js/api.js',
   '/js/gsi-return.js',
   '/js/board.js',
