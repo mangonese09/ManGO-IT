@@ -1,0 +1,33 @@
+{
+ "_comment": "Main coach terminals, pinned to the OpenStreetMap amenity=bus_station they are (fetched 2026-11-26, (c) OpenStreetMap contributors, ODbL). Each sheet spells a terminal its own way ('CATANIA (VIA D'AMICO/ARCHIMEDE)', 'TERMINAL BUS (CATANIA)', 'CATANIA (TERMINAL BUS-VIA ARCHIMEDE)' ...) and the geocoder put most of them on the city's centre point, a kilometre off. A stop name matching a pattern (case-insensitive regex over the normalized name) takes the pin. Exact entries in geocode-overrides.json still win.",
+ "hubs": [
+  {"name": "Catania, Terminal Bus (Via D'Amico / Archimede)", "lat": 37.508, "lon": 15.09814,
+   "patterns": ["^CATANIA\\b.*(D.AMICO|ARCHIMEDE|TERMINAL|AUTOSTAZIONE)", "^TERMINAL BUS \\(CATANIA\\)$", "^CATANIA TERMINAL BUS"]},
+  {"name": "Palermo, Via Paolo Balsamo bus station", "lat": 38.11034, "lon": 13.36873,
+   "patterns": ["^PALERMO\\b.*\\bBALSAMO\\b"]},
+  {"name": "Palermo, Terminal Bus Stazione Centrale (Via Fazello)", "lat": 38.1083, "lon": 13.36735,
+   "patterns": ["^PALERMO\\b.*\\bFAZELLO\\b"]},
+  {"name": "Palermo, Autostazione Piazza Cairoli", "lat": 38.10808, "lon": 13.36942,
+   "patterns": ["^PALERMO\\b.*\\bCAIROLI\\b"]},
+  {"name": "Taormina, Terminal Interbus / Etna (Via Pirandello)", "lat": 37.8528, "lon": 15.29405,
+   "patterns": ["TAORMINA\\b.*PIRANDEL"]},
+  {"name": "Agrigento, piazzale Rosselli bus station", "lat": 37.31173, "lon": 13.58681,
+   "patterns": ["^AGRIGENTO\\b.*ROSSELLI"]},
+  {"name": "Enna Alta, Terminal (Viale Diaz)", "lat": 37.568, "lon": 14.26922,
+   "patterns": ["^ENNA\\b.*(TERMINAL|AUTOSTAZIONE|VIALE DIAZ|V\\.LE DIAZ)"]},
+  {"name": "Gela, Stazione Autobus", "lat": 37.07196, "lon": 14.25924,
+   "patterns": ["^GELA\\b.*(AUTOSTAZIONE|STAZIONE AUTOBUS|TERMINAL)"]},
+  {"name": "Caltagirone, Autostazione", "lat": 37.23017, "lon": 14.52825,
+   "patterns": ["^CALTAGIRONE\\b.*AUTOSTAZIONE"]},
+  {"name": "Noto, Terminal Bus", "lat": 36.88884, "lon": 15.07525,
+   "patterns": ["^NOTO\\b.*(TERMINAL|AUTOSTAZIONE)"]},
+  {"name": "Ragusa, Autostazione", "lat": 36.92065, "lon": 14.72497,
+   "patterns": ["^RAGUSA\\b.*AUTOSTAZIONE"]},
+  {"name": "Alcamo, Autostazione", "lat": 37.97878, "lon": 12.96683,
+   "patterns": ["^ALCAMO\\b.*AUTOSTAZIONE"]},
+  {"name": "Sciacca, bus station Via Lioni", "lat": 37.51906, "lon": 13.07858,
+   "patterns": ["^SCIACCA\\b.*(LIONI|AUTOSTAZIONE|TERMINAL)"]},
+  {"name": "Trapani, Autostazione (Piazza Ciaccio Montalto)", "lat": 38.01621, "lon": 12.51923,
+   "patterns": ["^TRAPANI\\b.*(AUTOSTAZIONE|CIACCIO)"]}
+ ]
+}

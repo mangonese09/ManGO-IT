@@ -7,6 +7,7 @@ import json, os, re, time, math, urllib.request, urllib.parse
 from statistics import median
 
 from stopnorm import apply_renames
+import townguard
 
 ROOT = os.path.dirname(__file__)
 ROUTES = os.path.join(ROOT, 'data', 'routes')
@@ -20,6 +21,10 @@ SICILY = dict(latMin=36.5, latMax=38.9, lonMin=11.9, lonMax=15.8)
 
 cache = json.load(open(CACHE_F, encoding='utf-8')) if os.path.exists(CACHE_F) else {}
 overrides = json.load(open(OVERRIDES_F, encoding='utf-8')) if os.path.exists(OVERRIDES_F) else {}
+# main coach terminals by name pattern -> their OSM bus station (hub-pins.json, 2026-11-26)
+_HUB_F = os.path.join(ROOT, 'hub-pins.json')
+HUBS = [(re.compile(p, re.I), h) for h in (json.load(open(_HUB_F, encoding='utf-8'))['hubs'] if os.path.exists(_HUB_F) else [])
+        for p in h['patterns']]
 
 
 def nominatim(q):
@@ -75,6 +80,9 @@ def geocode_name(name):
             return None
         # pinned: a hand-placed stop km vetting may never drop (2026-11-26)
         return {'lat': o['lat'], 'lon': o['lon'], 'precision': 'override', 'pinned': True}
+    for rx, hub in HUBS:
+        if rx.search(key):
+            return {'lat': hub['lat'], 'lon': hub['lon'], 'precision': 'override', 'pinned': True}
     if key in cache:
         return cache[key]
     town, detail = split_stop(name)
@@ -103,6 +111,27 @@ def km_of(kms):
         try: return float(k.replace(',', '.'))
         except ValueError: pass
     return None
+
+
+def sanitize_kms(kms):
+    """A lot sheet's km column must run one way along the route. Rows that step back (lot1-371-p2:
+    0, 14.7, 19.2, 25.2, 0, 0, 0, 0, 103 - Palermo's rows printed 0) are unknown, not 'km 0': read
+    literally, vetting dropped the street geocodes and interpolation stacked Palermo on Segesta."""
+    if not kms:
+        return kms
+    vals = [k for k in kms if k is not None]
+    if len(vals) < 2:
+        return kms
+    up = vals[-1] >= vals[0]
+    out, best = [], None
+    for k in kms:
+        if k is None:
+            out.append(None)
+        elif best is None or (k >= best if up else k <= best):
+            out.append(k); best = k
+        else:
+            out.append(None)
+    return out
 
 
 def rep_minutes(d):
@@ -135,7 +164,46 @@ def rep_minutes(d):
             seen = [(i, total - v) for i, v in seen]
         for i, v in seen:
             per_idx.setdefault(i, []).append(v)
-    return [median(per_idx[i]) if i in per_idx else None for i in range(len(d['stops']))]
+    out = [median(per_idx[i]) if i in per_idx else None for i in range(len(d['stops']))]
+    known = [v for v in out if v is not None]
+    if all(a <= b for a, b in zip(known, known[1:])):
+        return out
+    # 2026-11-26: medians that step back mean the runs start at different stops (lot2-151 Enna -
+    # Catania - Taormina: Agira "40", Regalbuto "0"), and elapsed-from-first-stop no longer lines
+    # up. Rebuild from each run's stop-to-stop minutes instead, median per step, then accumulate.
+    return _rep_minutes_by_step(d)
+
+
+def _rep_minutes_by_step(d):
+    n = len(d['stops'])
+    steps = {}
+    for t in d.get('trips', []):
+        seen = []
+        for s in t.get('stops', []):
+            m = re.split(r'[.:]', s.get('arr') or '')
+            if len(m) < 2 or not m[0].isdigit() or not m[1].isdigit():
+                continue
+            seen.append((s['idx'], int(m[0]) * 60 + int(m[1])))
+        seen.sort()
+        for (i1, t1), (i2, t2) in zip(seen, seen[1:]):
+            if i2 == i1:
+                continue
+            dur = abs(t2 - t1)
+            if dur > 720:
+                dur = 1440 - dur   # across midnight
+            per = dur / (i2 - i1)
+            for k in range(i1, i2):
+                steps.setdefault(k, []).append((i2 - i1, per))
+    # a run that times both ends of a step beats one that skips across it and spreads its minutes
+    med = {k: median([p for span, p in v if span == min(sp for sp, _ in v)]) for k, v in steps.items()}
+    if not med:
+        return [None] * n
+    fill = sum(med.values()) / len(med)
+    out, acc = [0.0], 0.0
+    for k in range(n - 1):
+        acc += med.get(k, fill)
+        out.append(acc)
+    return out
 
 
 def interpolate(missing_idx, coords, kms, mins=None):
@@ -237,6 +305,177 @@ def km_vet(names, coords, kms, mins=None):
     return out
 
 
+def nominatim_near(q, lat, lon, half=0.06):
+    """Street search boxed around a town node (~6 km): the town guard's way to place
+    'P.zza Politeama' in Palermo rather than wherever else a Politeama exists."""
+    key = f'NEAR|{q.upper()}|{lat:.2f}|{lon:.2f}'
+    if key in cache:
+        return cache[key]
+    url = 'https://nominatim.openstreetmap.org/search?' + urllib.parse.urlencode({
+        'q': q, 'format': 'json', 'limit': 1, 'countrycodes': 'it', 'bounded': 1,
+        'viewbox': f'{lon - half},{lat + half},{lon + half},{lat - half}'})
+    time.sleep(1.1)
+    hit = None
+    try:
+        rows = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30).read())
+        if rows:
+            hit = [float(rows[0]['lat']), float(rows[0]['lon'])]
+    except Exception as e:
+        print('  nominatim error:', e)
+        return None   # not cached: a network blip must not become a permanent miss
+    cache[key] = hit
+    return hit
+
+
+STREET_WORD = re.compile(r'\b(via|viale|v\.le|corso|c\.so|piazza|p\.zza|p\.za|p\.le|piazzale|largo|lungomare)\b|^\s*[vc]\.\s*\w', re.I)
+STATION_WORD = re.compile(r'\b(f\.?\s*s\.?\s*s?\.?|ff\.?\s*ss\.?|staz(ione)?\.?|terminal|autostazione|capolinea|municipio|centro|ospedale|ospedali|presidio|stadio|universit[aà]|scuola|scuole|liceo|istituto|cimitero|chiesa|duomo|cattedrale|santuario|municipio|comune|piazza|porto)\b', re.I)
+EXPAND = [(r'\bp\.\s*zza\b|\bp\.za\b', 'Piazza'), (r'\bp\.le\b', 'Piazzale'), (r'\bc\.so\b', 'Corso'), (r'\bv\.le\b', 'Viale')]
+
+
+def street_queries(detail):
+    d = re.sub(r'\b(fermata|capolinea|capoliea)\b.*$', '', detail.strip('() .-'), flags=re.I)
+    d = re.sub(r'^v\.\s*', 'Via ', d, flags=re.I)
+    d = re.sub(r'^c\.\s*(?!so\b)', 'Corso ', d, flags=re.I)   # "C. Roma" = Corso Roma
+    d = re.sub(r'\bn\.\s*', '', d, flags=re.I)
+    short = re.split(r'\s*-\s*|\s+ang\.?\s+|/', d)[0].strip(' ,')
+    m = STREET_WORD.search(short)
+    qs = [short[m.start():] if m else None, short]
+    out = []
+    for q in qs:
+        if not q:
+            continue
+        for a, b in EXPAND:
+            q = re.sub(a, b, q, flags=re.I)
+        q = q.strip(' ,.-')
+        if len(q) >= 4 and q not in out:
+            out.append(q)
+    return out
+
+
+GUARD_LOG = []
+
+
+def guard_ok(name, c):
+    j = townguard.judge(name, c['lat'], c['lon'], split_stop)
+    return j is None or j['ok']
+
+
+def _detour(x, prev, nxt):
+    """Extra km a bus would drive to visit x between its neighbours."""
+    nb = [n for n in (prev, nxt) if n]
+    if not nb:
+        return 0
+    if len(nb) == 1:
+        return hav_km(x, nb[0])
+    return hav_km(prev, x) + hav_km(x, nxt) - hav_km(prev, nxt)
+
+
+def _fits(new, old, prev, nxt):
+    """prev/nxt: (coord, minutes apart or None). With the timetable's minutes the new place must be
+    reachable from each trusted neighbour (100 km/h + 3 km); without them it must not add detour."""
+    timed = [(nb, m) for nb, m in (x for x in (prev, nxt) if x) if nb and m is not None]
+    if timed:
+        return all(hav_km(new, nb) <= m / 60 * 100 + 3 for nb, m in timed)
+    p, n = (prev or (None, None))[0], (nxt or (None, None))[0]
+    return _detour(new, p, n) <= _detour(old, p, n) + 2
+
+
+def guard_fix(name, c, prev=None, nxt=None):
+    """Town guard (townguard.py): the coordinate to keep for this stop. A move is taken only when
+    it also fits the route: the bus must not detour further to reach the new place than the old."""
+    if not c:
+        return c
+    j = townguard.judge(name, c['lat'], c['lon'], split_stop)
+    if j is None:
+        return c
+    entry = {'name': name, 'precision': c.get('precision'), 'from': [round(c['lat'], 5), round(c['lon'], 5)],
+             'town': j['place']['n'][0], 'km': j['km']}
+    pinned = c.get('pinned') or c.get('precision') == 'override'
+    near = j['nearest']
+    # R1: a bare town geocode is the municipality's centroid; the town is its place node
+    r1 = (not pinned and c.get('precision') == 'town' and near and near['t'] in ('city', 'town', 'village')
+          and not j['hint'] and not j['outside']
+          and townguard.hav_km(c['lat'], c['lon'], near['lat'], near['lon']) > 0.5)
+    # R2: outside the named town by more than its radius, and the name points at one comune.
+    # A street match is the geocoder finding the sheet's own words, often a beach, campsite or
+    # contrada outside town ("TERRASINI (Città del Mare)"): moved only when clearly elsewhere.
+    lim0 = townguard.RADIUS_KM[j['place']['t']] * (townguard.OUTSIDE_X if j['outside'] else 1)
+    r2 = (not pinned and not j['ok'] and j['unique'] and not j['hint']
+          and (c.get('precision') != 'street' or j['km'] > max(2 * lim0, 6)))
+    if not (r1 or r2):
+        if not j['ok']:
+            GUARD_LOG.append(dict(entry, action='review (hand pin)' if pinned else 'review'))
+        return c
+    node = near if r1 else j['place']
+    lim = townguard.RADIUS_KM[node['t']]
+    new = None
+    for q in [q for q in (street_queries(j['detail']) if j['detail'] else []) if STREET_WORD.search(q) or len(q.split()) >= 2]:
+        hit = nominatim_near(f"{q}, {j['town']}", node['lat'], node['lon'])
+        if hit and townguard.hav_km(hit[0], hit[1], node['lat'], node['lon']) <= lim:
+            new = {'lat': hit[0], 'lon': hit[1], 'precision': 'street'}
+            break
+    if not new:
+        # a detail that is neither a street nor a station names a district OSM has no place node
+        # for ("MARSALA (Matarocco)", "ACIREALE (SCIFAZZO)"): the town centre is not it either
+        if j['detail'] and not STREET_WORD.search(j['detail']) and not STATION_WORD.search(j['detail']):
+            GUARD_LOG.append(dict(entry, action='review (names a district; needs a pin)'))
+            return c
+        new = {'lat': node['lat'], 'lon': node['lon'], 'precision': 'town'}
+    if not _fits(new, c, prev, nxt):
+        GUARD_LOG.append(dict(entry, action='review (the move would not fit the route)'))
+        return c
+    GUARD_LOG.append(dict(entry, action=('R1 town node' if r1 else 'R2 outside its town') +
+                          (' -> street' if new['precision'] == 'street' else ' -> town node'),
+                          to=[round(new['lat'], 5), round(new['lon'], 5)],
+                          moved_km=round(townguard.hav_km(c['lat'], c['lon'], new['lat'], new['lon']), 1)))
+    return new
+
+
+def guard_pass(names, coords, mins, which):
+    """Run guard_fix over the stops `which` selects. Route-fit neighbours are only stops that are
+    themselves trustworthy (not interpolated, inside their own named town), or a whole run of wrong
+    stops vouches for itself (Palermo's lot stops all sat on Segesta, 2026-11-26)."""
+    coords = list(coords)
+    trusted = [bool(c) and c.get('precision') != 'interpolated' and guard_ok(n, c) for n, c in zip(names, coords)]
+    for i, (n, c) in enumerate(zip(names, coords)):
+        if not which(c):
+            continue
+        kp = next((k for k in range(i - 1, -1, -1) if trusted[k]), None)
+        kn = next((k for k in range(i + 1, len(coords)) if trusted[k]), None)
+        gap = lambda k: abs(mins[i] - mins[k]) if k is not None and mins[i] is not None and mins[k] is not None else None
+        c2 = guard_fix(n, c, (coords[kp], gap(kp)) if kp is not None else None,
+                       (coords[kn], gap(kn)) if kn is not None else None)
+        if c2 is not c:
+            coords[i], trusted[i] = c2, True
+    return coords
+
+
+def write_guard_report(final):
+    # one line per stop, as it finally stands (a name on several routes is judged once per route)
+    K = lambda n: re.sub(r'\s+', ' ', n.upper().strip())
+    def stands(e):
+        f = final.get(K(e['name'])) or {}
+        pos = e.get('to') or e['from']
+        return abs(f.get('lat', 0) - pos[0]) < 1e-4 and abs(f.get('lon', 0) - pos[1]) < 1e-4
+    moved = [e for e in GUARD_LOG if 'to' in e and stands(e)]
+    review = [e for e in GUARD_LOG if 'to' not in e and stands(e)]
+    seen = set()
+    with open(os.path.join(ROOT, 'data', 'reports', 'townguard.md'), 'w', encoding='utf-8') as fh:
+        fh.write('# Town guard report\n\nGenerated by geocode.py (townguard.py). A stop must sit near the town its name '
+                 'mentions (OSM place nodes, data/osm-places.json).\n\n')
+        fh.write(f'## Moved ({len(moved)})\n\n| stop | was | km off | now | moved km | how |\n|---|---|---|---|---|---|\n')
+        for e in sorted(moved, key=lambda e: -e['km']):
+            if e['name'] in seen: continue
+            seen.add(e['name'])
+            fh.write(f"| {e['name']} | {e['precision']} | {e['km']} from {e['town']} | {e['to'][0]}, {e['to'][1]} | {e['moved_km']} | {e['action']} |\n")
+        fh.write(f'\n## For review ({len(review)}): outside the named town, not moved automatically\n\n| stop | placement | km from | coords | why not moved |\n|---|---|---|---|---|\n')
+        for e in sorted(review, key=lambda e: -e['km']):
+            if e['name'] in seen: continue
+            seen.add(e['name'])
+            fh.write(f"| {e['name']} | {e['precision']} | {e['km']} from {e['town']} | {e['from'][0]}, {e['from'][1]} | {e['action']} |\n")
+    print(f'town guard: {len({e["name"] for e in moved})} stops moved, {len({e["name"] for e in review})} for review -> data/reports/townguard.md')
+
+
 def main():
     stops_out = {}
     # Stops are shared by name across routes and the first placement wins. The older routes go
@@ -254,7 +493,7 @@ def main():
         for d in route['directions']:
             names = d['stops']
             # lot sheets (lots_parse.py) carry km per stop; the others don't, and
-            kms = d.get('kms') or [None] * len(names)
+            kms = sanitize_kms(d.get('kms')) or [None] * len(names)
             # where km is missing interpolate() falls back to
             # elapsed-time proportion from the trips, then index spacing
             mins = rep_minutes(d)
@@ -267,17 +506,23 @@ def main():
                 keyed = [re.sub(r'\s+', ' ', n.upper().strip()) for n in names]
                 coords = [dict(stops_out[k], precision='override') if stops_out.get(k) else c for k, c in zip(keyed, coords)]
                 coords = km_vet(names, coords, kms, mins)
+            # town guard, pass 1: before interpolation, so in-between stops hang off corrected anchors
+            coords = guard_pass(names, coords, mins, lambda c: c is not None)
             for i, (n, c) in enumerate(zip(names, coords)):
                 if c is None:
                     coords[i] = interpolate(i, coords, kms, mins)
             if d.get('kms'):
                 # a stop km vetting dropped and nothing could interpolate keeps its geocode
                 coords = [c if c is not None else town_fallback(n) for n, c in zip(names, coords)]
-            for n, c in zip(names, coords):
+            # pass 2: the stops interpolation (or the town fallback) just placed
+            coords = guard_pass(names, coords, mins, lambda c: c is not None and c.get('precision') in ('interpolated', 'town'))
+            for i, (n, c) in enumerate(zip(names, coords)):
                 key = re.sub(r'\s+', ' ', n.upper().strip())
                 if key not in stops_out or (c and stops_out[key] is None):
                     stops_out[key] = {k: v for k, v in c.items() if k != 'pinned'} if c else c
         json.dump(cache, open(CACHE_F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(cache, open(CACHE_F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    write_guard_report(stops_out)
     resolved = {k: v for k, v in stops_out.items() if v}
     missing = [k for k, v in stops_out.items() if not v]
     json.dump(resolved, open(os.path.join(ROOT, 'data', 'stop-coords.json'), 'w', encoding='utf-8'),

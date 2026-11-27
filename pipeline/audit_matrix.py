@@ -35,7 +35,7 @@ P = {
     'Agrigento': (37.311376, 13.587182),        # P.le Rosselli
     'Palermo': (38.1113, 13.3706),              # via Balsamo (coach terminals + Centrale)
     'Palermo Centrale': (38.1090, 13.3665),
-    'Catania': (37.502361, 15.087372),          # Terminal Bus via Archimede (Centrale adjacent)
+    'Catania': (37.508, 15.09814),              # Terminal Bus via Archimede (Centrale adjacent); OSM bus_station (was the city-centre node, 1.1 km off, until 2026-11-26)
     'Enna': (37.5668, 14.2807),                 # Terminal viale Diaz
     # NOTE: first run used (37.0316,15.2124) — a misgeocoded feed cluster in
     # open country 4 km SW of town; real C.so Umberto terminal below.
@@ -49,7 +49,7 @@ P = {
     'Messina Centrale': (38.1830, 15.5567),
     'Cattolica Eraclea': (37.4401, 13.3873),
     'Cefalu': (38.0377, 14.0231),               # stazione
-    'Taormina': (37.8512, 15.2830),
+    'Taormina': (37.8528, 15.29405),           # Terminal Interbus/Etna, Via Pirandello (OSM bus_station; was 1 km off until 2026-11-26)
     'Termini Imerese': (37.9855, 13.7003),      # stazione
 }
 

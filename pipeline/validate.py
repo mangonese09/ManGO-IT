@@ -209,6 +209,28 @@ def main(path):
                 break
     if city_errs > 8: errors.append(f'... plus {city_errs - 8} more wrong-province stops')
 
+    # town gate (2026-11-26): every town, not just the 12 cities above. A stop whose name points at
+    # one comune (townguard.py, OSM place nodes) and sits far outside it is a WARN, not a FAIL:
+    # Sicily repeats names (Villafranca Tirrena / Villafranca Sicula, San Vito contrade), so the
+    # residue needs a human. geocode.py's town guard already moved what it safely could; the full
+    # list with reasons is data/reports/townguard.md.
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import townguard
+        from geocode import split_stop
+        far = []
+        for s_ in stops:
+            j = townguard.judge(s_['stop_name'], float(s_['stop_lat']), float(s_['stop_lon']), split_stop)
+            if j and not j['ok'] and j['unique'] and not j['hint']:
+                lim = townguard.RADIUS_KM[j['place']['t']] * (townguard.OUTSIDE_X if j['outside'] else 1)
+                if j['km'] > max(3 * lim, 8):
+                    far.append(f"{s_['stop_name']} ({j['km']:.0f} km from {j['place']['n'][0]})")
+        if far:
+            warnings.append(f'{len(far)} stops far outside the one town their name points at: ' + '; '.join(far[:6])
+                            + (' ...' if len(far) > 6 else ''))
+    except Exception as e:  # the gate must never break validation of an otherwise sound feed
+        warnings.append(f'town gate skipped: {e}')
+
     errors += calendar_assertions()
 
     print(f'trips={len(trips)} stops={len(stops)} stop_times={len(st)} services={len(svcs)}')
