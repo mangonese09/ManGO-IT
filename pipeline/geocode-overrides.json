@@ -104,9 +104,9 @@
   "note": "route-context recovery (was 178km from route)"
  },
  "CASA CIRCONDARIALE": {
-  "lat": 37.4580684,
-  "lon": 15.0274856,
-  "note": "route-context recovery (was 172km from route)"
+  "lat": 37.03488,
+  "lon": 15.16261,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Buccheri-Siracusa, 30 min before via Rubino = the Siracusa prison (Strada Monasteri); route-context had put it on Catania Bicocca, 49 km off"
  },
  "BIVIO S. ANNA": {
   "lat": 37.4996998,
@@ -217,11 +217,6 @@
   "lat": 37.6245,
   "lon": 13.4895,
   "note": "2026-11-26 route-context review: Santo Stefano Quisquina (AG), on the Prizzi-Bivona road; route-context had put it 100 km away in the Nebrodi"
- },
- "P.ZZA DUOMO": {
-  "lat": 37.5670858,
-  "lon": 14.2823959,
-  "note": "route-context recovery (was 91km from route)"
  },
  "(VILLA COMUNALE)": {
   "lat": 37.9271394,
@@ -449,14 +444,13 @@
   "note": "route-context recovery (was 49km from route)"
  },
  "CAMPOBELLO DI MAZARA": {
-  "lat": 37.6144207,
-  "lon": 12.8622706,
-  "note": "route-context recovery (was 48km from route)"
+  "lat": 37.63584,
+  "lon": 12.74434,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): the town; route-context had put it 11 km east, between Castelvetrano and Selinunte"
  },
  "FIUME SALSO": {
-  "lat": 37.6671438,
-  "lon": 14.7229991,
-  "note": "route-context recovery (was 46km from route)"
+  "interpolate": true,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Troina-Agira (Interbus p22): the Salso crossing between Gagliano and Agira; route-context had put it east of Regalbuto. Interpolated between neighbours"
  },
  "AEROPORTO CATANIA": {
   "lat": 37.4704,
@@ -1294,5 +1288,45 @@
   "lat": 37.5072,
   "lon": 15.099,
   "note": "2026-11-26 lot2-140 sheet p59 (rendered): the second CATANIA row is via Archimede, the bus terminal by Catania Centrale"
+ },
+ "CAMPOBELLO DI MAZARA (VIA V. EMANUELE)": {
+  "lat": 37.63584,
+  "lon": 12.74434,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): town centre (Gibellina-Castelvetrano lot sheet terminus)"
+ },
+ "VIA ROMA, 63 (P.ZZA SAITTA) GAGLIANO C.TO PIAZZA MATTEOTTI": {
+  "lat": 37.71035,
+  "lon": 14.53569,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Gagliano Castelferrato; had been interpolated from the bad Fiume Salso pin, 13 km east"
+ },
+ "SANT'ANGELO MUXARO (P.ZZA UMBERTO I)": {
+  "lat": 37.4803536,
+  "lon": 13.5460994,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"Sant'Angelo Muxaro P.zza Umberto I\""
+ },
+ "SAN BIAGIO PLATANI (C.SO UMBERTO)": {
+  "lat": 37.5092,
+  "lon": 13.52416,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"San Biagio Pl. C/so Umberto\"; had been interpolated 22 km east"
+ },
+ "CASTELTERMINI (P.ZZA DUOMO)": {
+  "lat": 37.54079,
+  "lon": 13.64295,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"Casteltermini P.zza Duomo\"; route-context had put it on Enna Duomo, 56 km off"
+ },
+ "ACQUAVIVA-CASTELTERMINI (STAZIONE)": {
+  "lat": 37.57034,
+  "lon": 13.67472,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"Stazione Acquaviva Piazzale\" = the Acquaviva-Casteltermini rail station forecourt"
+ },
+ "BIVIO TUMARRANO": {
+  "lat": 37.6271739,
+  "lon": 13.7314525,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"Bivio Tumarrano\""
+ },
+ "LERCARA FRIDDI (AUTOSTAZIONE)": {
+  "lat": 37.74695,
+  "lon": 13.60485,
+  "note": "2026-11-26 route-context review (sheet + Nominatim, trip times checked): Cuffaro p2 sheet row \"Lercara Autostazione\"; the shared AUTOSTAZIONE pin is Agrigento"
  }
 }
