@@ -7,7 +7,8 @@
 # validity through 28/02/2028, and the service is plain day-of-week (weekday /
 # saturday / sunday via SERVICEID_1/3/6), so we faithfully correct the obvious
 # template bug: keep the day-of-week masks and start_date, extend end_date to the
-# published 20280228. Every other file is copied through byte-for-byte.
+# published 20280228. routes.txt gets its route_type corrected for the metro and the
+# Circumetnea railway (ROUTE_TYPE_FIX below). Every other file is copied through byte-for-byte.
 #
 # feed_info.txt carries the SAME stale template stamp (feed_end_date 20250228)
 # and must be corrected too: GTFS consumers give feed_info.txt precedence over
@@ -51,6 +52,32 @@ def rewrite_feed_info(raw: bytes) -> bytes:
     print(f'  feed_info.txt: extended feed_end_date on {changed}/{len(rows)} rows -> {NEW_END}')
     return buf.getvalue().encode('utf-8')
 
+# FCE ships every route as route_type 3 (bus), the Catania metro and the Circumetnea railway
+# included, so routers, Transitous and the app drew metro stations as bus stops and left them out
+# of "Trains" (2026-11-26). Checked against the stops each route serves: METROPOLITANA runs
+# Stesicoro - Monte Po (482 trips), SUPERFICIE runs Riposto - Randazzo on the rail line. The two
+# "Treni ..." routes (31M/32M) are rail-replacement BUSES through Misterbianco's streets: left as 3.
+ROUTE_TYPE_FIX = {'METROPOLITANA': '1', 'SUPERFICIE': '2'}
+
+
+def rewrite_routes(raw: bytes) -> bytes:
+    rd = csv.DictReader(io.StringIO(raw.decode('utf-8-sig')))
+    fields = rd.fieldnames
+    rows = list(rd)
+    changed = []
+    for r in rows:
+        want = ROUTE_TYPE_FIX.get((r.get('route_long_name') or '').strip().upper())
+        if want and r.get('route_type') != want:
+            r['route_type'] = want
+            changed.append(r['route_long_name'])
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=fields, lineterminator='\n')
+    w.writeheader()
+    w.writerows(rows)
+    print(f'  routes.txt: route_type corrected on {changed}')
+    return buf.getvalue().encode('utf-8')
+
+
 def main():
     with zipfile.ZipFile(SRC) as zin:
         names = zin.namelist()
@@ -72,6 +99,8 @@ def main():
                     data = rewrite_calendar(data)
                 elif n == 'feed_info.txt':
                     data = rewrite_feed_info(data)
+                elif n == 'routes.txt':
+                    data = rewrite_routes(data)
                 zout.writestr(n, data)
     print(f'  wrote {OUT} ({os.path.getsize(OUT):,} bytes)')
 
