@@ -155,7 +155,7 @@ function boot() {
   try {
     history.replaceState({ view: 'home' }, '', '#home');
     const last = getPref('view', null);
-    if (last && last !== 'home') setView(last);
+    if (last && last !== 'home' && last !== 'settings') setView(last);   // 1.23.1: Settings is a page over a tab, never the launch screen
   } catch { /* private mode */ }
 }
 
