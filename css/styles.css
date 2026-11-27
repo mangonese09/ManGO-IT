@@ -1687,3 +1687,10 @@ body.settings-page #view-settings { animation: settingsUp .22s ease-out; }
 .settings-x:focus-visible, .logo-home:focus-visible { outline: 2px solid var(--focus-ring, #f0a500); outline-offset: 2px; }
 .logo-home { display: inline-flex; align-items: center; gap: inherit; min-height: 44px; padding: 0; margin: 0; border: 0; background: none;
   color: inherit; font: inherit; cursor: pointer; text-decoration: none; }
+
+/* 1.24.0: the app icon leads the Settings page and goes Home */
+.settings-page-head h2 { flex: 1; min-width: 0; }
+.settings-home { flex: none; width: 44px; height: 44px; margin-left: -7px; display: grid; place-items: center; padding: 0; border: 0;
+  border-radius: 10px; background: none; cursor: pointer; }
+.settings-home img { width: 30px; height: 30px; display: block; }
+.settings-home:focus-visible { outline: 2px solid var(--focus-ring, #f0a500); outline-offset: 2px; }

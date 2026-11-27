@@ -115,6 +115,7 @@ function boot() {
   }
   // 1.23.0: Settings' X goes back to the tab it opened from; the logo goes Home from anywhere
   document.getElementById('settings-close').addEventListener('click', () => { if (current === 'settings') history.back(); });
+  document.getElementById('settings-home').addEventListener('click', () => setView('home'));
   document.getElementById('logo-home').addEventListener('click', (e) => {
     e.preventDefault();
     if (current === 'home') scrollTo({ top: 0, behavior: 'smooth' }); else setView('home');
