@@ -1,6 +1,6 @@
 // ── A→B SEARCH ──
 import { api } from './api.js';
-import { el, modeMeta, modeClass, modeIcon, isRailMode, liveBadge, openGlossary, glossaryLink, staleChip, openSheet, closeSheet, placeIcon, placeIconKey, LENS_SVG } from './ui.js';
+import { el, setIcon, modeMeta, modeClass, modeIcon, isRailMode, liveBadge, openGlossary, glossaryLink, staleChip, openSheet, closeSheet, placeIcon, placeIconKey, LENS_SVG } from './ui.js';
 import { romeTime, romeDay, romeHour, dayPartKey, DAYPARTS, durationText, isOtherRomeDay, romeWallToIso, whenLabel, deviceZoneGap, romeNowInputValue } from './time.js';
 import { displayName, directionalRouteName } from './names.js';
 import { worstTransferMin, longestWaitMin, LONG_WAIT_MIN, transferTier, transferChipText, imminentText, legStripModel, groupByDaypart, plusTag, isRailReplacement, RESULT_FILTERS, matchesFilter, sameCoachAs, runsFromRequestedTime } from './itinerary.js';
@@ -555,18 +555,18 @@ export function suggestStar(r, kind) {
   const isFav = () => getFavStops().some((f) => f.key === key);
   const star = el('button', {
     class: `pin-btn suggest-star${isFav() ? ' pinned' : ''}`,
-    type: 'button', 'aria-label': `Save stop ${displayName(r.name)}`, 'aria-pressed': String(isFav()), text: isFav() ? '★' : '☆',
+    type: 'button', 'aria-label': `Save stop ${displayName(r.name)}`, 'aria-pressed': String(isFav()), icon: isFav() ? 'star' : 'star-o',
     onclick: (e) => {
       e.stopPropagation();
       if (isFav()) {
         removeFavStop(key);
-        star.textContent = '☆'; star.classList.remove('pinned'); star.setAttribute('aria-pressed', 'false');
+        setIcon(star, 'star-o'); star.classList.remove('pinned'); star.setAttribute('aria-pressed', 'false');
         toast('Removed from Saved', 'info');
       } else {
         const iconMode = r.type === 'COACH_STOP' ? 'COACH'
           : (r.modes || []).some((x) => /RAIL|LONG_DISTANCE/.test(x || '')) ? 'RAIL' : 'BUS';
         if (!addFavStop({ key, name: r.name, kind, iconMode, stopId: r.type === 'STOP' ? r.id : null, lat: r.lat, lon: r.lon })) return;
-        star.textContent = '★'; star.classList.add('pinned'); star.setAttribute('aria-pressed', 'true');
+        setIcon(star, 'star'); star.classList.add('pinned'); star.setAttribute('aria-pressed', 'true');
         toast('Saved — see the Saved tab', 'info');
       }
     },
@@ -580,16 +580,16 @@ export function placeStar(r) {
   const key = `${r.lat.toFixed(5)},${r.lon.toFixed(5)}`;
   const star = el('button', {
     class: `pin-btn suggest-star${isPlace(key) ? ' pinned' : ''}`,
-    type: 'button', 'aria-label': `Save place ${displayName(r.name)}`, 'aria-pressed': String(isPlace(key)), text: isPlace(key) ? '★' : '☆',
+    type: 'button', 'aria-label': `Save place ${displayName(r.name)}`, 'aria-pressed': String(isPlace(key)), icon: isPlace(key) ? 'star' : 'star-o',
     onclick: (e) => {
       e.stopPropagation();
       if (isPlace(key)) {
         removePlace(key);
-        star.textContent = '☆'; star.classList.remove('pinned'); star.setAttribute('aria-pressed', 'false');
+        setIcon(star, 'star-o'); star.classList.remove('pinned'); star.setAttribute('aria-pressed', 'false');
         toast('Removed from places', 'info');
       } else {
         if (!addPlace({ key, label: displayName(r.name), name: r.name, lat: r.lat, lon: r.lon })) return;
-        star.textContent = '★'; star.classList.add('pinned'); star.setAttribute('aria-pressed', 'true');
+        setIcon(star, 'star'); star.classList.add('pinned'); star.setAttribute('aria-pressed', 'true');
         toast('Saved to places — Saved tab', 'info');
       }
     },
@@ -2052,7 +2052,7 @@ function renderRecents() {
         },
       }),
       el('button', {
-        class: 'chip-recent-x', 'aria-label': 'Remove from recents', text: '✕',
+        class: 'chip-recent-x', 'aria-label': 'Remove from recents', icon: 'x',
         onclick: () => { removeRecent(i); renderRecents(); },
       }),
     ]));

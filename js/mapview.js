@@ -6,7 +6,7 @@
 // If it can't load (first visit offline), the old nearest-stops list renders.
 
 import { api } from './api.js';
-import { el, modeIcon, openSheet, closeSheet, LENS_SVG, placeIcon, placeIconKey } from './ui.js';
+import { el, setIcon, modeIcon, openSheet, closeSheet, LENS_SVG, placeIcon, placeIconKey } from './ui.js';
 import { getLastPos } from './board.js';
 import { romeTime } from './time.js';
 import { displayName, cleanRouteName } from './names.js';
@@ -45,6 +45,9 @@ const NEAR_ZOOM = 16;
 // showItineraryOnMap lifts the clamp, clearHighlight restores it.
 const CLAMP_BOUNDS = [[35.2, 11.6], [39.0, 16.4]];
 const MIN_ZOOM = 7;
+// 1.26.0 (Mango, 2026-11-28): one level further in, the basemap had no detail left —
+// a blank grey canvas with a few pins. The map stops at the last level that still draws streets.
+const MAX_ZOOM = 18;
 let clampLifted = false;
 function liftClamp() {
   if (!map || clampLifted) return;
@@ -755,7 +758,7 @@ function openRoutesSheet(meta, routes) {
   const key = favKey(meta);
   const body = el('div', { class: 'iti-detail routes-sheet' });
   const favBtn = el('button', { class: `chip-btn${isFavStop(key) ? ' on' : ''}` });
-  const paintFav = () => { const on = isFavStop(key); favBtn.classList.toggle('on', on); favBtn.textContent = on ? '★ Saved' : '☆ Save'; };
+  const paintFav = () => { const on = isFavStop(key); favBtn.classList.toggle('on', on); setIcon(favBtn, on ? 'star' : 'star-o', on ? 'Saved' : 'Save'); };
   paintFav();
   favBtn.addEventListener('click', () => { toggleFav(meta, null); paintFav(); });
   body.appendChild(el('div', { class: 'routes-actions' }, [
@@ -940,7 +943,7 @@ function showItineraryInfoBar(it, onBack) {
       el('div', { class: 'mib-sub', text: times }),
     ]),
     onBack ? el('button', { class: 'mib-btn', text: 'Trip', onclick: () => { clearHighlight(); onBack(); } }) : null,
-    el('button', { class: 'mib-x', 'aria-label': 'Clear', text: '✕', onclick: clearHighlight }),
+    el('button', { class: 'mib-x', 'aria-label': 'Clear', icon: 'x', onclick: clearHighlight }),
   ]);
   window.L.DomEvent.disableClickPropagation(infoBar);
   holder.appendChild(infoBar);
@@ -1003,7 +1006,7 @@ export async function pickPointOnMap({ onEscape } = {}) {
   const dot = el('div', { class: 'pick-dot' });
   const addr = el('div', { class: 'pick-addr', text: 'Move the map to place the pin' });
   const useBtn = el('button', { class: 'btn btn-primary pick-use', text: 'Use this spot' });
-  const cancelBtn = el('button', { class: 'sheet-close', 'aria-label': 'Cancel pick', text: '✕' });
+  const cancelBtn = el('button', { class: 'sheet-close', 'aria-label': 'Cancel pick', icon: 'x' });
   const bar = el('div', { class: 'pick-bar' }, [
     el('div', { class: 'pick-text' }, [el('div', { class: 'pick-title', text: 'Choose on map' }), addr]),
     useBtn, cancelBtn,
@@ -1111,7 +1114,7 @@ function showRouteInfoBar(meta, routes, idx, color) {
   const rt = routes[idx];
   const key = favKey(meta);
   const favBtn = el('button', {
-    class: `mib-fav${isFavStop(key) ? ' on' : ''}`, 'aria-label': 'Save this stop', text: '★',
+    class: `mib-fav${isFavStop(key) ? ' on' : ''}`, 'aria-label': 'Save this stop', icon: 'star',
     onclick: () => toggleFav(meta, favBtn),
   });
   infoBar = el('div', { class: 'map-info-bar' }, [
@@ -1125,7 +1128,7 @@ function showRouteInfoBar(meta, routes, idx, color) {
     routes.length > 1 ? el('button', { class: 'mib-x mib-back', 'aria-label': 'Back to routes', text: '‹', onclick: () => openRoutesSheet(meta, routes) }) : null,
     el('button', { class: 'mib-btn', text: 'Stops', onclick: () => openLineSheet(rt, color) }),
     favBtn,
-    el('button', { class: 'mib-x', 'aria-label': 'Clear', text: '✕', onclick: clearHighlight }),
+    el('button', { class: 'mib-x', 'aria-label': 'Clear', icon: 'x', onclick: clearHighlight }),
   ]);
   // Without this, a tap on any info-bar button also reaches the Leaflet map as a
   // background click → clearHighlight yanks the bar out from under the tap.
@@ -1207,7 +1210,7 @@ function ensureTiles() {
   // scale. keepBuffer widens the retained ring so the zoom-out reveals cached
   // tiles instead of bg-colour gaps.
   tileLayer = window.L.tileLayer(TILE_URL[theme], {
-    attribution: TILE_ATTR, maxZoom: 19, subdomains: 'abcd',
+    attribution: TILE_ATTR, maxZoom: MAX_ZOOM, subdomains: 'abcd',
     updateWhenZooming: false, keepBuffer: 4,
   }).addTo(map);
   // Carto's label tiles (text on transparent) ride ABOVE the marker pane
@@ -1220,7 +1223,7 @@ function ensureTiles() {
     map.getPane('tile-labels').style.pointerEvents = 'none';
   }
   tileLabelsLayer = window.L.tileLayer(TILE_LABELS_URL[theme], {
-    maxZoom: 19, minZoom: 13, subdomains: 'abcd', pane: 'tile-labels',
+    maxZoom: MAX_ZOOM, minZoom: 13, subdomains: 'abcd', pane: 'tile-labels',
     updateWhenZooming: false, keepBuffer: 4,
   }).addTo(map);
 }
@@ -1303,7 +1306,7 @@ async function initMap(pos) {
   document.getElementById('map-canvas')?.setAttribute('aria-label', 'Map of stops');   // 1.22.1: the container had no name
   map = L.map('map-canvas', {
     zoomControl: false, attributionControl: true,
-    minZoom: MIN_ZOOM, maxBounds: CLAMP_BOUNDS, maxBoundsViscosity: 0.9,
+    minZoom: MIN_ZOOM, maxZoom: MAX_ZOOM, maxBounds: CLAMP_BOUNDS, maxBoundsViscosity: 0.9,
   });
   addLocateControl();
   initDoubleTapDragZoom();
@@ -1312,12 +1315,11 @@ async function initMap(pos) {
   // ended up hidden behind the +/− buttons).
   L.control.zoom({ position: 'topright' }).addTo(map);
   ensureTiles();
-  if (pos) {
-    map.setView([pos.lat, pos.lon], NEAR_ZOOM);
-    showYou(pos);
-  } else {
-    map.fitBounds(SICILY_BOUNDS, { padding: [12, 12] });
-  }
+  // 1.26.0 (Mango, 2026-11-28): the first open always frames the whole island. Jumping to the
+  // last known position put a phone last seen in Chicago at the clamp's edge — open sea, zoomed in.
+  // The locate button still flies to you; your dot shows if you're on the island.
+  map.fitBounds(SICILY_BOUNDS, { padding: [12, 12] });
+  if (pos && window.L.latLngBounds(CLAMP_BOUNDS).contains([pos.lat, pos.lon])) showYou(pos);
   let moveTimer = null;
   map.on('moveend', () => {
     clearTimeout(moveTimer);

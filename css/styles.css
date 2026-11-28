@@ -1726,3 +1726,10 @@ body.settings-page #view-settings { animation: settingsUp .22s ease-out; }
 /* user 2026-11-27: the update tile is one short line, "<version> · Up to date" */
 #view-settings .upd-st:not(:empty)::before { content: " · "; }
 #view-settings .st-pill { min-width: 120px; }   /* fits "Checking…" so the pill never changes width mid-check */
+
+/* 1.26.0: drawn icons (ui.js svgIcon) in place of the ✕ / ★ / ☆ text symbols. An <svg> with no
+   size draws 300×150, so every icon is sized to its text; a label after it keeps a small gap. */
+.ico { width: 1.15em; height: 1.15em; flex: none; display: inline-block; vertical-align: -0.2em; }
+.ico + span { margin-left: 0.35em; }
+.pin-btn .ico, .mib-fav .ico { width: 20px; height: 20px; }
+.mib-x .ico, .sheet-close .ico, .chip-recent-x .ico { width: 18px; height: 18px; }

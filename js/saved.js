@@ -1,6 +1,6 @@
 // ── SAVED (favorite stops + pinned departures) ──
 import { api } from './api.js';
-import { el, liveBadge, glossaryLink, staleChip, modeMeta, modeIcon, confirmModal, openSheet, closeSheet, placeIcon, placeIconKey, PLACE_ICONS, LENS_SVG } from './ui.js';
+import { el, setIcon, liveBadge, glossaryLink, staleChip, modeMeta, modeIcon, confirmModal, openSheet, closeSheet, placeIcon, placeIconKey, PLACE_ICONS, LENS_SVG } from './ui.js';
 import { romeTime, romeDay, countdownText, isOtherRomeDay, romeWallToIso, deviceZoneGap } from './time.js';
 import { getSaved, purgeSaved, removeSaved, getFavStops, addFavStop, removeFavStop, isFavStop, getFavLines, addFavLine, removeFavLine, isFavLine, getPlacesSorted, addPlace, removePlace, setHomePlace, setPlaceIcon } from './store.js';
 import { cleanRouteName, shortRouteName } from './names.js';
@@ -432,7 +432,7 @@ export async function openHubBoard(hub) {
   // ★ save lives in the sheet HEAD beside ✕ (icon-only) — as a toolbar button
   // it pushed the chip row past 390px and wrapped onto a lonely second line.
   const favBtn = el('button', { class: 'hub-head-btn hub-fav-head', 'aria-label': 'Save this hub' });
-  const paintFav = () => { const on = isFavStop(favK); favBtn.textContent = on ? '★' : '☆'; favBtn.classList.toggle('pinned', on); };
+  const paintFav = () => { const on = isFavStop(favK); setIcon(favBtn, on ? 'star' : 'star-o'); favBtn.classList.toggle('pinned', on); };
   favBtn.onclick = () => {
     if (isFavStop(favK)) removeFavStop(favK);
     else addFavStop({ key: favK, hubId: hub.hubId, name: hub.name, kind: 'hub', iconMode: hub.subkind === 'airport' ? 'BUS' : 'RAIL', stopId: null, lat: hub.lat, lon: hub.lon });
@@ -582,7 +582,7 @@ function lineCandidate(r, fallbackStopName) {
 function lineFavButton(cand) {
   if (!cand) return null;
   const btn = el('button', { class: 'chip-btn line-fav-btn' });
-  const paint = () => { btn.textContent = isFavLine(cand.key) ? '★ Saved to your lines' : '☆ Save this line'; };
+  const paint = () => { setIcon(btn, isFavLine(cand.key) ? 'star' : 'star-o', isFavLine(cand.key) ? 'Saved to your lines' : 'Save this line'); };
   paint();
   btn.onclick = () => {
     if (isFavLine(cand.key)) { removeFavLine(cand.key); toast('Line removed', 'info'); }
@@ -604,7 +604,7 @@ async function favLineCard(l) {
         el('span', { class: 'muted dep-headsign', text: `from ${displayName(l.stopName) || 'saved stop'}` }),
       ]),
       el('button', {
-        class: 'pin-btn pinned', text: '✕', 'aria-label': `Remove line ${title}`,
+        class: 'pin-btn pinned', icon: 'x', 'aria-label': `Remove line ${title}`,
         onclick: async (e) => {
           e.stopPropagation();
           const ok = await confirmModal(`Remove ${cleanRouteName(l.line)} from your lines?`, { confirmText: 'Remove' });
@@ -816,7 +816,7 @@ async function favStopCard(s) {
         el('span', { class: 'muted dep-headsign', text: s.kind || 'stop' }),
       ]),
       el('button', {
-        class: 'pin-btn pinned', text: '★', 'aria-label': `Remove ${displayName(s.name)} from saved stops`,
+        class: 'pin-btn pinned', icon: 'star', 'aria-label': `Remove ${displayName(s.name)} from saved stops`,
         onclick: async (e) => {
           // the ★ lives inside the tappable card head — without this, one tap
           // opened the remove modal AND the schedule sheet stacked on top
@@ -970,7 +970,7 @@ function placeCard(p) {
         el('span', { class: 'muted dep-headsign', text: p.home ? 'Home — tap to go' : p.icon === 'work' ? 'Work — tap to go' : 'Tap to go' }),
       ]),
       el('button', {
-        class: 'pin-btn pinned', text: '✕', 'aria-label': `Remove place ${p.label || displayName(p.name)}`,
+        class: 'pin-btn pinned', icon: 'x', 'aria-label': `Remove place ${p.label || displayName(p.name)}`,
         onclick: async () => {
           const ok = await confirmModal(`Remove ${displayName(p.name)}?`, { confirmText: 'Remove' });
           if (ok) { removePlace(p.key); renderSaved(); }
@@ -1031,7 +1031,7 @@ export async function renderSaved() {
   if (!items.length) {
     if (!favs.length && !favLines.length && !places.length) holder.appendChild(el('div', { class: 'empty-state' }, [
       el('p', { text: 'Nothing saved yet.' }),
-      el('p', { class: 'muted', text: 'Tap + Add a stop, or tap ☆ on any departure on the Home board.' }),
+      el('p', { class: 'muted', text: 'Tap + Add a stop, or tap the star on any departure on the Home board.' }),
     ]));
     return;
   }
@@ -1058,7 +1058,7 @@ export async function renderSaved() {
   if (!live.length) {
     if (!favs.length && !favLines.length && !places.length) holder.appendChild(el('div', { class: 'empty-state' }, [
       el('p', { text: 'Nothing saved yet.' }),
-      el('p', { class: 'muted', text: 'Tap + Add a stop, or tap ☆ on any departure on the Home board.' }),
+      el('p', { class: 'muted', text: 'Tap + Add a stop, or tap the star on any departure on the Home board.' }),
     ]));
     return;
   }
@@ -1086,7 +1086,7 @@ export async function renderSaved() {
         el('span', { class: 'dep-clock muted', text: romeTime(when) }),
       ]),
       el('button', {
-        class: 'pin-btn pinned', text: '★', type: 'button',
+        class: 'pin-btn pinned', icon: 'star', type: 'button',
         'aria-label': `Unpin the ${romeTime(when)} ${d.routeShortName || m.label}${d.headsign ? ` to ${displayName(d.headsign)}` : ''}`,
         onclick: async () => {
           const ok = await confirmModal('Remove this pinned departure?', { confirmText: 'Remove' });

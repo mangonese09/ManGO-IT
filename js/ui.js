@@ -1,15 +1,40 @@
 // ── SHARED UI HELPERS ──
 import { agoText } from './time.js';
 
+// 1.26.0: drawn icons instead of the ✕ / ★ / ☆ text symbols (font-dependent, drew small).
+const ICON_PATHS = {
+  'x': ['M6 6l12 12M18 6L6 18', false],
+  'star': ['M12 3.6l2.55 5.2 5.7.83-4.12 4.02.97 5.68L12 16.65l-5.1 2.68.97-5.68L3.75 9.63l5.7-.83z', true],
+  'star-o': ['M12 3.6l2.55 5.2 5.7.83-4.12 4.02.97 5.68L12 16.65l-5.1 2.68.97-5.68L3.75 9.63l5.7-.83z', false],
+};
+export function svgIcon(name) {
+  const [d, filled] = ICON_PATHS[name] || ICON_PATHS.x;
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('class', 'ico ico-' + name);
+  svg.setAttribute('fill', filled ? 'currentColor' : 'none'); svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', filled ? '1.5' : '2'); svg.setAttribute('stroke-linecap', 'round'); svg.setAttribute('stroke-linejoin', 'round');
+  const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); svg.appendChild(p);
+  return svg;
+}
+// Replace a control's content with an icon (and an optional text label after it).
+export function setIcon(node, name, label) {
+  node.replaceChildren(svgIcon(name));
+  if (label) node.append(el('span', { text: label }));
+  return node;
+}
+
 export function el(tag, attrs = {}, children = []) {
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'icon') continue;
     if (k === 'class') node.className = v;
     else if (k === 'text') node.textContent = v;
     else if (k === 'html') node.innerHTML = v;
     else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
     else node.setAttribute(k, v);
   }
+  if (attrs.icon) node.prepend(svgIcon(attrs.icon));
   for (const c of [].concat(children)) if (c) node.appendChild(c);
   return node;
 }
@@ -181,7 +206,7 @@ export function openSheet(contentEl, { title = '' } = {}) {
     el('div', { class: 'sheet-grab' }),
     el('div', { class: 'sheet-head' }, [
       el('h2', { class: 'sheet-title', id: titleId, text: title }),
-      el('button', { class: 'sheet-close', 'aria-label': 'Close', text: '✕', onclick: () => closeSheet() }),
+      el('button', { class: 'sheet-close', 'aria-label': 'Close', icon: 'x', onclick: () => closeSheet() }),
     ]),
     contentEl,
   ]);

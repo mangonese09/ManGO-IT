@@ -4,7 +4,7 @@
 // render first, network refresh after.
 
 import { api } from './api.js';
-import { el, modeMeta, modeClass, modeIcon, staleChip } from './ui.js';
+import { el, setIcon, modeMeta, modeClass, modeIcon, staleChip } from './ui.js';
 import { countdownText, romeTime } from './time.js';
 import { displayName, railReplacementLabel } from './names.js';
 import { saveDeparture, isSaved, removeSaved, addFavLine, removeFavLine, isFavLine } from './store.js';
@@ -249,7 +249,7 @@ function directionLine(headsign, { st, stop }) {
   const pinBtn = el('button', { class: 'pin-btn', type: 'button' });
   const paint = () => {
     const on = isOn();
-    pinBtn.textContent = on ? '★' : '☆';
+    setIcon(pinBtn, on ? 'star' : 'star-o');
     pinBtn.classList.toggle('pinned', on);
     pinBtn.setAttribute('aria-pressed', String(on));
     pinBtn.setAttribute('aria-label', `Save ${what}`);
