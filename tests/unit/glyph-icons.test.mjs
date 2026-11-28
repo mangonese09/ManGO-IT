@@ -42,3 +42,10 @@ test('the locate button outside Sicily says so and keeps the island view', () =>
   assert.match(loc, /toast\('You.re not in Sicily[^']*'/);
   assert.match(loc, /flyToBounds\(SICILY_BOUNDS|fitBounds\(SICILY_BOUNDS/);
 });
+
+test('index.html buttons draw icons, not ✕ / ★ / ☆ (literal or entity)', () => {
+  const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+  const btns = html.match(/<button[^>]*>[^<]*<\/button>/g) || [];
+  const bad = btns.filter((b) => /[✕★☆×]|&#10005;|&#x2715;|&#9733;|&#9734;|&times;/i.test(b));
+  assert.deepStrictEqual(bad, []);
+});
