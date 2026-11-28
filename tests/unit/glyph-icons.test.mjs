@@ -33,3 +33,12 @@ test('the map opens on the whole island and caps its zoom', () => {
   assert.match(m, /const MAX_ZOOM = 18;/);
   assert.ok(!/maxZoom: 19/.test(m), 'tile layers follow MAX_ZOOM');
 });
+
+test('the locate button outside Sicily says so and keeps the island view', () => {
+  const m = code(src['mapview.js']);
+  const loc = m.slice(m.indexOf("btn.setAttribute('aria-label', 'Center on my location')"), m.indexOf('map.addControl(new Locate())'));
+  const guard = loc.indexOf('.contains([pos.lat, pos.lon])'), jump = loc.indexOf('map.setView([pos.lat, pos.lon]');
+  assert.ok(guard > -1 && guard < jump, 'checks the coverage area before moving');
+  assert.match(loc, /toast\('You.re not in Sicily[^']*'/);
+  assert.match(loc, /flyToBounds\(SICILY_BOUNDS|fitBounds\(SICILY_BOUNDS/);
+});

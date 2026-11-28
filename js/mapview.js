@@ -1244,6 +1244,13 @@ function addLocateControl() {
       L.DomEvent.on(btn, 'click', async () => {
         try {
           const pos = await locateHere();
+          // 1.26.1 (Mango, 2026-11-28): outside the coverage area, say so and stay on the island —
+          // the clamp would otherwise park the camera at its edge, out at sea.
+          if (!window.L.latLngBounds(CLAMP_BOUNDS).contains([pos.lat, pos.lon])) {
+            toast('You’re not in Sicily — showing the whole island', 'info');
+            map.flyToBounds(SICILY_BOUNDS, { animate: motionOK(), padding: [12, 12], duration: 0.8 });
+            return;
+          }
           showYou(pos);
           map.setView([pos.lat, pos.lon], Math.max(map.getZoom(), NEAR_ZOOM));
         } catch {
