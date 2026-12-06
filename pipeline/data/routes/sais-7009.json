@@ -52,13 +52,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "5 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
@@ -198,13 +193,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "5 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
@@ -344,18 +334,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -503,23 +494,350 @@
      "valid": true
     },
     {
+     "corsa": "009047",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "9.00",
+       "dep": "9.00"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "9.01",
+       "dep": "9.01"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "9.03",
+       "dep": "9.03"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "9.05",
+       "dep": "9.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "9.07",
+       "dep": "9.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "9.10",
+       "dep": "9.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "9.12",
+       "dep": "9.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "9.14",
+       "dep": "9.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "9.15",
+       "dep": "9.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "9.16",
+       "dep": "9.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "9.18",
+       "dep": "9.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "9.20",
+       "dep": "9.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "9.23",
+       "dep": "9.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "9.25",
+       "dep": "9.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "9.26",
+       "dep": "9.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "9.31",
+       "dep": "9.31"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "9.33",
+       "dep": "9.33"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "9.34",
+       "dep": "9.34"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "9.35",
+       "dep": "9.35"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "9.36",
+       "dep": "9.36"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "9.37",
+       "dep": "9.37"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "9.38",
+       "dep": "9.38"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "9.40",
+       "dep": "9.40"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009009",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "12.10",
+       "dep": "12.10"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "12.11",
+       "dep": "12.11"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "12.13",
+       "dep": "12.13"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "12.15",
+       "dep": "12.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "12.17",
+       "dep": "12.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "12.20",
+       "dep": "12.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "12.22",
+       "dep": "12.22"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "12.24",
+       "dep": "12.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "12.25",
+       "dep": "12.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "12.26",
+       "dep": "12.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "12.28",
+       "dep": "12.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "12.30",
+       "dep": "12.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "12.33",
+       "dep": "12.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "12.35",
+       "dep": "12.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "12.36",
+       "dep": "12.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "12.41",
+       "dep": "12.41"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "12.43",
+       "dep": "12.43"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "12.44",
+       "dep": "12.44"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "12.45",
+       "dep": "12.45"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "12.46",
+       "dep": "12.46"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "12.47",
+       "dep": "12.47"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "12.48",
+       "dep": "12.48"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "12.50",
+       "dep": "12.50"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009001",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -672,18 +990,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -836,14 +1155,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -991,23 +1311,185 @@
      "valid": true
     },
     {
+     "corsa": "009063",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "21.00",
+       "dep": "21.00"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "21.01",
+       "dep": "21.01"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "21.03",
+       "dep": "21.03"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "21.05",
+       "dep": "21.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "21.07",
+       "dep": "21.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "21.10",
+       "dep": "21.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "21.12",
+       "dep": "21.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "21.14",
+       "dep": "21.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "21.15",
+       "dep": "21.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "21.16",
+       "dep": "21.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "21.18",
+       "dep": "21.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "21.20",
+       "dep": "21.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "21.23",
+       "dep": "21.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "21.25",
+       "dep": "21.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "21.26",
+       "dep": "21.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "21.31",
+       "dep": "21.31"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "21.33",
+       "dep": "21.33"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "21.34",
+       "dep": "21.34"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "21.35",
+       "dep": "21.35"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "21.36",
+       "dep": "21.36"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "21.37",
+       "dep": "21.37"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "21.38",
+       "dep": "21.38"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "21.40",
+       "dep": "21.40"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009031",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -1155,23 +1637,185 @@
      "valid": true
     },
     {
+     "corsa": "009057",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "16.30",
+       "dep": "16.30"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "16.31",
+       "dep": "16.31"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "16.33",
+       "dep": "16.33"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "16.35",
+       "dep": "16.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "16.37",
+       "dep": "16.37"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "16.40",
+       "dep": "16.40"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "16.42",
+       "dep": "16.42"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "16.44",
+       "dep": "16.44"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "16.45",
+       "dep": "16.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "16.46",
+       "dep": "16.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "16.48",
+       "dep": "16.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "16.50",
+       "dep": "16.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "16.53",
+       "dep": "16.53"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "16.55",
+       "dep": "16.55"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "16.56",
+       "dep": "16.56"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "17.01",
+       "dep": "17.01"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "17.03",
+       "dep": "17.03"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "17.04",
+       "dep": "17.04"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "17.05",
+       "dep": "17.05"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "17.06",
+       "dep": "17.06"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "17.07",
+       "dep": "17.07"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "17.08",
+       "dep": "17.08"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "17.10",
+       "dep": "17.10"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009003",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -1324,18 +1968,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -1488,14 +2133,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -1643,1807 +2289,20 @@
      "valid": true
     },
     {
-     "corsa": "009051",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "12.00",
-       "dep": "12.00"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "12.01",
-       "dep": "12.01"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "12.03",
-       "dep": "12.03"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "12.05",
-       "dep": "12.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "12.07",
-       "dep": "12.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "12.10",
-       "dep": "12.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "12.12",
-       "dep": "12.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "12.14",
-       "dep": "12.14"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "12.15",
-       "dep": "12.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "12.16",
-       "dep": "12.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "12.18",
-       "dep": "12.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "12.20",
-       "dep": "12.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "12.23",
-       "dep": "12.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "12.25",
-       "dep": "12.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "12.26",
-       "dep": "12.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "12.31",
-       "dep": "12.31"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "12.33",
-       "dep": "12.33"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "12.34",
-       "dep": "12.34"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "12.35",
-       "dep": "12.35"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "12.36",
-       "dep": "12.36"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "12.37",
-       "dep": "12.37"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "12.38",
-       "dep": "12.38"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "12.40",
-       "dep": "12.40"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009061",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "12 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "19.30",
-       "dep": "19.30"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "19.31",
-       "dep": "19.31"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "19.33",
-       "dep": "19.33"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "19.35",
-       "dep": "19.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "19.37",
-       "dep": "19.37"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "19.40",
-       "dep": "19.40"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "19.42",
-       "dep": "19.42"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "19.44",
-       "dep": "19.44"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "19.45",
-       "dep": "19.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "19.46",
-       "dep": "19.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "19.48",
-       "dep": "19.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "19.50",
-       "dep": "19.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "19.53",
-       "dep": "19.53"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "19.55",
-       "dep": "19.55"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "19.56",
-       "dep": "19.56"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "20.01",
-       "dep": "20.01"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "20.03",
-       "dep": "20.03"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "20.04",
-       "dep": "20.04"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "20.05",
-       "dep": "20.05"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "20.06",
-       "dep": "20.06"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "20.07",
-       "dep": "20.07"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "20.08",
-       "dep": "20.08"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "20.10",
-       "dep": "20.10"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009065",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "4 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "19.40",
-       "dep": "19.40"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "19.41",
-       "dep": "19.41"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "19.43",
-       "dep": "19.43"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "19.45",
-       "dep": "19.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "19.47",
-       "dep": "19.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "19.50",
-       "dep": "19.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "19.52",
-       "dep": "19.52"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "19.54",
-       "dep": "19.54"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "19.55",
-       "dep": "19.55"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "19.56",
-       "dep": "19.56"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "19.58",
-       "dep": "19.58"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "20.00",
-       "dep": "20.00"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "20.03",
-       "dep": "20.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "20.05",
-       "dep": "20.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "20.06",
-       "dep": "20.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "20.11",
-       "dep": "20.11"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "20.13",
-       "dep": "20.13"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "20.14",
-       "dep": "20.14"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "20.15",
-       "dep": "20.15"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "20.16",
-       "dep": "20.16"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "20.17",
-       "dep": "20.17"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "20.18",
-       "dep": "20.18"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "20.20",
-       "dep": "20.20"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009063",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "21.00",
-       "dep": "21.00"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "21.01",
-       "dep": "21.01"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "21.03",
-       "dep": "21.03"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "21.05",
-       "dep": "21.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "21.07",
-       "dep": "21.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "21.10",
-       "dep": "21.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "21.12",
-       "dep": "21.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "21.14",
-       "dep": "21.14"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "21.15",
-       "dep": "21.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "21.16",
-       "dep": "21.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "21.18",
-       "dep": "21.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "21.20",
-       "dep": "21.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "21.23",
-       "dep": "21.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "21.25",
-       "dep": "21.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "21.26",
-       "dep": "21.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "21.31",
-       "dep": "21.31"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "21.33",
-       "dep": "21.33"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "21.34",
-       "dep": "21.34"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "21.35",
-       "dep": "21.35"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "21.36",
-       "dep": "21.36"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "21.37",
-       "dep": "21.37"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "21.38",
-       "dep": "21.38"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "21.40",
-       "dep": "21.40"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009009",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "12.10",
-       "dep": "12.10"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "12.11",
-       "dep": "12.11"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "12.13",
-       "dep": "12.13"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "12.15",
-       "dep": "12.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "12.17",
-       "dep": "12.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "12.20",
-       "dep": "12.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "12.22",
-       "dep": "12.22"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "12.24",
-       "dep": "12.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "12.25",
-       "dep": "12.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "12.26",
-       "dep": "12.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "12.28",
-       "dep": "12.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "12.30",
-       "dep": "12.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "12.33",
-       "dep": "12.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "12.35",
-       "dep": "12.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "12.36",
-       "dep": "12.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "12.41",
-       "dep": "12.41"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "12.43",
-       "dep": "12.43"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "12.44",
-       "dep": "12.44"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "12.45",
-       "dep": "12.45"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "12.46",
-       "dep": "12.46"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "12.47",
-       "dep": "12.47"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "12.48",
-       "dep": "12.48"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "12.50",
-       "dep": "12.50"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009013",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "15.10",
-       "dep": "15.10"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "15.11",
-       "dep": "15.11"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "15.13",
-       "dep": "15.13"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "15.15",
-       "dep": "15.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "15.17",
-       "dep": "15.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "15.20",
-       "dep": "15.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "15.22",
-       "dep": "15.22"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "15.24",
-       "dep": "15.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "15.25",
-       "dep": "15.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "15.26",
-       "dep": "15.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "15.28",
-       "dep": "15.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "15.30",
-       "dep": "15.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "15.33",
-       "dep": "15.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "15.35",
-       "dep": "15.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "15.36",
-       "dep": "15.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "15.41",
-       "dep": "15.41"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "15.43",
-       "dep": "15.43"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "15.44",
-       "dep": "15.44"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "15.45",
-       "dep": "15.45"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "15.46",
-       "dep": "15.46"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "15.47",
-       "dep": "15.47"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "15.48",
-       "dep": "15.48"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "15.50",
-       "dep": "15.50"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009055",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "15.00",
-       "dep": "15.00"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "15.01",
-       "dep": "15.01"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "15.03",
-       "dep": "15.03"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "15.05",
-       "dep": "15.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "15.07",
-       "dep": "15.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "15.10",
-       "dep": "15.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "15.12",
-       "dep": "15.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "15.14",
-       "dep": "15.14"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "15.15",
-       "dep": "15.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "15.16",
-       "dep": "15.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "15.18",
-       "dep": "15.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "15.20",
-       "dep": "15.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "15.23",
-       "dep": "15.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "15.25",
-       "dep": "15.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "15.26",
-       "dep": "15.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "15.31",
-       "dep": "15.31"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "15.33",
-       "dep": "15.33"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "15.34",
-       "dep": "15.34"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "15.35",
-       "dep": "15.35"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "15.36",
-       "dep": "15.36"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "15.37",
-       "dep": "15.37"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "15.38",
-       "dep": "15.38"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "15.40",
-       "dep": "15.40"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009035",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "16.10",
-       "dep": "16.10"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "16.11",
-       "dep": "16.11"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "16.13",
-       "dep": "16.13"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "16.15",
-       "dep": "16.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "16.17",
-       "dep": "16.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "16.20",
-       "dep": "16.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "16.22",
-       "dep": "16.22"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "16.24",
-       "dep": "16.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "16.25",
-       "dep": "16.25"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "16.26",
-       "dep": "16.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "16.28",
-       "dep": "16.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "16.30",
-       "dep": "16.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "16.33",
-       "dep": "16.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "16.35",
-       "dep": "16.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "16.36",
-       "dep": "16.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "16.41",
-       "dep": "16.41"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "16.43",
-       "dep": "16.43"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "16.44",
-       "dep": "16.44"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "16.45",
-       "dep": "16.45"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "16.46",
-       "dep": "16.46"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "16.47",
-       "dep": "16.47"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "16.48",
-       "dep": "16.48"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "16.50",
-       "dep": "16.50"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009023",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "6.50",
-       "dep": "6.50"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "6.51",
-       "dep": "6.51"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "6.53",
-       "dep": "6.53"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "6.55",
-       "dep": "6.55"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "6.57",
-       "dep": "6.57"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "7.00",
-       "dep": "7.00"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "7.02",
-       "dep": "7.02"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "7.04",
-       "dep": "7.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "7.05",
-       "dep": "7.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "7.06",
-       "dep": "7.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "7.08",
-       "dep": "7.08"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "7.10",
-       "dep": "7.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "7.13",
-       "dep": "7.13"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "7.15",
-       "dep": "7.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "7.16",
-       "dep": "7.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "7.21",
-       "dep": "7.21"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "7.23",
-       "dep": "7.23"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "7.24",
-       "dep": "7.24"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "7.25",
-       "dep": "7.25"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "7.26",
-       "dep": "7.26"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "7.27",
-       "dep": "7.27"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "7.28",
-       "dep": "7.28"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "7.30",
-       "dep": "7.30"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009015",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "16.55",
-       "dep": "16.55"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "16.56",
-       "dep": "16.56"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "16.58",
-       "dep": "16.58"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "17.00",
-       "dep": "17.00"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "17.02",
-       "dep": "17.02"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "17.05",
-       "dep": "17.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "17.07",
-       "dep": "17.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "17.09",
-       "dep": "17.09"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "17.10",
-       "dep": "17.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "17.11",
-       "dep": "17.11"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "17.13",
-       "dep": "17.13"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "17.15",
-       "dep": "17.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "17.18",
-       "dep": "17.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "17.20",
-       "dep": "17.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "17.21",
-       "dep": "17.21"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "17.26",
-       "dep": "17.26"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "17.28",
-       "dep": "17.28"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "17.29",
-       "dep": "17.29"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "17.30",
-       "dep": "17.30"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "17.31",
-       "dep": "17.31"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "17.32",
-       "dep": "17.32"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "17.33",
-       "dep": "17.33"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "17.35",
-       "dep": "17.35"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009025",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "8.40",
-       "dep": "8.40"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "8.41",
-       "dep": "8.41"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "8.43",
-       "dep": "8.43"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "8.45",
-       "dep": "8.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "8.47",
-       "dep": "8.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "8.50",
-       "dep": "8.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "8.52",
-       "dep": "8.52"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "8.54",
-       "dep": "8.54"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "8.55",
-       "dep": "8.55"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "8.56",
-       "dep": "8.56"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "8.58",
-       "dep": "8.58"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "9.00",
-       "dep": "9.00"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "9.03",
-       "dep": "9.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "9.05",
-       "dep": "9.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "9.06",
-       "dep": "9.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "9.11",
-       "dep": "9.11"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "9.13",
-       "dep": "9.13"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "9.14",
-       "dep": "9.14"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "9.15",
-       "dep": "9.15"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "9.16",
-       "dep": "9.16"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "9.17",
-       "dep": "9.17"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "9.18",
-       "dep": "9.18"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "9.20",
-       "dep": "9.20"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "009045",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -3591,19 +2450,20 @@
      "valid": true
     },
     {
-     "corsa": "009047",
+     "corsa": "009051",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -3612,140 +2472,305 @@
       {
        "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
        "idx": 0,
-       "arr": "9.00",
-       "dep": "9.00"
+       "arr": "12.00",
+       "dep": "12.00"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 52)",
        "idx": 1,
-       "arr": "9.01",
-       "dep": "9.01"
+       "arr": "12.01",
+       "dep": "12.01"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 90)",
        "idx": 2,
-       "arr": "9.03",
-       "dep": "9.03"
+       "arr": "12.03",
+       "dep": "12.03"
       },
       {
        "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
        "idx": 3,
-       "arr": "9.05",
-       "dep": "9.05"
+       "arr": "12.05",
+       "dep": "12.05"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 14)",
        "idx": 4,
-       "arr": "9.07",
-       "dep": "9.07"
+       "arr": "12.07",
+       "dep": "12.07"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 102)",
        "idx": 5,
-       "arr": "9.10",
-       "dep": "9.10"
+       "arr": "12.10",
+       "dep": "12.10"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 128)",
        "idx": 6,
-       "arr": "9.12",
-       "dep": "9.12"
+       "arr": "12.12",
+       "dep": "12.12"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 158)",
        "idx": 7,
-       "arr": "9.14",
-       "dep": "9.14"
+       "arr": "12.14",
+       "dep": "12.14"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 184)",
        "idx": 8,
-       "arr": "9.15",
-       "dep": "9.15"
+       "arr": "12.15",
+       "dep": "12.15"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 34)",
        "idx": 9,
-       "arr": "9.16",
-       "dep": "9.16"
+       "arr": "12.16",
+       "dep": "12.16"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
        "idx": 10,
-       "arr": "9.18",
-       "dep": "9.18"
+       "arr": "12.18",
+       "dep": "12.18"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
        "idx": 11,
-       "arr": "9.20",
-       "dep": "9.20"
+       "arr": "12.20",
+       "dep": "12.20"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
        "idx": 12,
-       "arr": "9.23",
-       "dep": "9.23"
+       "arr": "12.23",
+       "dep": "12.23"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 178)",
        "idx": 13,
-       "arr": "9.25",
-       "dep": "9.25"
+       "arr": "12.25",
+       "dep": "12.25"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 204)",
        "idx": 14,
-       "arr": "9.26",
-       "dep": "9.26"
+       "arr": "12.26",
+       "dep": "12.26"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 272)",
        "idx": 15,
-       "arr": "9.31",
-       "dep": "9.31"
+       "arr": "12.31",
+       "dep": "12.31"
       },
       {
        "stop": "BELVEDERE (Via Siracusa (fronte 5))",
        "idx": 16,
-       "arr": "9.33",
-       "dep": "9.33"
+       "arr": "12.33",
+       "dep": "12.33"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 52)",
        "idx": 17,
-       "arr": "9.34",
-       "dep": "9.34"
+       "arr": "12.34",
+       "dep": "12.34"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 120)",
        "idx": 18,
-       "arr": "9.35",
-       "dep": "9.35"
+       "arr": "12.35",
+       "dep": "12.35"
       },
       {
        "stop": "BELVEDERE (Piazza Bonanno 1)",
        "idx": 19,
-       "arr": "9.36",
-       "dep": "9.36"
+       "arr": "12.36",
+       "dep": "12.36"
       },
       {
        "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
        "idx": 20,
-       "arr": "9.37",
-       "dep": "9.37"
+       "arr": "12.37",
+       "dep": "12.37"
       },
       {
        "stop": "BELVEDERE (Via Jonica 8)",
        "idx": 21,
-       "arr": "9.38",
-       "dep": "9.38"
+       "arr": "12.38",
+       "dep": "12.38"
       },
       {
        "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
        "idx": 22,
-       "arr": "9.40",
-       "dep": "9.40"
+       "arr": "12.40",
+       "dep": "12.40"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009025",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "8.40",
+       "dep": "8.40"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "8.41",
+       "dep": "8.41"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "8.43",
+       "dep": "8.43"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "8.45",
+       "dep": "8.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "8.47",
+       "dep": "8.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "8.50",
+       "dep": "8.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "8.52",
+       "dep": "8.52"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "8.54",
+       "dep": "8.54"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "8.55",
+       "dep": "8.55"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "8.56",
+       "dep": "8.56"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "8.58",
+       "dep": "8.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "9.00",
+       "dep": "9.00"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "9.03",
+       "dep": "9.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "9.05",
+       "dep": "9.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "9.06",
+       "dep": "9.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "9.11",
+       "dep": "9.11"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "9.13",
+       "dep": "9.13"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "9.14",
+       "dep": "9.14"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "9.15",
+       "dep": "9.15"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "9.16",
+       "dep": "9.16"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "9.17",
+       "dep": "9.17"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "9.18",
+       "dep": "9.18"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "9.20",
+       "dep": "9.20"
       }
      ],
      "valid": true
@@ -3756,18 +2781,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -3915,19 +2941,25 @@
      "valid": true
     },
     {
-     "corsa": "009053",
+     "corsa": "009061",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "12 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -3936,140 +2968,140 @@
       {
        "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
        "idx": 0,
-       "arr": "13.30",
-       "dep": "13.30"
+       "arr": "19.30",
+       "dep": "19.30"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 52)",
        "idx": 1,
-       "arr": "13.31",
-       "dep": "13.31"
+       "arr": "19.31",
+       "dep": "19.31"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 90)",
        "idx": 2,
-       "arr": "13.33",
-       "dep": "13.33"
+       "arr": "19.33",
+       "dep": "19.33"
       },
       {
        "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
        "idx": 3,
-       "arr": "13.35",
-       "dep": "13.35"
+       "arr": "19.35",
+       "dep": "19.35"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 14)",
        "idx": 4,
-       "arr": "13.37",
-       "dep": "13.37"
+       "arr": "19.37",
+       "dep": "19.37"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 102)",
        "idx": 5,
-       "arr": "13.40",
-       "dep": "13.40"
+       "arr": "19.40",
+       "dep": "19.40"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 128)",
        "idx": 6,
-       "arr": "13.42",
-       "dep": "13.42"
+       "arr": "19.42",
+       "dep": "19.42"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 158)",
        "idx": 7,
-       "arr": "13.44",
-       "dep": "13.44"
+       "arr": "19.44",
+       "dep": "19.44"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 184)",
        "idx": 8,
-       "arr": "13.45",
-       "dep": "13.45"
+       "arr": "19.45",
+       "dep": "19.45"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 34)",
        "idx": 9,
-       "arr": "13.46",
-       "dep": "13.46"
+       "arr": "19.46",
+       "dep": "19.46"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
        "idx": 10,
-       "arr": "13.48",
-       "dep": "13.48"
+       "arr": "19.48",
+       "dep": "19.48"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
        "idx": 11,
-       "arr": "13.50",
-       "dep": "13.50"
+       "arr": "19.50",
+       "dep": "19.50"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
        "idx": 12,
-       "arr": "13.53",
-       "dep": "13.53"
+       "arr": "19.53",
+       "dep": "19.53"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 178)",
        "idx": 13,
-       "arr": "13.55",
-       "dep": "13.55"
+       "arr": "19.55",
+       "dep": "19.55"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 204)",
        "idx": 14,
-       "arr": "13.56",
-       "dep": "13.56"
+       "arr": "19.56",
+       "dep": "19.56"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 272)",
        "idx": 15,
-       "arr": "14.01",
-       "dep": "14.01"
+       "arr": "20.01",
+       "dep": "20.01"
       },
       {
        "stop": "BELVEDERE (Via Siracusa (fronte 5))",
        "idx": 16,
-       "arr": "14.03",
-       "dep": "14.03"
+       "arr": "20.03",
+       "dep": "20.03"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 52)",
        "idx": 17,
-       "arr": "14.04",
-       "dep": "14.04"
+       "arr": "20.04",
+       "dep": "20.04"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 120)",
        "idx": 18,
-       "arr": "14.05",
-       "dep": "14.05"
+       "arr": "20.05",
+       "dep": "20.05"
       },
       {
        "stop": "BELVEDERE (Piazza Bonanno 1)",
        "idx": 19,
-       "arr": "14.06",
-       "dep": "14.06"
+       "arr": "20.06",
+       "dep": "20.06"
       },
       {
        "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
        "idx": 20,
-       "arr": "14.07",
-       "dep": "14.07"
+       "arr": "20.07",
+       "dep": "20.07"
       },
       {
        "stop": "BELVEDERE (Via Jonica 8)",
        "idx": 21,
-       "arr": "14.08",
-       "dep": "14.08"
+       "arr": "20.08",
+       "dep": "20.08"
       },
       {
        "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
        "idx": 22,
-       "arr": "14.10",
-       "dep": "14.10"
+       "arr": "20.10",
+       "dep": "20.10"
       }
      ],
      "valid": true
@@ -4080,14 +3112,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -4235,23 +3268,675 @@
      "valid": true
     },
     {
+     "corsa": "009023",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "6.50",
+       "dep": "6.50"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "6.51",
+       "dep": "6.51"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "6.53",
+       "dep": "6.53"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "6.55",
+       "dep": "6.55"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "6.57",
+       "dep": "6.57"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "7.00",
+       "dep": "7.00"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "7.02",
+       "dep": "7.02"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "7.04",
+       "dep": "7.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "7.05",
+       "dep": "7.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "7.06",
+       "dep": "7.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "7.08",
+       "dep": "7.08"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "7.10",
+       "dep": "7.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "7.13",
+       "dep": "7.13"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "7.15",
+       "dep": "7.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "7.16",
+       "dep": "7.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "7.21",
+       "dep": "7.21"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "7.23",
+       "dep": "7.23"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "7.24",
+       "dep": "7.24"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "7.25",
+       "dep": "7.25"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "7.26",
+       "dep": "7.26"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "7.27",
+       "dep": "7.27"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "7.28",
+       "dep": "7.28"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "7.30",
+       "dep": "7.30"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009055",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "15.00",
+       "dep": "15.00"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "15.01",
+       "dep": "15.01"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "15.03",
+       "dep": "15.03"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "15.05",
+       "dep": "15.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "15.07",
+       "dep": "15.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "15.10",
+       "dep": "15.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "15.12",
+       "dep": "15.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "15.14",
+       "dep": "15.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "15.15",
+       "dep": "15.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "15.16",
+       "dep": "15.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "15.18",
+       "dep": "15.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "15.20",
+       "dep": "15.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "15.23",
+       "dep": "15.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "15.25",
+       "dep": "15.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "15.26",
+       "dep": "15.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "15.31",
+       "dep": "15.31"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "15.33",
+       "dep": "15.33"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "15.34",
+       "dep": "15.34"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "15.35",
+       "dep": "15.35"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "15.36",
+       "dep": "15.36"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "15.37",
+       "dep": "15.37"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "15.38",
+       "dep": "15.38"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "15.40",
+       "dep": "15.40"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009065",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "6 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "19.40",
+       "dep": "19.40"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "19.41",
+       "dep": "19.41"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "19.43",
+       "dep": "19.43"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "19.45",
+       "dep": "19.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "19.47",
+       "dep": "19.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "19.50",
+       "dep": "19.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "19.52",
+       "dep": "19.52"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "19.54",
+       "dep": "19.54"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "19.55",
+       "dep": "19.55"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "19.56",
+       "dep": "19.56"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "19.58",
+       "dep": "19.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "20.00",
+       "dep": "20.00"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "20.03",
+       "dep": "20.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "20.05",
+       "dep": "20.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "20.06",
+       "dep": "20.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "20.11",
+       "dep": "20.11"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "20.13",
+       "dep": "20.13"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "20.14",
+       "dep": "20.14"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "20.15",
+       "dep": "20.15"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "20.16",
+       "dep": "20.16"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "20.17",
+       "dep": "20.17"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "20.18",
+       "dep": "20.18"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "20.20",
+       "dep": "20.20"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009013",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "15.10",
+       "dep": "15.10"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "15.11",
+       "dep": "15.11"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "15.13",
+       "dep": "15.13"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "15.15",
+       "dep": "15.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "15.17",
+       "dep": "15.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "15.20",
+       "dep": "15.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "15.22",
+       "dep": "15.22"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "15.24",
+       "dep": "15.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "15.25",
+       "dep": "15.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "15.26",
+       "dep": "15.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "15.28",
+       "dep": "15.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "15.30",
+       "dep": "15.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "15.33",
+       "dep": "15.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "15.35",
+       "dep": "15.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "15.36",
+       "dep": "15.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "15.41",
+       "dep": "15.41"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "15.43",
+       "dep": "15.43"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "15.44",
+       "dep": "15.44"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "15.45",
+       "dep": "15.45"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "15.46",
+       "dep": "15.46"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "15.47",
+       "dep": "15.47"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "15.48",
+       "dep": "15.48"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "15.50",
+       "dep": "15.50"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009005",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -4399,183 +4084,24 @@
      "valid": true
     },
     {
-     "corsa": "009057",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7009_13",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 0,
-       "arr": "16.30",
-       "dep": "16.30"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 52)",
-       "idx": 1,
-       "arr": "16.31",
-       "dep": "16.31"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 90)",
-       "idx": 2,
-       "arr": "16.33",
-       "dep": "16.33"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
-       "idx": 3,
-       "arr": "16.35",
-       "dep": "16.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 14)",
-       "idx": 4,
-       "arr": "16.37",
-       "dep": "16.37"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 5,
-       "arr": "16.40",
-       "dep": "16.40"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 6,
-       "arr": "16.42",
-       "dep": "16.42"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 7,
-       "arr": "16.44",
-       "dep": "16.44"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 8,
-       "arr": "16.45",
-       "dep": "16.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 9,
-       "arr": "16.46",
-       "dep": "16.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 10,
-       "arr": "16.48",
-       "dep": "16.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
-       "idx": 11,
-       "arr": "16.50",
-       "dep": "16.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
-       "idx": 12,
-       "arr": "16.53",
-       "dep": "16.53"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 178)",
-       "idx": 13,
-       "arr": "16.55",
-       "dep": "16.55"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 204)",
-       "idx": 14,
-       "arr": "16.56",
-       "dep": "16.56"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 272)",
-       "idx": 15,
-       "arr": "17.01",
-       "dep": "17.01"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
-       "idx": 16,
-       "arr": "17.03",
-       "dep": "17.03"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 52)",
-       "idx": 17,
-       "arr": "17.04",
-       "dep": "17.04"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 120)",
-       "idx": 18,
-       "arr": "17.05",
-       "dep": "17.05"
-      },
-      {
-       "stop": "BELVEDERE (Piazza Bonanno 1)",
-       "idx": 19,
-       "arr": "17.06",
-       "dep": "17.06"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
-       "idx": 20,
-       "arr": "17.07",
-       "dep": "17.07"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 8)",
-       "idx": 21,
-       "arr": "17.08",
-       "dep": "17.08"
-      },
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 22,
-       "arr": "17.10",
-       "dep": "17.10"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "009007",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -4723,18 +4249,504 @@
      "valid": true
     },
     {
+     "corsa": "009015",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "16.55",
+       "dep": "16.55"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "16.56",
+       "dep": "16.56"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "16.58",
+       "dep": "16.58"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "17.00",
+       "dep": "17.00"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "17.02",
+       "dep": "17.02"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "17.05",
+       "dep": "17.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "17.07",
+       "dep": "17.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "17.09",
+       "dep": "17.09"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "17.10",
+       "dep": "17.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "17.11",
+       "dep": "17.11"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "17.13",
+       "dep": "17.13"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "17.15",
+       "dep": "17.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "17.18",
+       "dep": "17.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "17.20",
+       "dep": "17.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "17.21",
+       "dep": "17.21"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "17.26",
+       "dep": "17.26"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "17.28",
+       "dep": "17.28"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "17.29",
+       "dep": "17.29"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "17.30",
+       "dep": "17.30"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "17.31",
+       "dep": "17.31"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "17.32",
+       "dep": "17.32"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "17.33",
+       "dep": "17.33"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "17.35",
+       "dep": "17.35"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009035",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "16.10",
+       "dep": "16.10"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "16.11",
+       "dep": "16.11"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "16.13",
+       "dep": "16.13"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "16.15",
+       "dep": "16.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "16.17",
+       "dep": "16.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "16.20",
+       "dep": "16.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "16.22",
+       "dep": "16.22"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "16.24",
+       "dep": "16.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "16.25",
+       "dep": "16.25"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "16.26",
+       "dep": "16.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "16.28",
+       "dep": "16.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "16.30",
+       "dep": "16.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "16.33",
+       "dep": "16.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "16.35",
+       "dep": "16.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "16.36",
+       "dep": "16.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "16.41",
+       "dep": "16.41"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "16.43",
+       "dep": "16.43"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "16.44",
+       "dep": "16.44"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "16.45",
+       "dep": "16.45"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "16.46",
+       "dep": "16.46"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "16.47",
+       "dep": "16.47"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "16.48",
+       "dep": "16.48"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "16.50",
+       "dep": "16.50"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009053",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7009_13",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 0,
+       "arr": "13.30",
+       "dep": "13.30"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 52)",
+       "idx": 1,
+       "arr": "13.31",
+       "dep": "13.31"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 90)",
+       "idx": 2,
+       "arr": "13.33",
+       "dep": "13.33"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Ospedale Umberto)",
+       "idx": 3,
+       "arr": "13.35",
+       "dep": "13.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 14)",
+       "idx": 4,
+       "arr": "13.37",
+       "dep": "13.37"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 5,
+       "arr": "13.40",
+       "dep": "13.40"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 6,
+       "arr": "13.42",
+       "dep": "13.42"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 7,
+       "arr": "13.44",
+       "dep": "13.44"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 8,
+       "arr": "13.45",
+       "dep": "13.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 9,
+       "arr": "13.46",
+       "dep": "13.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 10,
+       "arr": "13.48",
+       "dep": "13.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 87))",
+       "idx": 11,
+       "arr": "13.50",
+       "dep": "13.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 157))",
+       "idx": 12,
+       "arr": "13.53",
+       "dep": "13.53"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 178)",
+       "idx": 13,
+       "arr": "13.55",
+       "dep": "13.55"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 204)",
+       "idx": 14,
+       "arr": "13.56",
+       "dep": "13.56"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 272)",
+       "idx": 15,
+       "arr": "14.01",
+       "dep": "14.01"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa (fronte 5))",
+       "idx": 16,
+       "arr": "14.03",
+       "dep": "14.03"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 52)",
+       "idx": 17,
+       "arr": "14.04",
+       "dep": "14.04"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 120)",
+       "idx": 18,
+       "arr": "14.05",
+       "dep": "14.05"
+      },
+      {
+       "stop": "BELVEDERE (Piazza Bonanno 1)",
+       "idx": 19,
+       "arr": "14.06",
+       "dep": "14.06"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi (fronte 63))",
+       "idx": 20,
+       "arr": "14.07",
+       "dep": "14.07"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 8)",
+       "idx": 21,
+       "arr": "14.08",
+       "dep": "14.08"
+      },
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 22,
+       "arr": "14.10",
+       "dep": "14.10"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009067",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "5 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
@@ -4821,13 +4833,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "16 exact dates (merged templates)",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
@@ -4973,13 +4980,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "5 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
@@ -5023,14 +5025,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,
@@ -5201,20 +5204,20 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "12 exact dates from Albatross validities",
+      "raw": "12 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
        "2026-12-12",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -5380,23 +5383,207 @@
      "valid": true
     },
     {
+     "corsa": "009014",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "15.50",
+       "dep": "15.50"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "15.52",
+       "dep": "15.52"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "15.53",
+       "dep": "15.53"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "15.54",
+       "dep": "15.54"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "15.55",
+       "dep": "15.55"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "15.56",
+       "dep": "15.56"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "15.57",
+       "dep": "15.57"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "15.58",
+       "dep": "15.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "16.03",
+       "dep": "16.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "16.04",
+       "dep": "16.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "16.06",
+       "dep": "16.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "16.08",
+       "dep": "16.08"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "16.10",
+       "dep": "16.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "16.12",
+       "dep": "16.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "16.14",
+       "dep": "16.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "16.15",
+       "dep": "16.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "16.16",
+       "dep": "16.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "16.18",
+       "dep": "16.18"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "16.19",
+       "dep": "16.19"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "16.20",
+       "dep": "16.20"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "16.22",
+       "dep": "16.22"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "16.24",
+       "dep": "16.24"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "16.25",
+       "dep": "16.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "16.27",
+       "dep": "16.27"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "16.29",
+       "dep": "16.29"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "16.30",
+       "dep": "16.30"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009026",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -5567,18 +5754,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -5749,18 +5937,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -5931,18 +6120,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -6108,23 +6298,24 @@
      "valid": true
     },
     {
-     "corsa": "009014",
+     "corsa": "009004",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -6133,158 +6324,158 @@
       {
        "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
        "idx": 0,
-       "arr": "15.50",
-       "dep": "15.50"
+       "arr": "8.20",
+       "dep": "8.20"
       },
       {
        "stop": "BELVEDERE (Via Jonica 13)",
        "idx": 1,
-       "arr": "15.52",
-       "dep": "15.52"
+       "arr": "8.22",
+       "dep": "8.22"
       },
       {
        "stop": "BELVEDERE (Via De Gasperi 63)",
        "idx": 2,
-       "arr": "15.53",
-       "dep": "15.53"
+       "arr": "8.23",
+       "dep": "8.23"
       },
       {
        "stop": "BELVEDERE (Via De Gasperi 1)",
        "idx": 3,
-       "arr": "15.54",
-       "dep": "15.54"
+       "arr": "8.24",
+       "dep": "8.24"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 75)",
        "idx": 4,
-       "arr": "15.55",
-       "dep": "15.55"
+       "arr": "8.25",
+       "dep": "8.25"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 45)",
        "idx": 5,
-       "arr": "15.56",
-       "dep": "15.56"
+       "arr": "8.26",
+       "dep": "8.26"
       },
       {
        "stop": "BELVEDERE (Via Siracusa 5)",
        "idx": 6,
-       "arr": "15.57",
-       "dep": "15.57"
+       "arr": "8.27",
+       "dep": "8.27"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 253)",
        "idx": 7,
-       "arr": "15.58",
-       "dep": "15.58"
+       "arr": "8.28",
+       "dep": "8.28"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
        "idx": 8,
-       "arr": "16.03",
-       "dep": "16.03"
+       "arr": "8.33",
+       "dep": "8.33"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
        "idx": 9,
-       "arr": "16.04",
-       "dep": "16.04"
+       "arr": "8.34",
+       "dep": "8.34"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 157)",
        "idx": 10,
-       "arr": "16.06",
-       "dep": "16.06"
+       "arr": "8.36",
+       "dep": "8.36"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 87)",
        "idx": 11,
-       "arr": "16.08",
-       "dep": "16.08"
+       "arr": "8.38",
+       "dep": "8.38"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
        "idx": 12,
-       "arr": "16.10",
-       "dep": "16.10"
+       "arr": "8.40",
+       "dep": "8.40"
       },
       {
        "stop": "SIRACUSA (Viale Epipoli 35)",
        "idx": 13,
-       "arr": "16.12",
-       "dep": "16.12"
+       "arr": "8.42",
+       "dep": "8.42"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 75 B)",
        "idx": 14,
-       "arr": "16.14",
-       "dep": "16.14"
+       "arr": "8.44",
+       "dep": "8.44"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 51 L)",
        "idx": 15,
-       "arr": "16.15",
-       "dep": "16.15"
+       "arr": "8.45",
+       "dep": "8.45"
       },
       {
        "stop": "SIRACUSA (Viale Teracati 37)",
        "idx": 16,
-       "arr": "16.16",
-       "dep": "16.16"
+       "arr": "8.46",
+       "dep": "8.46"
       },
       {
        "stop": "SIRACUSA (Viale Teracati (fronte 46))",
        "idx": 17,
-       "arr": "16.18",
-       "dep": "16.18"
+       "arr": "8.48",
+       "dep": "8.48"
       },
       {
        "stop": "SIRACUSA (Corso Gelone (fronte 134))",
        "idx": 18,
-       "arr": "16.19",
-       "dep": "16.19"
+       "arr": "8.49",
+       "dep": "8.49"
       },
       {
        "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
        "idx": 19,
-       "arr": "16.20",
-       "dep": "16.20"
+       "arr": "8.50",
+       "dep": "8.50"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 69)",
        "idx": 20,
-       "arr": "16.22",
-       "dep": "16.22"
+       "arr": "8.52",
+       "dep": "8.52"
       },
       {
        "stop": "SIRACUSA (Corso Gelone 27)",
        "idx": 21,
-       "arr": "16.24",
-       "dep": "16.24"
+       "arr": "8.54",
+       "dep": "8.54"
       },
       {
        "stop": "SIRACUSA (Via Catania 11)",
        "idx": 22,
-       "arr": "16.25",
-       "dep": "16.25"
+       "arr": "8.55",
+       "dep": "8.55"
       },
       {
        "stop": "SIRACUSA (Via Malta 29)",
        "idx": 23,
-       "arr": "16.27",
-       "dep": "16.27"
+       "arr": "8.57",
+       "dep": "8.57"
       },
       {
        "stop": "SIRACUSA (Corso Umberto I 24)",
        "idx": 24,
-       "arr": "16.29",
-       "dep": "16.29"
+       "arr": "8.59",
+       "dep": "8.59"
       },
       {
        "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
        "idx": 25,
-       "arr": "16.30",
-       "dep": "16.30"
+       "arr": "9.00",
+       "dep": "9.00"
       }
      ],
      "valid": true
@@ -6295,18 +6486,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -6477,18 +6669,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -6654,383 +6847,24 @@
      "valid": true
     },
     {
-     "corsa": "009004",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "8.20",
-       "dep": "8.20"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "8.22",
-       "dep": "8.22"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "8.23",
-       "dep": "8.23"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "8.24",
-       "dep": "8.24"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "8.25",
-       "dep": "8.25"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "8.26",
-       "dep": "8.26"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "8.27",
-       "dep": "8.27"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "8.28",
-       "dep": "8.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "8.33",
-       "dep": "8.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "8.34",
-       "dep": "8.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "8.36",
-       "dep": "8.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "8.38",
-       "dep": "8.38"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "8.40",
-       "dep": "8.40"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "8.42",
-       "dep": "8.42"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "8.44",
-       "dep": "8.44"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "8.45",
-       "dep": "8.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "8.46",
-       "dep": "8.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "8.48",
-       "dep": "8.48"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "8.49",
-       "dep": "8.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "8.50",
-       "dep": "8.50"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "8.52",
-       "dep": "8.52"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "8.54",
-       "dep": "8.54"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "8.55",
-       "dep": "8.55"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "8.57",
-       "dep": "8.57"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "8.59",
-       "dep": "8.59"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "9.00",
-       "dep": "9.00"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009046",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "8.10",
-       "dep": "8.10"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "8.12",
-       "dep": "8.12"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "8.13",
-       "dep": "8.13"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "8.14",
-       "dep": "8.14"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "8.15",
-       "dep": "8.15"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "8.16",
-       "dep": "8.16"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "8.17",
-       "dep": "8.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "8.18",
-       "dep": "8.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "8.23",
-       "dep": "8.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "8.24",
-       "dep": "8.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "8.26",
-       "dep": "8.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "8.28",
-       "dep": "8.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "8.30",
-       "dep": "8.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "8.32",
-       "dep": "8.32"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "8.34",
-       "dep": "8.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "8.35",
-       "dep": "8.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "8.36",
-       "dep": "8.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "8.38",
-       "dep": "8.38"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "8.39",
-       "dep": "8.39"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "8.40",
-       "dep": "8.40"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "8.42",
-       "dep": "8.42"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "8.44",
-       "dep": "8.44"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "8.45",
-       "dep": "8.45"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "8.47",
-       "dep": "8.47"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "8.49",
-       "dep": "8.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "8.50",
-       "dep": "8.50"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "009008",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -7196,19 +7030,382 @@
      "valid": true
     },
     {
+     "corsa": "009028",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "10.50",
+       "dep": "10.50"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "10.52",
+       "dep": "10.52"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "10.53",
+       "dep": "10.53"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "10.54",
+       "dep": "10.54"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "10.55",
+       "dep": "10.55"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "10.56",
+       "dep": "10.56"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "10.57",
+       "dep": "10.57"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "10.58",
+       "dep": "10.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "11.03",
+       "dep": "11.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "11.04",
+       "dep": "11.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "11.06",
+       "dep": "11.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "11.08",
+       "dep": "11.08"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "11.10",
+       "dep": "11.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "11.12",
+       "dep": "11.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "11.14",
+       "dep": "11.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "11.15",
+       "dep": "11.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "11.16",
+       "dep": "11.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "11.18",
+       "dep": "11.18"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "11.19",
+       "dep": "11.19"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "11.20",
+       "dep": "11.20"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "11.22",
+       "dep": "11.22"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "11.24",
+       "dep": "11.24"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "11.25",
+       "dep": "11.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "11.27",
+       "dep": "11.27"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "11.29",
+       "dep": "11.29"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "11.30",
+       "dep": "11.30"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009046",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "8.10",
+       "dep": "8.10"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "8.12",
+       "dep": "8.12"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "8.13",
+       "dep": "8.13"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "8.14",
+       "dep": "8.14"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "8.15",
+       "dep": "8.15"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "8.16",
+       "dep": "8.16"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "8.17",
+       "dep": "8.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "8.18",
+       "dep": "8.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "8.23",
+       "dep": "8.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "8.24",
+       "dep": "8.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "8.26",
+       "dep": "8.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "8.28",
+       "dep": "8.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "8.30",
+       "dep": "8.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "8.32",
+       "dep": "8.32"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "8.34",
+       "dep": "8.34"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "8.35",
+       "dep": "8.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "8.36",
+       "dep": "8.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "8.38",
+       "dep": "8.38"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "8.39",
+       "dep": "8.39"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "8.40",
+       "dep": "8.40"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "8.42",
+       "dep": "8.42"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "8.44",
+       "dep": "8.44"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "8.45",
+       "dep": "8.45"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "8.47",
+       "dep": "8.47"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "8.49",
+       "dep": "8.49"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "8.50",
+       "dep": "8.50"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009048",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,
@@ -7374,23 +7571,381 @@
      "valid": true
     },
     {
+     "corsa": "009064",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "21.40",
+       "dep": "21.40"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "21.42",
+       "dep": "21.42"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "21.43",
+       "dep": "21.43"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "21.44",
+       "dep": "21.44"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "21.45",
+       "dep": "21.45"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "21.46",
+       "dep": "21.46"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "21.47",
+       "dep": "21.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "21.48",
+       "dep": "21.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "21.53",
+       "dep": "21.53"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "21.54",
+       "dep": "21.54"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "21.56",
+       "dep": "21.56"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "21.58",
+       "dep": "21.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "22.00",
+       "dep": "22.00"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "22.02",
+       "dep": "22.02"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "22.04",
+       "dep": "22.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "22.05",
+       "dep": "22.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "22.06",
+       "dep": "22.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "22.08",
+       "dep": "22.08"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "22.09",
+       "dep": "22.09"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "22.10",
+       "dep": "22.10"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "22.12",
+       "dep": "22.12"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "22.14",
+       "dep": "22.14"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "22.15",
+       "dep": "22.15"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "22.17",
+       "dep": "22.17"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "22.19",
+       "dep": "22.19"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "22.20",
+       "dep": "22.20"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "009066",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "6 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "20.20",
+       "dep": "20.20"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "20.22",
+       "dep": "20.22"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "20.23",
+       "dep": "20.23"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "20.24",
+       "dep": "20.24"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "20.25",
+       "dep": "20.25"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "20.26",
+       "dep": "20.26"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "20.27",
+       "dep": "20.27"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "20.28",
+       "dep": "20.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "20.33",
+       "dep": "20.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "20.34",
+       "dep": "20.34"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "20.36",
+       "dep": "20.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "20.38",
+       "dep": "20.38"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "20.40",
+       "dep": "20.40"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "20.42",
+       "dep": "20.42"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "20.44",
+       "dep": "20.44"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "20.45",
+       "dep": "20.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "20.46",
+       "dep": "20.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "20.48",
+       "dep": "20.48"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "20.49",
+       "dep": "20.49"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "20.50",
+       "dep": "20.50"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "20.52",
+       "dep": "20.52"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "20.54",
+       "dep": "20.54"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "20.55",
+       "dep": "20.55"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "20.57",
+       "dep": "20.57"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "20.59",
+       "dep": "20.59"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "21.00",
+       "dep": "21.00"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009016",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -7556,23 +8111,207 @@
      "valid": true
     },
     {
+     "corsa": "009034",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "15.20",
+       "dep": "15.20"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "15.22",
+       "dep": "15.22"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "15.23",
+       "dep": "15.23"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "15.24",
+       "dep": "15.24"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "15.25",
+       "dep": "15.25"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "15.26",
+       "dep": "15.26"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "15.27",
+       "dep": "15.27"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "15.28",
+       "dep": "15.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "15.33",
+       "dep": "15.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "15.34",
+       "dep": "15.34"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "15.36",
+       "dep": "15.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "15.38",
+       "dep": "15.38"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "15.40",
+       "dep": "15.40"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "15.42",
+       "dep": "15.42"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "15.44",
+       "dep": "15.44"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "15.45",
+       "dep": "15.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "15.46",
+       "dep": "15.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "15.48",
+       "dep": "15.48"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "15.49",
+       "dep": "15.49"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "15.50",
+       "dep": "15.50"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "15.52",
+       "dep": "15.52"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "15.54",
+       "dep": "15.54"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "15.55",
+       "dep": "15.55"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "15.57",
+       "dep": "15.57"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "15.59",
+       "dep": "15.59"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "16.00",
+       "dep": "16.00"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009018",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -7738,19 +8477,203 @@
      "valid": true
     },
     {
+     "corsa": "009002",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "6.50",
+       "dep": "6.50"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "6.52",
+       "dep": "6.52"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "6.53",
+       "dep": "6.53"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "6.54",
+       "dep": "6.54"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "6.55",
+       "dep": "6.55"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "6.56",
+       "dep": "6.56"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "6.57",
+       "dep": "6.57"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "6.58",
+       "dep": "6.58"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "7.03",
+       "dep": "7.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "7.04",
+       "dep": "7.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "7.06",
+       "dep": "7.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "7.08",
+       "dep": "7.08"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "7.10",
+       "dep": "7.10"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "7.12",
+       "dep": "7.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "7.14",
+       "dep": "7.14"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "7.15",
+       "dep": "7.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "7.16",
+       "dep": "7.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "7.18",
+       "dep": "7.18"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "7.19",
+       "dep": "7.19"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "7.20",
+       "dep": "7.20"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "7.22",
+       "dep": "7.22"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "7.24",
+       "dep": "7.24"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "7.25",
+       "dep": "7.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "7.27",
+       "dep": "7.27"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "7.29",
+       "dep": "7.29"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "7.30",
+       "dep": "7.30"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009044",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,
@@ -7921,14 +8844,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,
@@ -8094,1275 +9018,20 @@
      "valid": true
     },
     {
-     "corsa": "009028",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "10.50",
-       "dep": "10.50"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "10.52",
-       "dep": "10.52"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "10.53",
-       "dep": "10.53"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "10.54",
-       "dep": "10.54"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "10.55",
-       "dep": "10.55"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "10.56",
-       "dep": "10.56"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "10.57",
-       "dep": "10.57"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "10.58",
-       "dep": "10.58"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "11.03",
-       "dep": "11.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "11.04",
-       "dep": "11.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "11.06",
-       "dep": "11.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "11.08",
-       "dep": "11.08"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "11.10",
-       "dep": "11.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "11.12",
-       "dep": "11.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "11.14",
-       "dep": "11.14"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "11.15",
-       "dep": "11.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "11.16",
-       "dep": "11.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "11.18",
-       "dep": "11.18"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "11.19",
-       "dep": "11.19"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "11.20",
-       "dep": "11.20"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "11.22",
-       "dep": "11.22"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "11.24",
-       "dep": "11.24"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "11.25",
-       "dep": "11.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "11.27",
-       "dep": "11.27"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "11.29",
-       "dep": "11.29"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "11.30",
-       "dep": "11.30"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009050",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "11.10",
-       "dep": "11.10"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "11.12",
-       "dep": "11.12"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "11.13",
-       "dep": "11.13"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "11.14",
-       "dep": "11.14"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "11.15",
-       "dep": "11.15"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "11.16",
-       "dep": "11.16"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "11.17",
-       "dep": "11.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "11.18",
-       "dep": "11.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "11.23",
-       "dep": "11.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "11.24",
-       "dep": "11.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "11.26",
-       "dep": "11.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "11.28",
-       "dep": "11.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "11.30",
-       "dep": "11.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "11.32",
-       "dep": "11.32"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "11.34",
-       "dep": "11.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "11.35",
-       "dep": "11.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "11.36",
-       "dep": "11.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "11.38",
-       "dep": "11.38"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "11.39",
-       "dep": "11.39"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "11.40",
-       "dep": "11.40"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "11.42",
-       "dep": "11.42"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "11.44",
-       "dep": "11.44"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "11.45",
-       "dep": "11.45"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "11.47",
-       "dep": "11.47"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "11.49",
-       "dep": "11.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "11.50",
-       "dep": "11.50"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009034",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "15.20",
-       "dep": "15.20"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "15.22",
-       "dep": "15.22"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "15.23",
-       "dep": "15.23"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "15.24",
-       "dep": "15.24"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "15.25",
-       "dep": "15.25"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "15.26",
-       "dep": "15.26"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "15.27",
-       "dep": "15.27"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "15.28",
-       "dep": "15.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "15.33",
-       "dep": "15.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "15.34",
-       "dep": "15.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "15.36",
-       "dep": "15.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "15.38",
-       "dep": "15.38"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "15.40",
-       "dep": "15.40"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "15.42",
-       "dep": "15.42"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "15.44",
-       "dep": "15.44"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "15.45",
-       "dep": "15.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "15.46",
-       "dep": "15.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "15.48",
-       "dep": "15.48"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "15.49",
-       "dep": "15.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "15.50",
-       "dep": "15.50"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "15.52",
-       "dep": "15.52"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "15.54",
-       "dep": "15.54"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "15.55",
-       "dep": "15.55"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "15.57",
-       "dep": "15.57"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "15.59",
-       "dep": "15.59"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "16.00",
-       "dep": "16.00"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009066",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "4 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "20.20",
-       "dep": "20.20"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "20.22",
-       "dep": "20.22"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "20.23",
-       "dep": "20.23"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "20.24",
-       "dep": "20.24"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "20.25",
-       "dep": "20.25"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "20.26",
-       "dep": "20.26"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "20.27",
-       "dep": "20.27"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "20.28",
-       "dep": "20.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "20.33",
-       "dep": "20.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "20.34",
-       "dep": "20.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "20.36",
-       "dep": "20.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "20.38",
-       "dep": "20.38"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "20.40",
-       "dep": "20.40"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "20.42",
-       "dep": "20.42"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "20.44",
-       "dep": "20.44"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "20.45",
-       "dep": "20.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "20.46",
-       "dep": "20.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "20.48",
-       "dep": "20.48"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "20.49",
-       "dep": "20.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "20.50",
-       "dep": "20.50"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "20.52",
-       "dep": "20.52"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "20.54",
-       "dep": "20.54"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "20.55",
-       "dep": "20.55"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "20.57",
-       "dep": "20.57"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "20.59",
-       "dep": "20.59"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "21.00",
-       "dep": "21.00"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009002",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "6.50",
-       "dep": "6.50"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "6.52",
-       "dep": "6.52"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "6.53",
-       "dep": "6.53"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "6.54",
-       "dep": "6.54"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "6.55",
-       "dep": "6.55"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "6.56",
-       "dep": "6.56"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "6.57",
-       "dep": "6.57"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "6.58",
-       "dep": "6.58"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "7.03",
-       "dep": "7.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "7.04",
-       "dep": "7.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "7.06",
-       "dep": "7.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "7.08",
-       "dep": "7.08"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "7.10",
-       "dep": "7.10"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "7.12",
-       "dep": "7.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "7.14",
-       "dep": "7.14"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "7.15",
-       "dep": "7.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "7.16",
-       "dep": "7.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "7.18",
-       "dep": "7.18"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "7.19",
-       "dep": "7.19"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "7.20",
-       "dep": "7.20"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "7.22",
-       "dep": "7.22"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "7.24",
-       "dep": "7.24"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "7.25",
-       "dep": "7.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "7.27",
-       "dep": "7.27"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "7.29",
-       "dep": "7.29"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "7.30",
-       "dep": "7.30"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009058",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "17.10",
-       "dep": "17.10"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "17.12",
-       "dep": "17.12"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "17.13",
-       "dep": "17.13"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "17.14",
-       "dep": "17.14"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "17.15",
-       "dep": "17.15"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "17.16",
-       "dep": "17.16"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "17.17",
-       "dep": "17.17"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "17.18",
-       "dep": "17.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "17.23",
-       "dep": "17.23"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "17.24",
-       "dep": "17.24"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "17.26",
-       "dep": "17.26"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "17.28",
-       "dep": "17.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "17.30",
-       "dep": "17.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "17.32",
-       "dep": "17.32"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "17.34",
-       "dep": "17.34"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "17.35",
-       "dep": "17.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "17.36",
-       "dep": "17.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "17.38",
-       "dep": "17.38"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "17.39",
-       "dep": "17.39"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "17.40",
-       "dep": "17.40"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "17.42",
-       "dep": "17.42"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "17.44",
-       "dep": "17.44"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "17.45",
-       "dep": "17.45"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "17.47",
-       "dep": "17.47"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "17.49",
-       "dep": "17.49"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "17.50",
-       "dep": "17.50"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "009064",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-12",
-       "2026-12-13"
-      ]
-     },
-     "reverse": true,
-     "variant": "SR7009_14",
-     "stops": [
-      {
-       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
-       "idx": 0,
-       "arr": "21.40",
-       "dep": "21.40"
-      },
-      {
-       "stop": "BELVEDERE (Via Jonica 13)",
-       "idx": 1,
-       "arr": "21.42",
-       "dep": "21.42"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 63)",
-       "idx": 2,
-       "arr": "21.43",
-       "dep": "21.43"
-      },
-      {
-       "stop": "BELVEDERE (Via De Gasperi 1)",
-       "idx": 3,
-       "arr": "21.44",
-       "dep": "21.44"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 75)",
-       "idx": 4,
-       "arr": "21.45",
-       "dep": "21.45"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 45)",
-       "idx": 5,
-       "arr": "21.46",
-       "dep": "21.46"
-      },
-      {
-       "stop": "BELVEDERE (Via Siracusa 5)",
-       "idx": 6,
-       "arr": "21.47",
-       "dep": "21.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 253)",
-       "idx": 7,
-       "arr": "21.48",
-       "dep": "21.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
-       "idx": 8,
-       "arr": "21.53",
-       "dep": "21.53"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
-       "idx": 9,
-       "arr": "21.54",
-       "dep": "21.54"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 157)",
-       "idx": 10,
-       "arr": "21.56",
-       "dep": "21.56"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 87)",
-       "idx": 11,
-       "arr": "21.58",
-       "dep": "21.58"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
-       "idx": 12,
-       "arr": "22.00",
-       "dep": "22.00"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 35)",
-       "idx": 13,
-       "arr": "22.02",
-       "dep": "22.02"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 14,
-       "arr": "22.04",
-       "dep": "22.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 51 L)",
-       "idx": 15,
-       "arr": "22.05",
-       "dep": "22.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 37)",
-       "idx": 16,
-       "arr": "22.06",
-       "dep": "22.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
-       "idx": 17,
-       "arr": "22.08",
-       "dep": "22.08"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
-       "idx": 18,
-       "arr": "22.09",
-       "dep": "22.09"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
-       "idx": 19,
-       "arr": "22.10",
-       "dep": "22.10"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 69)",
-       "idx": 20,
-       "arr": "22.12",
-       "dep": "22.12"
-      },
-      {
-       "stop": "SIRACUSA (Corso Gelone 27)",
-       "idx": 21,
-       "arr": "22.14",
-       "dep": "22.14"
-      },
-      {
-       "stop": "SIRACUSA (Via Catania 11)",
-       "idx": 22,
-       "arr": "22.15",
-       "dep": "22.15"
-      },
-      {
-       "stop": "SIRACUSA (Via Malta 29)",
-       "idx": 23,
-       "arr": "22.17",
-       "dep": "22.17"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I 24)",
-       "idx": 24,
-       "arr": "22.19",
-       "dep": "22.19"
-      },
-      {
-       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
-       "idx": 25,
-       "arr": "22.20",
-       "dep": "22.20"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "009054",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,
@@ -9528,23 +9197,203 @@
      "valid": true
     },
     {
+     "corsa": "009050",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "11.10",
+       "dep": "11.10"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "11.12",
+       "dep": "11.12"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "11.13",
+       "dep": "11.13"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "11.14",
+       "dep": "11.14"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "11.15",
+       "dep": "11.15"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "11.16",
+       "dep": "11.16"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "11.17",
+       "dep": "11.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "11.18",
+       "dep": "11.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "11.23",
+       "dep": "11.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "11.24",
+       "dep": "11.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "11.26",
+       "dep": "11.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "11.28",
+       "dep": "11.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "11.30",
+       "dep": "11.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "11.32",
+       "dep": "11.32"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "11.34",
+       "dep": "11.34"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "11.35",
+       "dep": "11.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "11.36",
+       "dep": "11.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "11.38",
+       "dep": "11.38"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "11.39",
+       "dep": "11.39"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "11.40",
+       "dep": "11.40"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "11.42",
+       "dep": "11.42"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "11.44",
+       "dep": "11.44"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "11.45",
+       "dep": "11.45"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "11.47",
+       "dep": "11.47"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "11.49",
+       "dep": "11.49"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "11.50",
+       "dep": "11.50"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009006",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": true,
@@ -9710,19 +9559,199 @@
      "valid": true
     },
     {
+     "corsa": "009058",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "7 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-08",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
+      ]
+     },
+     "reverse": true,
+     "variant": "SR7009_14",
+     "stops": [
+      {
+       "stop": "MELILLI (Città Giardino(Via Genova 22-30))",
+       "idx": 0,
+       "arr": "17.10",
+       "dep": "17.10"
+      },
+      {
+       "stop": "BELVEDERE (Via Jonica 13)",
+       "idx": 1,
+       "arr": "17.12",
+       "dep": "17.12"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 63)",
+       "idx": 2,
+       "arr": "17.13",
+       "dep": "17.13"
+      },
+      {
+       "stop": "BELVEDERE (Via De Gasperi 1)",
+       "idx": 3,
+       "arr": "17.14",
+       "dep": "17.14"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 75)",
+       "idx": 4,
+       "arr": "17.15",
+       "dep": "17.15"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 45)",
+       "idx": 5,
+       "arr": "17.16",
+       "dep": "17.16"
+      },
+      {
+       "stop": "BELVEDERE (Via Siracusa 5)",
+       "idx": 6,
+       "arr": "17.17",
+       "dep": "17.17"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 253)",
+       "idx": 7,
+       "arr": "17.18",
+       "dep": "17.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 204))",
+       "idx": 8,
+       "arr": "17.23",
+       "dep": "17.23"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli (fronte 176))",
+       "idx": 9,
+       "arr": "17.24",
+       "dep": "17.24"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 157)",
+       "idx": 10,
+       "arr": "17.26",
+       "dep": "17.26"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 87)",
+       "idx": 11,
+       "arr": "17.28",
+       "dep": "17.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli(fronte Osp.Rizza))",
+       "idx": 12,
+       "arr": "17.30",
+       "dep": "17.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 35)",
+       "idx": 13,
+       "arr": "17.32",
+       "dep": "17.32"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 14,
+       "arr": "17.34",
+       "dep": "17.34"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 51 L)",
+       "idx": 15,
+       "arr": "17.35",
+       "dep": "17.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 37)",
+       "idx": 16,
+       "arr": "17.36",
+       "dep": "17.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati (fronte 46))",
+       "idx": 17,
+       "arr": "17.38",
+       "dep": "17.38"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (fronte 134))",
+       "idx": 18,
+       "arr": "17.39",
+       "dep": "17.39"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone (Chiesa S.Rita))",
+       "idx": 19,
+       "arr": "17.40",
+       "dep": "17.40"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 69)",
+       "idx": 20,
+       "arr": "17.42",
+       "dep": "17.42"
+      },
+      {
+       "stop": "SIRACUSA (Corso Gelone 27)",
+       "idx": 21,
+       "arr": "17.44",
+       "dep": "17.44"
+      },
+      {
+       "stop": "SIRACUSA (Via Catania 11)",
+       "idx": 22,
+       "arr": "17.45",
+       "dep": "17.45"
+      },
+      {
+       "stop": "SIRACUSA (Via Malta 29)",
+       "idx": 23,
+       "arr": "17.47",
+       "dep": "17.47"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I 24)",
+       "idx": 24,
+       "arr": "17.49",
+       "dep": "17.49"
+      },
+      {
+       "stop": "SIRACUSA (Corso Umberto I (fronte 138))",
+       "idx": 25,
+       "arr": "17.50",
+       "dep": "17.50"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "009056",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": true,

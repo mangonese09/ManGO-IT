@@ -67,23 +67,757 @@
    ],
    "trips": [
     {
+     "corsa": "004005",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "11 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-07",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7004_12",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 0,
+       "arr": "10.45",
+       "dep": "10.45"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
+       "idx": 1,
+       "arr": "10.46",
+       "dep": "10.46"
+      },
+      {
+       "stop": "SIRACUSA (Via Costanza Bruno 43)",
+       "idx": 2,
+       "arr": "10.47",
+       "dep": "10.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 3,
+       "arr": "10.48",
+       "dep": "10.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 4,
+       "arr": "10.49",
+       "dep": "10.49"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 5,
+       "arr": "10.50",
+       "dep": "10.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 6,
+       "arr": "10.51",
+       "dep": "10.51"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 7,
+       "arr": "10.52",
+       "dep": "10.52"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 8,
+       "arr": "10.53",
+       "dep": "10.53"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
+       "idx": 9,
+       "arr": "10.54",
+       "dep": "10.54"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
+       "idx": 10,
+       "arr": "10.55",
+       "dep": "10.55"
+      },
+      {
+       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
+       "idx": 11,
+       "arr": "10.55",
+       "dep": "10.55"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 4)",
+       "idx": 12,
+       "arr": "10.56",
+       "dep": "10.56"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 8)",
+       "idx": 13,
+       "arr": "10.57",
+       "dep": "10.57"
+      },
+      {
+       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
+       "idx": 14,
+       "arr": "10.58",
+       "dep": "10.58"
+      },
+      {
+       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
+       "idx": 15,
+       "arr": "10.59",
+       "dep": "10.59"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti 2)",
+       "idx": 16,
+       "arr": "11.00",
+       "dep": "11.00"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti (fronte 7))",
+       "idx": 17,
+       "arr": "11.01",
+       "dep": "11.01"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela, 9)",
+       "idx": 18,
+       "arr": "11.03",
+       "dep": "11.03"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela fronte 9)",
+       "idx": 19,
+       "arr": "11.05",
+       "dep": "11.05"
+      },
+      {
+       "stop": "SIRACUSA (Via Fava 3)",
+       "idx": 20,
+       "arr": "11.07",
+       "dep": "11.07"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 3)",
+       "idx": 21,
+       "arr": "11.08",
+       "dep": "11.08"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 17)",
+       "idx": 22,
+       "arr": "11.09",
+       "dep": "11.09"
+      },
+      {
+       "stop": "SIRACUSA (Via Lo Surdo 11)",
+       "idx": 23,
+       "arr": "11.10",
+       "dep": "11.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Meli (fronte 2))",
+       "idx": 24,
+       "arr": "11.10",
+       "dep": "11.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 15)",
+       "idx": 25,
+       "arr": "11.11",
+       "dep": "11.11"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
+       "idx": 26,
+       "arr": "11.12",
+       "dep": "11.12"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 191)",
+       "idx": 27,
+       "arr": "11.13",
+       "dep": "11.13"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 159)",
+       "idx": 28,
+       "arr": "11.15",
+       "dep": "11.15"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
+       "idx": 29,
+       "arr": "11.16",
+       "dep": "11.16"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 30,
+       "arr": "11.18",
+       "dep": "11.18"
+      },
+      {
+       "stop": "SIRACUSA (Viale S.Panagia 16)",
+       "idx": 31,
+       "arr": "11.20",
+       "dep": "11.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 211 B)",
+       "idx": 32,
+       "arr": "11.20",
+       "dep": "11.20"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
+       "idx": 33,
+       "arr": "11.21",
+       "dep": "11.21"
+      },
+      {
+       "stop": "SIRACUSA (Viale Polibio 44)",
+       "idx": 34,
+       "arr": "11.21",
+       "dep": "11.21"
+      },
+      {
+       "stop": "SIRACUSA (Viale Zecchino 168)",
+       "idx": 35,
+       "arr": "11.23",
+       "dep": "11.23"
+      },
+      {
+       "stop": "SIRACUSA (Via Alcibiade 34)",
+       "idx": 36,
+       "arr": "11.24",
+       "dep": "11.24"
+      },
+      {
+       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
+       "idx": 37,
+       "arr": "11.25",
+       "dep": "11.25"
+      },
+      {
+       "stop": "SIRACUSA (Largo dei servi di Maria)",
+       "idx": 38,
+       "arr": "11.27",
+       "dep": "11.27"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
+       "idx": 39,
+       "arr": "11.27",
+       "dep": "11.27"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
+       "idx": 40,
+       "arr": "11.28",
+       "dep": "11.28"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi 4)",
+       "idx": 41,
+       "arr": "11.28",
+       "dep": "11.28"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi fronte 13)",
+       "idx": 42,
+       "arr": "11.29",
+       "dep": "11.29"
+      },
+      {
+       "stop": "SIRACUSA (Via Algeri 71)",
+       "idx": 43,
+       "arr": "11.30",
+       "dep": "11.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 65)",
+       "idx": 44,
+       "arr": "11.30",
+       "dep": "11.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
+       "idx": 45,
+       "arr": "11.31",
+       "dep": "11.31"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
+       "idx": 46,
+       "arr": "11.32",
+       "dep": "11.32"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 21)",
+       "idx": 47,
+       "arr": "11.33",
+       "dep": "11.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 89)",
+       "idx": 48,
+       "arr": "11.35",
+       "dep": "11.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 85)",
+       "idx": 49,
+       "arr": "11.36",
+       "dep": "11.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 13 C)",
+       "idx": 50,
+       "arr": "11.36",
+       "dep": "11.36"
+      },
+      {
+       "stop": "SIRACUSA (Via Concetto Lo Bello)",
+       "idx": 51,
+       "arr": "11.37",
+       "dep": "11.37"
+      },
+      {
+       "stop": "SIRACUSA (Via Tucidide)",
+       "idx": 52,
+       "arr": "11.38",
+       "dep": "11.38"
+      },
+      {
+       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
+       "idx": 53,
+       "arr": "11.38",
+       "dep": "11.38"
+      },
+      {
+       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
+       "idx": 54,
+       "arr": "11.39",
+       "dep": "11.39"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 55,
+       "arr": "11.40",
+       "dep": "11.40"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "004008",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "18 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7004_12",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 0,
+       "arr": "14.00",
+       "dep": "14.00"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
+       "idx": 1,
+       "arr": "14.01",
+       "dep": "14.01"
+      },
+      {
+       "stop": "SIRACUSA (Via Costanza Bruno 43)",
+       "idx": 2,
+       "arr": "14.02",
+       "dep": "14.02"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 3,
+       "arr": "14.03",
+       "dep": "14.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 4,
+       "arr": "14.04",
+       "dep": "14.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 5,
+       "arr": "14.05",
+       "dep": "14.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 6,
+       "arr": "14.06",
+       "dep": "14.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 7,
+       "arr": "14.07",
+       "dep": "14.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 8,
+       "arr": "14.08",
+       "dep": "14.08"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
+       "idx": 9,
+       "arr": "14.09",
+       "dep": "14.09"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
+       "idx": 10,
+       "arr": "14.10",
+       "dep": "14.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
+       "idx": 11,
+       "arr": "14.10",
+       "dep": "14.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 4)",
+       "idx": 12,
+       "arr": "14.11",
+       "dep": "14.11"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 8)",
+       "idx": 13,
+       "arr": "14.12",
+       "dep": "14.12"
+      },
+      {
+       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
+       "idx": 14,
+       "arr": "14.13",
+       "dep": "14.13"
+      },
+      {
+       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
+       "idx": 15,
+       "arr": "14.14",
+       "dep": "14.14"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti 2)",
+       "idx": 16,
+       "arr": "14.15",
+       "dep": "14.15"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti (fronte 7))",
+       "idx": 17,
+       "arr": "14.16",
+       "dep": "14.16"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela, 9)",
+       "idx": 18,
+       "arr": "14.18",
+       "dep": "14.18"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela fronte 9)",
+       "idx": 19,
+       "arr": "14.20",
+       "dep": "14.20"
+      },
+      {
+       "stop": "SIRACUSA (Via Fava 3)",
+       "idx": 20,
+       "arr": "14.22",
+       "dep": "14.22"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 3)",
+       "idx": 21,
+       "arr": "14.23",
+       "dep": "14.23"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 17)",
+       "idx": 22,
+       "arr": "14.24",
+       "dep": "14.24"
+      },
+      {
+       "stop": "SIRACUSA (Via Lo Surdo 11)",
+       "idx": 23,
+       "arr": "14.25",
+       "dep": "14.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Meli (fronte 2))",
+       "idx": 24,
+       "arr": "14.25",
+       "dep": "14.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 15)",
+       "idx": 25,
+       "arr": "14.26",
+       "dep": "14.26"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
+       "idx": 26,
+       "arr": "14.27",
+       "dep": "14.27"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 191)",
+       "idx": 27,
+       "arr": "14.28",
+       "dep": "14.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 159)",
+       "idx": 28,
+       "arr": "14.30",
+       "dep": "14.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
+       "idx": 29,
+       "arr": "14.31",
+       "dep": "14.31"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 30,
+       "arr": "14.33",
+       "dep": "14.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale S.Panagia 16)",
+       "idx": 31,
+       "arr": "14.35",
+       "dep": "14.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 211 B)",
+       "idx": 32,
+       "arr": "14.35",
+       "dep": "14.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
+       "idx": 33,
+       "arr": "14.36",
+       "dep": "14.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Polibio 44)",
+       "idx": 34,
+       "arr": "14.36",
+       "dep": "14.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Zecchino 168)",
+       "idx": 35,
+       "arr": "14.38",
+       "dep": "14.38"
+      },
+      {
+       "stop": "SIRACUSA (Via Alcibiade 34)",
+       "idx": 36,
+       "arr": "14.39",
+       "dep": "14.39"
+      },
+      {
+       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
+       "idx": 37,
+       "arr": "14.40",
+       "dep": "14.40"
+      },
+      {
+       "stop": "SIRACUSA (Largo dei servi di Maria)",
+       "idx": 38,
+       "arr": "14.42",
+       "dep": "14.42"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
+       "idx": 39,
+       "arr": "14.42",
+       "dep": "14.42"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
+       "idx": 40,
+       "arr": "14.43",
+       "dep": "14.43"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi 4)",
+       "idx": 41,
+       "arr": "14.43",
+       "dep": "14.43"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi fronte 13)",
+       "idx": 42,
+       "arr": "14.44",
+       "dep": "14.44"
+      },
+      {
+       "stop": "SIRACUSA (Via Algeri 71)",
+       "idx": 43,
+       "arr": "14.45",
+       "dep": "14.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 65)",
+       "idx": 44,
+       "arr": "14.45",
+       "dep": "14.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
+       "idx": 45,
+       "arr": "14.46",
+       "dep": "14.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
+       "idx": 46,
+       "arr": "14.47",
+       "dep": "14.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 21)",
+       "idx": 47,
+       "arr": "14.48",
+       "dep": "14.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 89)",
+       "idx": 48,
+       "arr": "14.50",
+       "dep": "14.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 85)",
+       "idx": 49,
+       "arr": "14.51",
+       "dep": "14.51"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 13 C)",
+       "idx": 50,
+       "arr": "14.51",
+       "dep": "14.51"
+      },
+      {
+       "stop": "SIRACUSA (Via Concetto Lo Bello)",
+       "idx": 51,
+       "arr": "14.52",
+       "dep": "14.52"
+      },
+      {
+       "stop": "SIRACUSA (Via Tucidide)",
+       "idx": 52,
+       "arr": "14.53",
+       "dep": "14.53"
+      },
+      {
+       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
+       "idx": 53,
+       "arr": "14.53",
+       "dep": "14.53"
+      },
+      {
+       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
+       "idx": 54,
+       "arr": "14.54",
+       "dep": "14.54"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 55,
+       "arr": "14.55",
+       "dep": "14.55"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "004001",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -434,15 +1168,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "16 exact dates from Albatross validities",
+      "raw": "18 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-07",
        "2026-12-08",
@@ -451,7 +1178,16 @@
        "2026-12-11",
        "2026-12-12",
        "2026-12-13",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -802,18 +1538,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -1159,388 +1896,13 @@
      "valid": true
     },
     {
-     "corsa": "004008",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "16 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-13",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7004_12",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 0,
-       "arr": "14.00",
-       "dep": "14.00"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
-       "idx": 1,
-       "arr": "14.01",
-       "dep": "14.01"
-      },
-      {
-       "stop": "SIRACUSA (Via Costanza Bruno 43)",
-       "idx": 2,
-       "arr": "14.02",
-       "dep": "14.02"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 3,
-       "arr": "14.03",
-       "dep": "14.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 4,
-       "arr": "14.04",
-       "dep": "14.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 5,
-       "arr": "14.05",
-       "dep": "14.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 6,
-       "arr": "14.06",
-       "dep": "14.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 7,
-       "arr": "14.07",
-       "dep": "14.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 8,
-       "arr": "14.08",
-       "dep": "14.08"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
-       "idx": 9,
-       "arr": "14.09",
-       "dep": "14.09"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
-       "idx": 10,
-       "arr": "14.10",
-       "dep": "14.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
-       "idx": 11,
-       "arr": "14.10",
-       "dep": "14.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 4)",
-       "idx": 12,
-       "arr": "14.11",
-       "dep": "14.11"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 8)",
-       "idx": 13,
-       "arr": "14.12",
-       "dep": "14.12"
-      },
-      {
-       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
-       "idx": 14,
-       "arr": "14.13",
-       "dep": "14.13"
-      },
-      {
-       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
-       "idx": 15,
-       "arr": "14.14",
-       "dep": "14.14"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti 2)",
-       "idx": 16,
-       "arr": "14.15",
-       "dep": "14.15"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti (fronte 7))",
-       "idx": 17,
-       "arr": "14.16",
-       "dep": "14.16"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela, 9)",
-       "idx": 18,
-       "arr": "14.18",
-       "dep": "14.18"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela fronte 9)",
-       "idx": 19,
-       "arr": "14.20",
-       "dep": "14.20"
-      },
-      {
-       "stop": "SIRACUSA (Via Fava 3)",
-       "idx": 20,
-       "arr": "14.22",
-       "dep": "14.22"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 3)",
-       "idx": 21,
-       "arr": "14.23",
-       "dep": "14.23"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 17)",
-       "idx": 22,
-       "arr": "14.24",
-       "dep": "14.24"
-      },
-      {
-       "stop": "SIRACUSA (Via Lo Surdo 11)",
-       "idx": 23,
-       "arr": "14.25",
-       "dep": "14.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Meli (fronte 2))",
-       "idx": 24,
-       "arr": "14.25",
-       "dep": "14.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 15)",
-       "idx": 25,
-       "arr": "14.26",
-       "dep": "14.26"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
-       "idx": 26,
-       "arr": "14.27",
-       "dep": "14.27"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 191)",
-       "idx": 27,
-       "arr": "14.28",
-       "dep": "14.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 159)",
-       "idx": 28,
-       "arr": "14.30",
-       "dep": "14.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
-       "idx": 29,
-       "arr": "14.31",
-       "dep": "14.31"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 30,
-       "arr": "14.33",
-       "dep": "14.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale S.Panagia 16)",
-       "idx": 31,
-       "arr": "14.35",
-       "dep": "14.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 211 B)",
-       "idx": 32,
-       "arr": "14.35",
-       "dep": "14.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
-       "idx": 33,
-       "arr": "14.36",
-       "dep": "14.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Polibio 44)",
-       "idx": 34,
-       "arr": "14.36",
-       "dep": "14.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Zecchino 168)",
-       "idx": 35,
-       "arr": "14.38",
-       "dep": "14.38"
-      },
-      {
-       "stop": "SIRACUSA (Via Alcibiade 34)",
-       "idx": 36,
-       "arr": "14.39",
-       "dep": "14.39"
-      },
-      {
-       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
-       "idx": 37,
-       "arr": "14.40",
-       "dep": "14.40"
-      },
-      {
-       "stop": "SIRACUSA (Largo dei servi di Maria)",
-       "idx": 38,
-       "arr": "14.42",
-       "dep": "14.42"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
-       "idx": 39,
-       "arr": "14.42",
-       "dep": "14.42"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
-       "idx": 40,
-       "arr": "14.43",
-       "dep": "14.43"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi 4)",
-       "idx": 41,
-       "arr": "14.43",
-       "dep": "14.43"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi fronte 13)",
-       "idx": 42,
-       "arr": "14.44",
-       "dep": "14.44"
-      },
-      {
-       "stop": "SIRACUSA (Via Algeri 71)",
-       "idx": 43,
-       "arr": "14.45",
-       "dep": "14.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 65)",
-       "idx": 44,
-       "arr": "14.45",
-       "dep": "14.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
-       "idx": 45,
-       "arr": "14.46",
-       "dep": "14.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
-       "idx": 46,
-       "arr": "14.47",
-       "dep": "14.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 21)",
-       "idx": 47,
-       "arr": "14.48",
-       "dep": "14.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 89)",
-       "idx": 48,
-       "arr": "14.50",
-       "dep": "14.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 85)",
-       "idx": 49,
-       "arr": "14.51",
-       "dep": "14.51"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 13 C)",
-       "idx": 50,
-       "arr": "14.51",
-       "dep": "14.51"
-      },
-      {
-       "stop": "SIRACUSA (Via Concetto Lo Bello)",
-       "idx": 51,
-       "arr": "14.52",
-       "dep": "14.52"
-      },
-      {
-       "stop": "SIRACUSA (Via Tucidide)",
-       "idx": 52,
-       "arr": "14.53",
-       "dep": "14.53"
-      },
-      {
-       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
-       "idx": 53,
-       "arr": "14.53",
-       "dep": "14.53"
-      },
-      {
-       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
-       "idx": 54,
-       "arr": "14.54",
-       "dep": "14.54"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 55,
-       "arr": "14.55",
-       "dep": "14.55"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "004014",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "16 exact dates from Albatross validities",
+      "raw": "18 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-07",
        "2026-12-08",
@@ -1549,7 +1911,16 @@
        "2026-12-11",
        "2026-12-12",
        "2026-12-13",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -1900,14 +2271,15 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -2253,391 +2625,24 @@
      "valid": true
     },
     {
-     "corsa": "004007",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "16 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-29",
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-05",
-       "2026-12-06",
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-13",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7004_12",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 0,
-       "arr": "13.00",
-       "dep": "13.00"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
-       "idx": 1,
-       "arr": "13.01",
-       "dep": "13.01"
-      },
-      {
-       "stop": "SIRACUSA (Via Costanza Bruno 43)",
-       "idx": 2,
-       "arr": "13.02",
-       "dep": "13.02"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 3,
-       "arr": "13.03",
-       "dep": "13.03"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 4,
-       "arr": "13.04",
-       "dep": "13.04"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 5,
-       "arr": "13.05",
-       "dep": "13.05"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 6,
-       "arr": "13.06",
-       "dep": "13.06"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 7,
-       "arr": "13.07",
-       "dep": "13.07"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 8,
-       "arr": "13.08",
-       "dep": "13.08"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
-       "idx": 9,
-       "arr": "13.09",
-       "dep": "13.09"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
-       "idx": 10,
-       "arr": "13.10",
-       "dep": "13.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
-       "idx": 11,
-       "arr": "13.10",
-       "dep": "13.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 4)",
-       "idx": 12,
-       "arr": "13.11",
-       "dep": "13.11"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 8)",
-       "idx": 13,
-       "arr": "13.12",
-       "dep": "13.12"
-      },
-      {
-       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
-       "idx": 14,
-       "arr": "13.13",
-       "dep": "13.13"
-      },
-      {
-       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
-       "idx": 15,
-       "arr": "13.14",
-       "dep": "13.14"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti 2)",
-       "idx": 16,
-       "arr": "13.15",
-       "dep": "13.15"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti (fronte 7))",
-       "idx": 17,
-       "arr": "13.16",
-       "dep": "13.16"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela, 9)",
-       "idx": 18,
-       "arr": "13.18",
-       "dep": "13.18"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela fronte 9)",
-       "idx": 19,
-       "arr": "13.20",
-       "dep": "13.20"
-      },
-      {
-       "stop": "SIRACUSA (Via Fava 3)",
-       "idx": 20,
-       "arr": "13.22",
-       "dep": "13.22"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 3)",
-       "idx": 21,
-       "arr": "13.23",
-       "dep": "13.23"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 17)",
-       "idx": 22,
-       "arr": "13.24",
-       "dep": "13.24"
-      },
-      {
-       "stop": "SIRACUSA (Via Lo Surdo 11)",
-       "idx": 23,
-       "arr": "13.25",
-       "dep": "13.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Meli (fronte 2))",
-       "idx": 24,
-       "arr": "13.25",
-       "dep": "13.25"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 15)",
-       "idx": 25,
-       "arr": "13.26",
-       "dep": "13.26"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
-       "idx": 26,
-       "arr": "13.27",
-       "dep": "13.27"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 191)",
-       "idx": 27,
-       "arr": "13.28",
-       "dep": "13.28"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 159)",
-       "idx": 28,
-       "arr": "13.30",
-       "dep": "13.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
-       "idx": 29,
-       "arr": "13.31",
-       "dep": "13.31"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 30,
-       "arr": "13.33",
-       "dep": "13.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale S.Panagia 16)",
-       "idx": 31,
-       "arr": "13.35",
-       "dep": "13.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 211 B)",
-       "idx": 32,
-       "arr": "13.35",
-       "dep": "13.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
-       "idx": 33,
-       "arr": "13.36",
-       "dep": "13.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Polibio 44)",
-       "idx": 34,
-       "arr": "13.36",
-       "dep": "13.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Zecchino 168)",
-       "idx": 35,
-       "arr": "13.38",
-       "dep": "13.38"
-      },
-      {
-       "stop": "SIRACUSA (Via Alcibiade 34)",
-       "idx": 36,
-       "arr": "13.39",
-       "dep": "13.39"
-      },
-      {
-       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
-       "idx": 37,
-       "arr": "13.40",
-       "dep": "13.40"
-      },
-      {
-       "stop": "SIRACUSA (Largo dei servi di Maria)",
-       "idx": 38,
-       "arr": "13.42",
-       "dep": "13.42"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
-       "idx": 39,
-       "arr": "13.42",
-       "dep": "13.42"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
-       "idx": 40,
-       "arr": "13.43",
-       "dep": "13.43"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi 4)",
-       "idx": 41,
-       "arr": "13.43",
-       "dep": "13.43"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi fronte 13)",
-       "idx": 42,
-       "arr": "13.44",
-       "dep": "13.44"
-      },
-      {
-       "stop": "SIRACUSA (Via Algeri 71)",
-       "idx": 43,
-       "arr": "13.45",
-       "dep": "13.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 65)",
-       "idx": 44,
-       "arr": "13.45",
-       "dep": "13.45"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
-       "idx": 45,
-       "arr": "13.46",
-       "dep": "13.46"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
-       "idx": 46,
-       "arr": "13.47",
-       "dep": "13.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 21)",
-       "idx": 47,
-       "arr": "13.48",
-       "dep": "13.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 89)",
-       "idx": 48,
-       "arr": "13.50",
-       "dep": "13.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 85)",
-       "idx": 49,
-       "arr": "13.51",
-       "dep": "13.51"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 13 C)",
-       "idx": 50,
-       "arr": "13.51",
-       "dep": "13.51"
-      },
-      {
-       "stop": "SIRACUSA (Via Concetto Lo Bello)",
-       "idx": 51,
-       "arr": "13.52",
-       "dep": "13.52"
-      },
-      {
-       "stop": "SIRACUSA (Via Tucidide)",
-       "idx": 52,
-       "arr": "13.53",
-       "dep": "13.53"
-      },
-      {
-       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
-       "idx": 53,
-       "arr": "13.53",
-       "dep": "13.53"
-      },
-      {
-       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
-       "idx": 54,
-       "arr": "13.54",
-       "dep": "13.54"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 55,
-       "arr": "13.55",
-       "dep": "13.55"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "004004",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -2983,19 +2988,390 @@
      "valid": true
     },
     {
+     "corsa": "004007",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "18 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-06",
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-12",
+       "2026-12-13",
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SR7004_12",
+     "stops": [
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 0,
+       "arr": "13.00",
+       "dep": "13.00"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
+       "idx": 1,
+       "arr": "13.01",
+       "dep": "13.01"
+      },
+      {
+       "stop": "SIRACUSA (Via Costanza Bruno 43)",
+       "idx": 2,
+       "arr": "13.02",
+       "dep": "13.02"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 102)",
+       "idx": 3,
+       "arr": "13.03",
+       "dep": "13.03"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 128)",
+       "idx": 4,
+       "arr": "13.04",
+       "dep": "13.04"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 158)",
+       "idx": 5,
+       "arr": "13.05",
+       "dep": "13.05"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 184)",
+       "idx": 6,
+       "arr": "13.06",
+       "dep": "13.06"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 34)",
+       "idx": 7,
+       "arr": "13.07",
+       "dep": "13.07"
+      },
+      {
+       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
+       "idx": 8,
+       "arr": "13.08",
+       "dep": "13.08"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
+       "idx": 9,
+       "arr": "13.09",
+       "dep": "13.09"
+      },
+      {
+       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
+       "idx": 10,
+       "arr": "13.10",
+       "dep": "13.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
+       "idx": 11,
+       "arr": "13.10",
+       "dep": "13.10"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 4)",
+       "idx": 12,
+       "arr": "13.11",
+       "dep": "13.11"
+      },
+      {
+       "stop": "SIRACUSA (Via Oznam 8)",
+       "idx": 13,
+       "arr": "13.12",
+       "dep": "13.12"
+      },
+      {
+       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
+       "idx": 14,
+       "arr": "13.13",
+       "dep": "13.13"
+      },
+      {
+       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
+       "idx": 15,
+       "arr": "13.14",
+       "dep": "13.14"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti 2)",
+       "idx": 16,
+       "arr": "13.15",
+       "dep": "13.15"
+      },
+      {
+       "stop": "SIRACUSA (Via Raiti (fronte 7))",
+       "idx": 17,
+       "arr": "13.16",
+       "dep": "13.16"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela, 9)",
+       "idx": 18,
+       "arr": "13.18",
+       "dep": "13.18"
+      },
+      {
+       "stop": "SIRACUSA (Via Gela fronte 9)",
+       "idx": 19,
+       "arr": "13.20",
+       "dep": "13.20"
+      },
+      {
+       "stop": "SIRACUSA (Via Fava 3)",
+       "idx": 20,
+       "arr": "13.22",
+       "dep": "13.22"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 3)",
+       "idx": 21,
+       "arr": "13.23",
+       "dep": "13.23"
+      },
+      {
+       "stop": "SIRACUSA (Via Braille 17)",
+       "idx": 22,
+       "arr": "13.24",
+       "dep": "13.24"
+      },
+      {
+       "stop": "SIRACUSA (Via Lo Surdo 11)",
+       "idx": 23,
+       "arr": "13.25",
+       "dep": "13.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Meli (fronte 2))",
+       "idx": 24,
+       "arr": "13.25",
+       "dep": "13.25"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 15)",
+       "idx": 25,
+       "arr": "13.26",
+       "dep": "13.26"
+      },
+      {
+       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
+       "idx": 26,
+       "arr": "13.27",
+       "dep": "13.27"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 191)",
+       "idx": 27,
+       "arr": "13.28",
+       "dep": "13.28"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca 159)",
+       "idx": 28,
+       "arr": "13.30",
+       "dep": "13.30"
+      },
+      {
+       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
+       "idx": 29,
+       "arr": "13.31",
+       "dep": "13.31"
+      },
+      {
+       "stop": "SIRACUSA (Viale Teracati 75 B)",
+       "idx": 30,
+       "arr": "13.33",
+       "dep": "13.33"
+      },
+      {
+       "stop": "SIRACUSA (Viale S.Panagia 16)",
+       "idx": 31,
+       "arr": "13.35",
+       "dep": "13.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 211 B)",
+       "idx": 32,
+       "arr": "13.35",
+       "dep": "13.35"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
+       "idx": 33,
+       "arr": "13.36",
+       "dep": "13.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Polibio 44)",
+       "idx": 34,
+       "arr": "13.36",
+       "dep": "13.36"
+      },
+      {
+       "stop": "SIRACUSA (Viale Zecchino 168)",
+       "idx": 35,
+       "arr": "13.38",
+       "dep": "13.38"
+      },
+      {
+       "stop": "SIRACUSA (Via Alcibiade 34)",
+       "idx": 36,
+       "arr": "13.39",
+       "dep": "13.39"
+      },
+      {
+       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
+       "idx": 37,
+       "arr": "13.40",
+       "dep": "13.40"
+      },
+      {
+       "stop": "SIRACUSA (Largo dei servi di Maria)",
+       "idx": 38,
+       "arr": "13.42",
+       "dep": "13.42"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
+       "idx": 39,
+       "arr": "13.42",
+       "dep": "13.42"
+      },
+      {
+       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
+       "idx": 40,
+       "arr": "13.43",
+       "dep": "13.43"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi 4)",
+       "idx": 41,
+       "arr": "13.43",
+       "dep": "13.43"
+      },
+      {
+       "stop": "SIRACUSA (Via Barresi fronte 13)",
+       "idx": 42,
+       "arr": "13.44",
+       "dep": "13.44"
+      },
+      {
+       "stop": "SIRACUSA (Via Algeri 71)",
+       "idx": 43,
+       "arr": "13.45",
+       "dep": "13.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 65)",
+       "idx": 44,
+       "arr": "13.45",
+       "dep": "13.45"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
+       "idx": 45,
+       "arr": "13.46",
+       "dep": "13.46"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
+       "idx": 46,
+       "arr": "13.47",
+       "dep": "13.47"
+      },
+      {
+       "stop": "SIRACUSA (Viale Algeri 21)",
+       "idx": 47,
+       "arr": "13.48",
+       "dep": "13.48"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 89)",
+       "idx": 48,
+       "arr": "13.50",
+       "dep": "13.50"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 85)",
+       "idx": 49,
+       "arr": "13.51",
+       "dep": "13.51"
+      },
+      {
+       "stop": "SIRACUSA (Viale Tunisi 13 C)",
+       "idx": 50,
+       "arr": "13.51",
+       "dep": "13.51"
+      },
+      {
+       "stop": "SIRACUSA (Via Concetto Lo Bello)",
+       "idx": 51,
+       "arr": "13.52",
+       "dep": "13.52"
+      },
+      {
+       "stop": "SIRACUSA (Via Tucidide)",
+       "idx": 52,
+       "arr": "13.53",
+       "dep": "13.53"
+      },
+      {
+       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
+       "idx": 53,
+       "arr": "13.53",
+       "dep": "13.53"
+      },
+      {
+       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
+       "idx": 54,
+       "arr": "13.54",
+       "dep": "13.54"
+      },
+      {
+       "stop": "SIRACUSA (Via Politi Laudien 4)",
+       "idx": 55,
+       "arr": "13.55",
+       "dep": "13.55"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "004015",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "7 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-29",
-       "2026-12-05",
        "2026-12-06",
        "2026-12-08",
        "2026-12-12",
-       "2026-12-13"
+       "2026-12-13",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27"
       ]
      },
      "reverse": false,
@@ -3346,18 +3722,19 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "10 exact dates from Albatross validities",
+      "raw": "11 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
        "2026-12-07",
        "2026-12-09",
        "2026-12-10",
        "2026-12-11",
-       "2026-12-14"
+       "2026-12-14",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31"
       ]
      },
      "reverse": false,
@@ -3698,368 +4075,6 @@
        "idx": 55,
        "arr": "12.45",
        "dep": "12.45"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "004005",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "10 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04",
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14"
-      ]
-     },
-     "reverse": false,
-     "variant": "SR7004_12",
-     "stops": [
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 0,
-       "arr": "10.45",
-       "dep": "10.45"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien (fronte 31))",
-       "idx": 1,
-       "arr": "10.46",
-       "dep": "10.46"
-      },
-      {
-       "stop": "SIRACUSA (Via Costanza Bruno 43)",
-       "idx": 2,
-       "arr": "10.47",
-       "dep": "10.47"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 102)",
-       "idx": 3,
-       "arr": "10.48",
-       "dep": "10.48"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 128)",
-       "idx": 4,
-       "arr": "10.49",
-       "dep": "10.49"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 158)",
-       "idx": 5,
-       "arr": "10.50",
-       "dep": "10.50"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 184)",
-       "idx": 6,
-       "arr": "10.51",
-       "dep": "10.51"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 34)",
-       "idx": 7,
-       "arr": "10.52",
-       "dep": "10.52"
-      },
-      {
-       "stop": "SIRACUSA (Viale Epipoli 72 A (Osp.Rizza))",
-       "idx": 8,
-       "arr": "10.53",
-       "dep": "10.53"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 8)",
-       "idx": 9,
-       "arr": "10.54",
-       "dep": "10.54"
-      },
-      {
-       "stop": "SIRACUSA (Traversa la Pizzuta 15(ex Manicomio))",
-       "idx": 10,
-       "arr": "10.55",
-       "dep": "10.55"
-      },
-      {
-       "stop": "SIRACUSA (Via Prof. Guardo 18 (Scuola Giaraca))",
-       "idx": 11,
-       "arr": "10.55",
-       "dep": "10.55"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 4)",
-       "idx": 12,
-       "arr": "10.56",
-       "dep": "10.56"
-      },
-      {
-       "stop": "SIRACUSA (Via Oznam 8)",
-       "idx": 13,
-       "arr": "10.57",
-       "dep": "10.57"
-      },
-      {
-       "stop": "SIRACUSA (Via Agnello(fronte19) - Einaudi)",
-       "idx": 14,
-       "arr": "10.58",
-       "dep": "10.58"
-      },
-      {
-       "stop": "SIRACUSA (Via Monti (Liceo Gargallo))",
-       "idx": 15,
-       "arr": "10.59",
-       "dep": "10.59"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti 2)",
-       "idx": 16,
-       "arr": "11.00",
-       "dep": "11.00"
-      },
-      {
-       "stop": "SIRACUSA (Via Raiti (fronte 7))",
-       "idx": 17,
-       "arr": "11.01",
-       "dep": "11.01"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela, 9)",
-       "idx": 18,
-       "arr": "11.03",
-       "dep": "11.03"
-      },
-      {
-       "stop": "SIRACUSA (Via Gela fronte 9)",
-       "idx": 19,
-       "arr": "11.05",
-       "dep": "11.05"
-      },
-      {
-       "stop": "SIRACUSA (Via Fava 3)",
-       "idx": 20,
-       "arr": "11.07",
-       "dep": "11.07"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 3)",
-       "idx": 21,
-       "arr": "11.08",
-       "dep": "11.08"
-      },
-      {
-       "stop": "SIRACUSA (Via Braille 17)",
-       "idx": 22,
-       "arr": "11.09",
-       "dep": "11.09"
-      },
-      {
-       "stop": "SIRACUSA (Via Lo Surdo 11)",
-       "idx": 23,
-       "arr": "11.10",
-       "dep": "11.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Meli (fronte 2))",
-       "idx": 24,
-       "arr": "11.10",
-       "dep": "11.10"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 15)",
-       "idx": 25,
-       "arr": "11.11",
-       "dep": "11.11"
-      },
-      {
-       "stop": "SIRACUSA (Via Piazza Armerina 10 - Gagini)",
-       "idx": 26,
-       "arr": "11.12",
-       "dep": "11.12"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 191)",
-       "idx": 27,
-       "arr": "11.13",
-       "dep": "11.13"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca 159)",
-       "idx": 28,
-       "arr": "11.15",
-       "dep": "11.15"
-      },
-      {
-       "stop": "SIRACUSA (Viale Scala Greca(fronte Eurospin)",
-       "idx": 29,
-       "arr": "11.16",
-       "dep": "11.16"
-      },
-      {
-       "stop": "SIRACUSA (Viale Teracati 75 B)",
-       "idx": 30,
-       "arr": "11.18",
-       "dep": "11.18"
-      },
-      {
-       "stop": "SIRACUSA (Viale S.Panagia 16)",
-       "idx": 31,
-       "arr": "11.20",
-       "dep": "11.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 211 B)",
-       "idx": 32,
-       "arr": "11.20",
-       "dep": "11.20"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tica 147(per Ist.Quintiliano))",
-       "idx": 33,
-       "arr": "11.21",
-       "dep": "11.21"
-      },
-      {
-       "stop": "SIRACUSA (Viale Polibio 44)",
-       "idx": 34,
-       "arr": "11.21",
-       "dep": "11.21"
-      },
-      {
-       "stop": "SIRACUSA (Viale Zecchino 168)",
-       "idx": 35,
-       "arr": "11.23",
-       "dep": "11.23"
-      },
-      {
-       "stop": "SIRACUSA (Via Alcibiade 34)",
-       "idx": 36,
-       "arr": "11.24",
-       "dep": "11.24"
-      },
-      {
-       "stop": "SIRACUSA (Via dei Servi di Maria 84)",
-       "idx": 37,
-       "arr": "11.25",
-       "dep": "11.25"
-      },
-      {
-       "stop": "SIRACUSA (Largo dei servi di Maria)",
-       "idx": 38,
-       "arr": "11.27",
-       "dep": "11.27"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo 18 A)",
-       "idx": 39,
-       "arr": "11.27",
-       "dep": "11.27"
-      },
-      {
-       "stop": "SIRACUSA (Via Don L.Sturzo(fronte Chiesa))",
-       "idx": 40,
-       "arr": "11.28",
-       "dep": "11.28"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi 4)",
-       "idx": 41,
-       "arr": "11.28",
-       "dep": "11.28"
-      },
-      {
-       "stop": "SIRACUSA (Via Barresi fronte 13)",
-       "idx": 42,
-       "arr": "11.29",
-       "dep": "11.29"
-      },
-      {
-       "stop": "SIRACUSA (Via Algeri 71)",
-       "idx": 43,
-       "arr": "11.30",
-       "dep": "11.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 65)",
-       "idx": 44,
-       "arr": "11.30",
-       "dep": "11.30"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(incr.Via Lazio 61))",
-       "idx": 45,
-       "arr": "11.31",
-       "dep": "11.31"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri(fronte Ist.Chindemi))",
-       "idx": 46,
-       "arr": "11.32",
-       "dep": "11.32"
-      },
-      {
-       "stop": "SIRACUSA (Viale Algeri 21)",
-       "idx": 47,
-       "arr": "11.33",
-       "dep": "11.33"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 89)",
-       "idx": 48,
-       "arr": "11.35",
-       "dep": "11.35"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 85)",
-       "idx": 49,
-       "arr": "11.36",
-       "dep": "11.36"
-      },
-      {
-       "stop": "SIRACUSA (Viale Tunisi 13 C)",
-       "idx": 50,
-       "arr": "11.36",
-       "dep": "11.36"
-      },
-      {
-       "stop": "SIRACUSA (Via Concetto Lo Bello)",
-       "idx": 51,
-       "arr": "11.37",
-       "dep": "11.37"
-      },
-      {
-       "stop": "SIRACUSA (Via Tucidide)",
-       "idx": 52,
-       "arr": "11.38",
-       "dep": "11.38"
-      },
-      {
-       "stop": "SIRACUSA (Via Polo Caldarella ingr. Cittadella dello Sport)",
-       "idx": 53,
-       "arr": "11.38",
-       "dep": "11.38"
-      },
-      {
-       "stop": "SIRACUSA (Via Puglia(fronte rifornimento))",
-       "idx": 54,
-       "arr": "11.39",
-       "dep": "11.39"
-      },
-      {
-       "stop": "SIRACUSA (Via Politi Laudien 4)",
-       "idx": 55,
-       "arr": "11.40",
-       "dep": "11.40"
       }
      ],
      "valid": true
