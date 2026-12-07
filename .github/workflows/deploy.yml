@@ -45,8 +45,7 @@ jobs:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
         run: |
           install -m 700 -d ~/.ssh
-          printf '%s
-' "$DEPLOY_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
           echo "$VPS $VPS_HOST_KEY" > ~/.ssh/known_hosts
           # -c compares content; no -t/-p: the live files may be root-owned (PC deploys),
           # and the deploy user can replace a file but not change its times or mode
