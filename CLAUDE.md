@@ -6,6 +6,18 @@ Environment: Windows / PowerShell. Primary target device: Android phone. Give Po
 
 ---
 
+## This app: ManGO:IT (read first)
+
+Sicily intercity transit PWA plus a Capacitor Android app. Live at https://it.mangonese.dev. Static files on the VPS in `/var/www/mangoit`; `server/proxy.js` is the API server. **This repo is PUBLIC: never commit a secret, a key or private notes.**
+
+- **Before touching stop or route data**: read `docs/sicily-transit-reference.md` (town guard, hub pins, known traps).
+- **Tests**: `npm test` (node --test, about 200 tests).
+- **Version bump, every release**: `package.json`, `version.json`, `js/version.js`, the `?v=` tags and the service-worker cache name (see `README.md`, Deploy).
+- **Deploy the web app, from anywhere**: get a commit that changes `version.json` onto `main`. `.github/workflows/deploy.yml` runs `npm test`, `bash scripts/build-web.sh` (builds `dist/`), rsyncs to the VPS (modules first, shell last, the 1.5.0 torn-state lesson) and checks the live `version.json`. No bump = no deploy, by design. Manual run: Actions > Deploy web > Run workflow. From the PC, `bash scripts/deploy-web.sh` does the same upload over scp.
+- **`server/` is uploaded ONLY by the owner, by hand.** Never deploy it, from the PC or from a workflow. If a change needs a server upload, say so plainly in the PR or the summary. Icons and `vendor/` are also not shipped by the workflow.
+- **Cloud session (claude.ai/code, no PC)**: work on a branch, run the tests above, bump the version, open a PR. The owner merges it on GitHub and the workflow deploys. A cloud session has no SSH access to the VPS and needs none. It also has no phone, no emulator and none of the PC's local notes, so say in the PR what was not checked on a device.
+- The Actions key (`DEPLOY_KEY` repo secret) can only rsync into `/var/www/mangoit` (VPS user `deploy`, forced `rrsync -wo`). The private half is on the PC in `~/.mangonese-deploy/`.
+
 ## 0. How to work
 
 1. **No code before the PRD is locked.** `/docs/prd.md` must exist and be signed off. If it doesn't exist, stop and say so.

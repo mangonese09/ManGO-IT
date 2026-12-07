@@ -1,0 +1,61 @@
+# Deploys the web app (static files only) to it.mangonese.dev when a push to
+# main changes version.json - the version bump IS the release trigger.
+# The API server (server/) is NEVER deployed here: the owner uploads it by hand.
+# The key can only rsync into /var/www/mangoit.
+name: Deploy web
+on:
+  push:
+    branches: [main]
+    paths: ['version.json']
+  workflow_dispatch:
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+permissions:
+  contents: read
+env:
+  SITE: https://it.mangonese.dev
+  VPS: 107.172.39.168
+  VPS_HOST_KEY: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPo9tpS/9So0ohJfNi/aBrVU5LI83IHcXa0Nm64TDOzy
+  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install
+        run: npm ci
+      - name: Test
+        run: npm test
+      - name: Build dist
+        run: bash scripts/build-web.sh
+      - name: Warn when server-side files changed
+        run: |
+          if git diff --name-only HEAD~1 HEAD | grep -E '^server/'; then
+            echo "::warning::Server-side files changed. This workflow ships the web files only - the owner uploads server/ by hand."
+          fi
+      - name: Upload (modules first, shell last)
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s
+' "$DEPLOY_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          echo "$VPS $VPS_HOST_KEY" > ~/.ssh/known_hosts
+          # -c compares content; no -t/-p: the live files may be root-owned (PC deploys),
+          # and the deploy user can replace a file but not change its times or mode
+          RS=(rsync -rzc -e "ssh -i $HOME/.ssh/deploy -o IdentitiesOnly=yes")
+          "${RS[@]}" --exclude=/index.html --exclude=/service-worker.js --exclude=/version.json dist/ "deploy@$VPS:./"
+          "${RS[@]}" dist/ "deploy@$VPS:./"
+      - name: Verify the live version
+        run: |
+          WANT=$(node -pe "require('./version.json').version")
+          LIVE=$(curl -fsS "$SITE/version.json?_=$(date +%s)" | node -pe "JSON.parse(require('fs').readFileSync(0)).version")
+          echo "repo $WANT, live $LIVE"
+          [ "$WANT" = "$LIVE" ]

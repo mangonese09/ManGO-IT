@@ -11,11 +11,7 @@ cd "$(dirname "$0")/.."
 VPS=root@107.172.39.168
 WEB=/var/www/mangoit
 
-rm -rf dist
-node scripts/minify.mjs dist js/*.js css/styles.css
-TMPM=$(mktemp -d)
-for f in dist/js/*.js; do cp "$f" "$TMPM/check.mjs"; node --check "$TMPM/check.mjs" || { echo "PARSE FAILED $f" >&2; exit 1; }; done
-rm -rf "$TMPM"
+bash scripts/build-web.sh   # dist/ = what the web root gets (shared with the GitHub Actions deploy)
 
 scp -q dist/js/*.js "$VPS:$WEB/js/"
 scp -q dist/css/styles.css "$VPS:$WEB/css/"
