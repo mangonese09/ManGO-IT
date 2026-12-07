@@ -10,7 +10,7 @@
      S3 filters     → each chip narrows honestly; empty bucket offers a way back
      S4 disruption  → reload mid-flow, double-tap search, Escape a sheet */
 'use strict';
-var PW = 'C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright';
+var PW = 'C:/Users/micon/dev/ManGO/node_modules/playwright';
 var { chromium } = require(PW);
 var path = require('path');
 var fs = require('fs');

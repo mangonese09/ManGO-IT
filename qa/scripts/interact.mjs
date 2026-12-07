@@ -1,7 +1,7 @@
 // ── QA PHASE 2: ADVERSARIAL INTERACTION ──
 // Tap discipline, navigation abuse, input abuse, modal/toast battery.
 // Usage: node qa/scripts/interact.mjs [targetUrl]
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 

@@ -2,7 +2,7 @@
 // Runs every check against every screen-state × viewport × theme.
 // Usage: node qa/scripts/sweep.mjs [targetUrl]
 // Output: qa/out/sweep-findings.json, qa/out/tokens.json, qa/shots/<viewport>/<screen>-<theme>.png
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 

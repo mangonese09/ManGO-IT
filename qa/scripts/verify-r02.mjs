@@ -1,7 +1,7 @@
 // ── R-02 verification: does tapping Depart / Arrive by / the when-chip wipe a picked date? ──
 // The blocker was an unscoped .field-clear::after halo resolving against .when-row,
 // painting the reset button over the whole row. Usage: node qa/scripts/verify-r02.mjs [url]
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 
 const TARGET = process.argv[2] || 'https://it.mangonese.dev';
 const findings = [];

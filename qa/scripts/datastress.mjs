@@ -1,6 +1,6 @@
 // ── QA PHASE 3: DATA-SHAPED STRESS (real queries only, no mocks) ──
 // Usage: node qa/scripts/datastress.mjs [targetUrl]
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 

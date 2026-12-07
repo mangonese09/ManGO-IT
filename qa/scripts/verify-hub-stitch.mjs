@@ -1,4 +1,4 @@
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 const T='http://localhost:3098';
 const b=await chromium.launch();
 const p=await (await b.newContext({viewport:{width:390,height:844},hasTouch:true})).newPage();

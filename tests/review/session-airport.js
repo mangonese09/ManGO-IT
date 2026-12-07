@@ -7,7 +7,7 @@
                         airport instead of the Paternò hamlet it used to pick
    S4 regression      → a plain "aeroporto" search is untouched by the alias layer */
 'use strict';
-var PW = 'C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright';
+var PW = 'C:/Users/micon/dev/ManGO/node_modules/playwright';
 var { chromium } = require(PW);
 var path = require('path');
 var fs = require('fs');

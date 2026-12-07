@@ -7,7 +7,7 @@
    S3 hub board    → hub pin opens multi-mode board with filter chips
    S4 offline      → search fails HONESTLY (visible message, no blank), recovers */
 'use strict';
-var PW = 'C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright';
+var PW = 'C:/Users/micon/dev/ManGO/node_modules/playwright';
 var { chromium } = require(PW);
 var path = require('path');
 var fs = require('fs');

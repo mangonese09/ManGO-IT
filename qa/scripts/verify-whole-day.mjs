@@ -2,7 +2,7 @@
 // Drives a real search against a local STATIC=1 proxy and checks the day list
 // groups by daypart, carries a Later pill, and that a card taps through.
 // Usage: node qa/scripts/verify-whole-day.mjs [baseUrl]
-import { chromium } from 'file:///C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright/index.mjs';
+import { chromium } from 'file:///C:/Users/micon/dev/ManGO/node_modules/playwright/index.mjs';
 
 const TARGET = process.argv[2] || 'http://localhost:3098';
 const findings = [];

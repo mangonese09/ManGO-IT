@@ -7,12 +7,12 @@
    Output: C:/Users/micon/visual-sweep-out/mangoit/ (report.md + sheet-NN.png)
 
    Run (PowerShell):
-     $env:NODE_PATH="$HOME\OneDrive\Documents\Claude Files\Projects\ManGO\node_modules"
+     $env:NODE_PATH="$HOME\dev\ManGO\node_modules"
      node tests\visual-sweep.js
 */
 'use strict';
 const { chromium } = require('playwright');
-const VS = 'C:/Users/micon/OneDrive/Documents/Claude Files/Projects/visual-sweep/';
+const VS = 'C:/Users/micon/dev/visual-sweep/';
 const { createSweep } = require(VS + 'sweep.js');
 const { explore, DENY } = require(VS + 'explore.js');
 

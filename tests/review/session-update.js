@@ -10,7 +10,7 @@
      S5 export → erase all → import → full round trip
    Run: node tests/review/session-update.js */
 'use strict';
-var PW = 'C:/Users/micon/OneDrive/Documents/Claude Files/Projects/ManGO/node_modules/playwright';
+var PW = 'C:/Users/micon/dev/ManGO/node_modules/playwright';
 var { chromium } = require(PW);
 var http = require('http');
 var fs = require('fs');
