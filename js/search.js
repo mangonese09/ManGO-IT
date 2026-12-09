@@ -111,6 +111,24 @@ function syncClears() {
   }
 }
 
+// Destination-first: a To picked while From is unset. An empty From means
+// "route me there from here"; a From the user typed but did not pick is
+// theirs, so runSearch resolves it to its top match instead of replacing it.
+function routeToPickedDestination() {
+  const fromInput = document.getElementById('from-input');
+  if (fromInput.value.trim()) { runSearch(); return; }
+  fromInput.value = 'My location';
+  syncClears();
+  locate().then((pos) => {
+    sel.from = { name: 'My location', place: `${pos.lat.toFixed(5)},${pos.lon.toFixed(5)}`, lat: pos.lat, lon: pos.lon };
+    runSearch();
+  }).catch(() => {
+    fromInput.value = '';
+    syncClears();
+    toast('Location unavailable — set a starting point', 'warn');
+  });
+}
+
 function wireEndpoint(which) {
   const input = document.getElementById(`${which}-input`);
   const list = document.getElementById(`${which}-suggest`);
@@ -180,16 +198,7 @@ function showQuickPicks(which, list, input) {
     syncClears();
     // destination-first, mirroring a suggestion pick
     if (which === 'to' && !sel.from) {
-      document.getElementById('from-input').value = 'My location';
-      syncClears();
-      locate().then((pos) => {
-        sel.from = { name: 'My location', place: `${pos.lat.toFixed(5)},${pos.lon.toFixed(5)}`, lat: pos.lat, lon: pos.lon };
-        runSearch();
-      }).catch(() => {
-        document.getElementById('from-input').value = '';
-        syncClears();
-        toast('Location unavailable — set a starting point', 'warn');
-      });
+      routeToPickedDestination();
     } else if (sel.from && sel.to) {
       runSearch();
     }
@@ -671,18 +680,7 @@ async function suggest(which, q) {
           document.getElementById(`${which}-input`).value = displayName(r.name);
           syncClears();
           list.hidden = true;
-          // destination-first: picking a To with no From = route me there from here
-          if (which === 'to' && !sel.from) {
-            document.getElementById('from-input').value = 'My location';
-            syncClears();
-            locate().then((pos) => {
-              sel.from = { name: 'My location', place: `${pos.lat.toFixed(5)},${pos.lon.toFixed(5)}`, lat: pos.lat, lon: pos.lon };
-              runSearch();
-            }).catch(() => {
-              document.getElementById('from-input').value = '';
-              toast('Location unavailable — set a starting point', 'warn');
-            });
-          }
+          if (which === 'to' && !sel.from) routeToPickedDestination();
       };
       list.appendChild(el('div', { class: 'suggest-row' }, [
         el('span', { class: 'suggest-icon' }, [iconEl]),
