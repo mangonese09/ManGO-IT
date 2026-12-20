@@ -861,6 +861,14 @@ async function runSearch() {
     toast('Origin and destination are the same place', 'warn');
     return;
   }
+  // review 2026-12-19 P1: "Arrive by" with no time sent a plain depart-now search and
+  // listed it, latest first, under "Arrive by now". Ask for the time instead.
+  if (departMode === 'arrive' && !document.getElementById('when-input').value) {
+    formError('Choose the time you need to arrive by.');
+    const wi = document.getElementById('when-input');
+    try { wi.showPicker(); } catch { wi.focus(); }
+    return;
+  }
   results.innerHTML = '';
   if (!(history.state && history.state.results)) { try { history.pushState({ view: 'home', results: 1 }, '', location.hash || '#home'); } catch { /* */ } }
   results.appendChild(el('div', { class: 'loading', role: 'status', text: 'Finding routes…' }));
