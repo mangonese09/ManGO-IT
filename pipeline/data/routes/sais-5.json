@@ -57,15 +57,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -212,19 +215,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -232,7 +224,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -374,24 +390,183 @@
      "valid": true
     },
     {
+     "corsa": "0545",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "22 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-21",
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
+      ]
+     },
+     "reverse": false,
+     "variant": "SU5_48",
+     "stops": [
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 0,
+       "arr": "14.15",
+       "dep": "14.15"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 157)",
+       "idx": 1,
+       "arr": "14.15",
+       "dep": "14.15"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 11)",
+       "idx": 2,
+       "arr": "14.16",
+       "dep": "14.16"
+      },
+      {
+       "stop": "ENNA (Via S.Agata 82)",
+       "idx": 3,
+       "arr": "14.17",
+       "dep": "14.17"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 104)",
+       "idx": 4,
+       "arr": "14.17",
+       "dep": "14.17"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
+       "idx": 5,
+       "arr": "14.18",
+       "dep": "14.18"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 121))",
+       "idx": 6,
+       "arr": "14.18",
+       "dep": "14.18"
+      },
+      {
+       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
+       "idx": 7,
+       "arr": "14.19",
+       "dep": "14.19"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 8,
+       "arr": "14.21",
+       "dep": "14.21"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 9,
+       "arr": "14.22",
+       "dep": "14.22"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 10,
+       "arr": "14.23",
+       "dep": "14.23"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 11,
+       "arr": "14.25",
+       "dep": "14.25"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
+       "idx": 12,
+       "arr": "14.26",
+       "dep": "14.26"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 13,
+       "arr": "14.27",
+       "dep": "14.27"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 14,
+       "arr": "14.29",
+       "dep": "14.29"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 15,
+       "arr": "14.30",
+       "dep": "14.30"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
+       "arr": "14.30",
+       "dep": "14.30"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
+       "arr": "14.32",
+       "dep": "14.32"
+      },
+      {
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
+       "arr": "14.36",
+       "dep": "14.36"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
+       "arr": "14.38",
+       "dep": "14.38"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
+       "idx": 20,
+       "arr": "14.39",
+       "dep": "14.39"
+      },
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 21,
+       "arr": "14.40",
+       "dep": "14.40"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "0505",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -399,7 +574,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -541,20 +740,35 @@
      "valid": true
     },
     {
-     "corsa": "0541",
+     "corsa": "0547",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
-       "2026-12-25",
-       "2026-12-26",
-       "2026-12-27"
+       "2026-12-21",
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -563,134 +777,304 @@
       {
        "stop": "ENNA (Terminal Bus Viale Diaz 80)",
        "idx": 0,
-       "arr": "20.30",
-       "dep": "20.30"
+       "arr": "8.00",
+       "dep": "8.00"
       },
       {
        "stop": "ENNA (Corso Sicilia 157)",
        "idx": 1,
-       "arr": "20.30",
-       "dep": "20.30"
+       "arr": "8.00",
+       "dep": "8.00"
       },
       {
        "stop": "ENNA (Corso Sicilia 11)",
        "idx": 2,
-       "arr": "20.31",
-       "dep": "20.31"
+       "arr": "8.01",
+       "dep": "8.01"
       },
       {
        "stop": "ENNA (Via S.Agata 82)",
        "idx": 3,
-       "arr": "20.32",
-       "dep": "20.32"
+       "arr": "8.02",
+       "dep": "8.02"
       },
       {
        "stop": "ENNA (Via Pergusa 104)",
        "idx": 4,
-       "arr": "20.32",
-       "dep": "20.32"
+       "arr": "8.02",
+       "dep": "8.02"
       },
       {
        "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
        "idx": 5,
-       "arr": "20.33",
-       "dep": "20.33"
+       "arr": "8.03",
+       "dep": "8.03"
       },
       {
        "stop": "ENNA (Via Pergusa (fronte 121))",
        "idx": 6,
-       "arr": "20.33",
-       "dep": "20.33"
+       "arr": "8.03",
+       "dep": "8.03"
       },
       {
        "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
        "idx": 7,
-       "arr": "20.34",
-       "dep": "20.34"
+       "arr": "8.04",
+       "dep": "8.04"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
        "idx": 8,
-       "arr": "20.36",
-       "dep": "20.36"
+       "arr": "8.06",
+       "dep": "8.06"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
        "idx": 9,
-       "arr": "20.37",
-       "dep": "20.37"
+       "arr": "8.07",
+       "dep": "8.07"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
        "idx": 10,
-       "arr": "20.38",
-       "dep": "20.38"
+       "arr": "8.08",
+       "dep": "8.08"
       },
       {
        "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
        "idx": 11,
-       "arr": "20.40",
-       "dep": "20.40"
+       "arr": "8.10",
+       "dep": "8.10"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
        "idx": 12,
-       "arr": "20.41",
-       "dep": "20.41"
+       "arr": "8.11",
+       "dep": "8.11"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
        "idx": 13,
-       "arr": "20.42",
-       "dep": "20.42"
+       "arr": "8.12",
+       "dep": "8.12"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 14,
-       "arr": "20.44",
-       "dep": "20.44"
+       "arr": "8.14",
+       "dep": "8.14"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 15,
-       "arr": "20.45",
-       "dep": "20.45"
+       "arr": "8.15",
+       "dep": "8.15"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
        "idx": 16,
-       "arr": "20.45",
-       "dep": "20.45"
+       "arr": "8.15",
+       "dep": "8.15"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
        "idx": 17,
-       "arr": "20.47",
-       "dep": "20.47"
+       "arr": "8.17",
+       "dep": "8.17"
       },
       {
        "stop": "PERGUSA (Strada Comunale 89 Siriano)",
        "idx": 18,
-       "arr": "20.51",
-       "dep": "20.51"
+       "arr": "8.21",
+       "dep": "8.21"
       },
       {
        "stop": "PERGUSA (Viale dei Miti 22)",
        "idx": 19,
-       "arr": "20.53",
-       "dep": "20.53"
+       "arr": "8.23",
+       "dep": "8.23"
       },
       {
        "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
        "idx": 20,
-       "arr": "20.54",
-       "dep": "20.54"
+       "arr": "8.24",
+       "dep": "8.24"
       },
       {
        "stop": "PERGUSA (Via Apollo)",
        "idx": 21,
-       "arr": "20.55",
-       "dep": "20.55"
+       "arr": "8.25",
+       "dep": "8.25"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "0511",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "22 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-21",
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
+      ]
+     },
+     "reverse": false,
+     "variant": "SU5_48",
+     "stops": [
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 0,
+       "arr": "13.10",
+       "dep": "13.10"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 157)",
+       "idx": 1,
+       "arr": "13.10",
+       "dep": "13.10"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 11)",
+       "idx": 2,
+       "arr": "13.11",
+       "dep": "13.11"
+      },
+      {
+       "stop": "ENNA (Via S.Agata 82)",
+       "idx": 3,
+       "arr": "13.12",
+       "dep": "13.12"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 104)",
+       "idx": 4,
+       "arr": "13.12",
+       "dep": "13.12"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
+       "idx": 5,
+       "arr": "13.13",
+       "dep": "13.13"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 121))",
+       "idx": 6,
+       "arr": "13.13",
+       "dep": "13.13"
+      },
+      {
+       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
+       "idx": 7,
+       "arr": "13.14",
+       "dep": "13.14"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 8,
+       "arr": "13.16",
+       "dep": "13.16"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 9,
+       "arr": "13.17",
+       "dep": "13.17"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 10,
+       "arr": "13.18",
+       "dep": "13.18"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 11,
+       "arr": "13.20",
+       "dep": "13.20"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
+       "idx": 12,
+       "arr": "13.21",
+       "dep": "13.21"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 13,
+       "arr": "13.22",
+       "dep": "13.22"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 14,
+       "arr": "13.24",
+       "dep": "13.24"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 15,
+       "arr": "13.25",
+       "dep": "13.25"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
+       "arr": "13.25",
+       "dep": "13.25"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
+       "arr": "13.27",
+       "dep": "13.27"
+      },
+      {
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
+       "arr": "13.31",
+       "dep": "13.31"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
+       "arr": "13.33",
+       "dep": "13.33"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
+       "idx": 20,
+       "arr": "13.34",
+       "dep": "13.34"
+      },
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 21,
+       "arr": "13.35",
+       "dep": "13.35"
       }
      ],
      "valid": true
@@ -701,15 +1085,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -856,19 +1243,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -876,7 +1252,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -1023,15 +1423,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -1173,185 +1576,13 @@
      "valid": true
     },
     {
-     "corsa": "0535",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "13 exact dates (merged templates)",
-      "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
-       "2026-12-23",
-       "2026-12-24",
-       "2026-12-25",
-       "2026-12-26",
-       "2026-12-27",
-       "2026-12-28",
-       "2026-12-29",
-       "2026-12-30",
-       "2026-12-31"
-      ]
-     },
-     "reverse": false,
-     "variant": "SU5_48",
-     "stops": [
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 0,
-       "arr": "12.30",
-       "dep": "12.30"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 157)",
-       "idx": 1,
-       "arr": "12.30",
-       "dep": "12.30"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 11)",
-       "idx": 2,
-       "arr": "12.31",
-       "dep": "12.31"
-      },
-      {
-       "stop": "ENNA (Via S.Agata 82)",
-       "idx": 3,
-       "arr": "12.32",
-       "dep": "12.32"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 104)",
-       "idx": 4,
-       "arr": "12.32",
-       "dep": "12.32"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
-       "idx": 5,
-       "arr": "12.33",
-       "dep": "12.33"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 121))",
-       "idx": 6,
-       "arr": "12.33",
-       "dep": "12.33"
-      },
-      {
-       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
-       "idx": 7,
-       "arr": "12.34",
-       "dep": "12.34"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 8,
-       "arr": "12.36",
-       "dep": "12.36"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 9,
-       "arr": "12.37",
-       "dep": "12.37"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 10,
-       "arr": "12.38",
-       "dep": "12.38"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 11,
-       "arr": "12.40",
-       "dep": "12.40"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
-       "idx": 12,
-       "arr": "12.41",
-       "dep": "12.41"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 13,
-       "arr": "12.42",
-       "dep": "12.42"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 14,
-       "arr": "12.44",
-       "dep": "12.44"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 15,
-       "arr": "12.45",
-       "dep": "12.45"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "12.45",
-       "dep": "12.45"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "12.47",
-       "dep": "12.47"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "12.51",
-       "dep": "12.51"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "12.53",
-       "dep": "12.53"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
-       "idx": 20,
-       "arr": "12.54",
-       "dep": "12.54"
-      },
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 21,
-       "arr": "12.55",
-       "dep": "12.55"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "0507",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -1359,7 +1590,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -1501,178 +1756,13 @@
      "valid": true
     },
     {
-     "corsa": "0527",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "6 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-12-23",
-       "2026-12-24",
-       "2026-12-28",
-       "2026-12-29",
-       "2026-12-30",
-       "2026-12-31"
-      ]
-     },
-     "reverse": false,
-     "variant": "SU5_48",
-     "stops": [
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 0,
-       "arr": "14.00",
-       "dep": "14.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 157)",
-       "idx": 1,
-       "arr": "14.00",
-       "dep": "14.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 11)",
-       "idx": 2,
-       "arr": "14.01",
-       "dep": "14.01"
-      },
-      {
-       "stop": "ENNA (Via S.Agata 82)",
-       "idx": 3,
-       "arr": "14.02",
-       "dep": "14.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 104)",
-       "idx": 4,
-       "arr": "14.02",
-       "dep": "14.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
-       "idx": 5,
-       "arr": "14.03",
-       "dep": "14.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 121))",
-       "idx": 6,
-       "arr": "14.03",
-       "dep": "14.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
-       "idx": 7,
-       "arr": "14.04",
-       "dep": "14.04"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 8,
-       "arr": "14.06",
-       "dep": "14.06"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 9,
-       "arr": "14.07",
-       "dep": "14.07"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 10,
-       "arr": "14.08",
-       "dep": "14.08"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 11,
-       "arr": "14.10",
-       "dep": "14.10"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
-       "idx": 12,
-       "arr": "14.11",
-       "dep": "14.11"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 13,
-       "arr": "14.12",
-       "dep": "14.12"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 14,
-       "arr": "14.14",
-       "dep": "14.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 15,
-       "arr": "14.15",
-       "dep": "14.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "14.15",
-       "dep": "14.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "14.17",
-       "dep": "14.17"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "14.21",
-       "dep": "14.21"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "14.23",
-       "dep": "14.23"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
-       "idx": 20,
-       "arr": "14.24",
-       "dep": "14.24"
-      },
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 21,
-       "arr": "14.25",
-       "dep": "14.25"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "0521",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -1680,7 +1770,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -1822,26 +1936,23 @@
      "valid": true
     },
     {
-     "corsa": "0511",
+     "corsa": "0527",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22"
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07"
       ]
      },
      "reverse": false,
@@ -1850,456 +1961,460 @@
       {
        "stop": "ENNA (Terminal Bus Viale Diaz 80)",
        "idx": 0,
-       "arr": "13.10",
-       "dep": "13.10"
+       "arr": "14.00",
+       "dep": "14.00"
       },
       {
        "stop": "ENNA (Corso Sicilia 157)",
        "idx": 1,
-       "arr": "13.10",
-       "dep": "13.10"
+       "arr": "14.00",
+       "dep": "14.00"
       },
       {
        "stop": "ENNA (Corso Sicilia 11)",
        "idx": 2,
-       "arr": "13.11",
-       "dep": "13.11"
+       "arr": "14.01",
+       "dep": "14.01"
       },
       {
        "stop": "ENNA (Via S.Agata 82)",
        "idx": 3,
-       "arr": "13.12",
-       "dep": "13.12"
+       "arr": "14.02",
+       "dep": "14.02"
       },
       {
        "stop": "ENNA (Via Pergusa 104)",
        "idx": 4,
-       "arr": "13.12",
-       "dep": "13.12"
+       "arr": "14.02",
+       "dep": "14.02"
       },
       {
        "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
        "idx": 5,
-       "arr": "13.13",
-       "dep": "13.13"
+       "arr": "14.03",
+       "dep": "14.03"
       },
       {
        "stop": "ENNA (Via Pergusa (fronte 121))",
        "idx": 6,
-       "arr": "13.13",
-       "dep": "13.13"
+       "arr": "14.03",
+       "dep": "14.03"
       },
       {
        "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
        "idx": 7,
-       "arr": "13.14",
-       "dep": "13.14"
+       "arr": "14.04",
+       "dep": "14.04"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
        "idx": 8,
-       "arr": "13.16",
-       "dep": "13.16"
+       "arr": "14.06",
+       "dep": "14.06"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
        "idx": 9,
-       "arr": "13.17",
-       "dep": "13.17"
+       "arr": "14.07",
+       "dep": "14.07"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
        "idx": 10,
-       "arr": "13.18",
-       "dep": "13.18"
+       "arr": "14.08",
+       "dep": "14.08"
       },
       {
        "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
        "idx": 11,
-       "arr": "13.20",
-       "dep": "13.20"
+       "arr": "14.10",
+       "dep": "14.10"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
        "idx": 12,
-       "arr": "13.21",
-       "dep": "13.21"
+       "arr": "14.11",
+       "dep": "14.11"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
        "idx": 13,
-       "arr": "13.22",
-       "dep": "13.22"
+       "arr": "14.12",
+       "dep": "14.12"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 14,
-       "arr": "13.24",
-       "dep": "13.24"
+       "arr": "14.14",
+       "dep": "14.14"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 15,
-       "arr": "13.25",
-       "dep": "13.25"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "13.25",
-       "dep": "13.25"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "13.27",
-       "dep": "13.27"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "13.31",
-       "dep": "13.31"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "13.33",
-       "dep": "13.33"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
-       "idx": 20,
-       "arr": "13.34",
-       "dep": "13.34"
-      },
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 21,
-       "arr": "13.35",
-       "dep": "13.35"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "0547",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "13 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22"
-      ]
-     },
-     "reverse": false,
-     "variant": "SU5_48",
-     "stops": [
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 0,
-       "arr": "8.00",
-       "dep": "8.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 157)",
-       "idx": 1,
-       "arr": "8.00",
-       "dep": "8.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 11)",
-       "idx": 2,
-       "arr": "8.01",
-       "dep": "8.01"
-      },
-      {
-       "stop": "ENNA (Via S.Agata 82)",
-       "idx": 3,
-       "arr": "8.02",
-       "dep": "8.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 104)",
-       "idx": 4,
-       "arr": "8.02",
-       "dep": "8.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
-       "idx": 5,
-       "arr": "8.03",
-       "dep": "8.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 121))",
-       "idx": 6,
-       "arr": "8.03",
-       "dep": "8.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
-       "idx": 7,
-       "arr": "8.04",
-       "dep": "8.04"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 8,
-       "arr": "8.06",
-       "dep": "8.06"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 9,
-       "arr": "8.07",
-       "dep": "8.07"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 10,
-       "arr": "8.08",
-       "dep": "8.08"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 11,
-       "arr": "8.10",
-       "dep": "8.10"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
-       "idx": 12,
-       "arr": "8.11",
-       "dep": "8.11"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 13,
-       "arr": "8.12",
-       "dep": "8.12"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 14,
-       "arr": "8.14",
-       "dep": "8.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 15,
-       "arr": "8.15",
-       "dep": "8.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "8.15",
-       "dep": "8.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "8.17",
-       "dep": "8.17"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "8.21",
-       "dep": "8.21"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "8.23",
-       "dep": "8.23"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
-       "idx": 20,
-       "arr": "8.24",
-       "dep": "8.24"
-      },
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 21,
-       "arr": "8.25",
-       "dep": "8.25"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "0545",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "13 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22"
-      ]
-     },
-     "reverse": false,
-     "variant": "SU5_48",
-     "stops": [
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 0,
        "arr": "14.15",
        "dep": "14.15"
       },
       {
-       "stop": "ENNA (Corso Sicilia 157)",
-       "idx": 1,
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
        "arr": "14.15",
        "dep": "14.15"
       },
       {
-       "stop": "ENNA (Corso Sicilia 11)",
-       "idx": 2,
-       "arr": "14.16",
-       "dep": "14.16"
-      },
-      {
-       "stop": "ENNA (Via S.Agata 82)",
-       "idx": 3,
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
        "arr": "14.17",
        "dep": "14.17"
       },
       {
-       "stop": "ENNA (Via Pergusa 104)",
-       "idx": 4,
-       "arr": "14.17",
-       "dep": "14.17"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
-       "idx": 5,
-       "arr": "14.18",
-       "dep": "14.18"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 121))",
-       "idx": 6,
-       "arr": "14.18",
-       "dep": "14.18"
-      },
-      {
-       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
-       "idx": 7,
-       "arr": "14.19",
-       "dep": "14.19"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 8,
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
        "arr": "14.21",
        "dep": "14.21"
       },
       {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 9,
-       "arr": "14.22",
-       "dep": "14.22"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 10,
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
        "arr": "14.23",
        "dep": "14.23"
       },
       {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 11,
-       "arr": "14.25",
-       "dep": "14.25"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
-       "idx": 12,
-       "arr": "14.26",
-       "dep": "14.26"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 13,
-       "arr": "14.27",
-       "dep": "14.27"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 14,
-       "arr": "14.29",
-       "dep": "14.29"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 15,
-       "arr": "14.30",
-       "dep": "14.30"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "14.30",
-       "dep": "14.30"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "14.32",
-       "dep": "14.32"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "14.36",
-       "dep": "14.36"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "14.38",
-       "dep": "14.38"
-      },
-      {
        "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
        "idx": 20,
-       "arr": "14.39",
-       "dep": "14.39"
+       "arr": "14.24",
+       "dep": "14.24"
       },
       {
        "stop": "PERGUSA (Via Apollo)",
        "idx": 21,
-       "arr": "14.40",
-       "dep": "14.40"
+       "arr": "14.25",
+       "dep": "14.25"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "0541",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "10 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SU5_48",
+     "stops": [
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 0,
+       "arr": "20.30",
+       "dep": "20.30"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 157)",
+       "idx": 1,
+       "arr": "20.30",
+       "dep": "20.30"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 11)",
+       "idx": 2,
+       "arr": "20.31",
+       "dep": "20.31"
+      },
+      {
+       "stop": "ENNA (Via S.Agata 82)",
+       "idx": 3,
+       "arr": "20.32",
+       "dep": "20.32"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 104)",
+       "idx": 4,
+       "arr": "20.32",
+       "dep": "20.32"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
+       "idx": 5,
+       "arr": "20.33",
+       "dep": "20.33"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 121))",
+       "idx": 6,
+       "arr": "20.33",
+       "dep": "20.33"
+      },
+      {
+       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
+       "idx": 7,
+       "arr": "20.34",
+       "dep": "20.34"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 8,
+       "arr": "20.36",
+       "dep": "20.36"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 9,
+       "arr": "20.37",
+       "dep": "20.37"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 10,
+       "arr": "20.38",
+       "dep": "20.38"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 11,
+       "arr": "20.40",
+       "dep": "20.40"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
+       "idx": 12,
+       "arr": "20.41",
+       "dep": "20.41"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 13,
+       "arr": "20.42",
+       "dep": "20.42"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 14,
+       "arr": "20.44",
+       "dep": "20.44"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 15,
+       "arr": "20.45",
+       "dep": "20.45"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
+       "arr": "20.45",
+       "dep": "20.45"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
+       "arr": "20.47",
+       "dep": "20.47"
+      },
+      {
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
+       "arr": "20.51",
+       "dep": "20.51"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
+       "arr": "20.53",
+       "dep": "20.53"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
+       "idx": 20,
+       "arr": "20.54",
+       "dep": "20.54"
+      },
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 21,
+       "arr": "20.55",
+       "dep": "20.55"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "0535",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "20 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-01",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06",
+       "2027-01-07",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
+      ]
+     },
+     "reverse": false,
+     "variant": "SU5_48",
+     "stops": [
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 0,
+       "arr": "12.30",
+       "dep": "12.30"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 157)",
+       "idx": 1,
+       "arr": "12.30",
+       "dep": "12.30"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 11)",
+       "idx": 2,
+       "arr": "12.31",
+       "dep": "12.31"
+      },
+      {
+       "stop": "ENNA (Via S.Agata 82)",
+       "idx": 3,
+       "arr": "12.32",
+       "dep": "12.32"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 104)",
+       "idx": 4,
+       "arr": "12.32",
+       "dep": "12.32"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
+       "idx": 5,
+       "arr": "12.33",
+       "dep": "12.33"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 121))",
+       "idx": 6,
+       "arr": "12.33",
+       "dep": "12.33"
+      },
+      {
+       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
+       "idx": 7,
+       "arr": "12.34",
+       "dep": "12.34"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 8,
+       "arr": "12.36",
+       "dep": "12.36"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 9,
+       "arr": "12.37",
+       "dep": "12.37"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 10,
+       "arr": "12.38",
+       "dep": "12.38"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 11,
+       "arr": "12.40",
+       "dep": "12.40"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
+       "idx": 12,
+       "arr": "12.41",
+       "dep": "12.41"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 13,
+       "arr": "12.42",
+       "dep": "12.42"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 14,
+       "arr": "12.44",
+       "dep": "12.44"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 15,
+       "arr": "12.45",
+       "dep": "12.45"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
+       "arr": "12.45",
+       "dep": "12.45"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
+       "arr": "12.47",
+       "dep": "12.47"
+      },
+      {
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
+       "arr": "12.51",
+       "dep": "12.51"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
+       "arr": "12.53",
+       "dep": "12.53"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
+       "idx": 20,
+       "arr": "12.54",
+       "dep": "12.54"
+      },
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 21,
+       "arr": "12.55",
+       "dep": "12.55"
       }
      ],
      "valid": true
@@ -2310,15 +2425,17 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "9 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -2465,15 +2582,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -2620,19 +2740,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -2640,7 +2749,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -2787,22 +2920,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "26 exact dates (merged templates)",
+      "raw": "42 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-13",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-20",
        "2026-12-21",
        "2026-12-22",
@@ -2814,7 +2933,37 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-10",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-17",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-24",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30",
+       "2027-01-31"
       ]
      },
      "reverse": false,
@@ -2991,17 +3140,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "11 exact dates from Albatross validities",
+      "raw": "2 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
        "2026-12-21",
        "2026-12-22"
       ]
@@ -3150,14 +3290,33 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "25 exact dates (merged templates)",
       "explicit_dates": [
        "2026-12-23",
        "2026-12-24",
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29"
       ]
      },
      "reverse": false,
@@ -3304,21 +3463,30 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -3465,21 +3633,30 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -3675,191 +3852,13 @@
      "valid": true
     },
     {
-     "corsa": "0517",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "19 exact dates (merged templates)",
-      "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22",
-       "2026-12-23",
-       "2026-12-24",
-       "2026-12-28",
-       "2026-12-29",
-       "2026-12-30",
-       "2026-12-31"
-      ]
-     },
-     "reverse": false,
-     "variant": "SU5_51",
-     "stops": [
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 0,
-       "arr": "17.00",
-       "dep": "17.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 157)",
-       "idx": 1,
-       "arr": "17.00",
-       "dep": "17.00"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 11)",
-       "idx": 2,
-       "arr": "17.01",
-       "dep": "17.01"
-      },
-      {
-       "stop": "ENNA (Via S.Agata 82)",
-       "idx": 3,
-       "arr": "17.01",
-       "dep": "17.01"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 104)",
-       "idx": 4,
-       "arr": "17.02",
-       "dep": "17.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
-       "idx": 5,
-       "arr": "17.02",
-       "dep": "17.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 121))",
-       "idx": 6,
-       "arr": "17.03",
-       "dep": "17.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
-       "idx": 7,
-       "arr": "17.04",
-       "dep": "17.04"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 8,
-       "arr": "17.06",
-       "dep": "17.06"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 9,
-       "arr": "17.07",
-       "dep": "17.07"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 10,
-       "arr": "17.08",
-       "dep": "17.08"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 11,
-       "arr": "17.10",
-       "dep": "17.10"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
-       "idx": 12,
-       "arr": "17.11",
-       "dep": "17.11"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 13,
-       "arr": "17.12",
-       "dep": "17.12"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 14,
-       "arr": "17.14",
-       "dep": "17.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 15,
-       "arr": "17.14",
-       "dep": "17.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 16,
-       "arr": "17.15",
-       "dep": "17.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
-       "idx": 17,
-       "arr": "17.17",
-       "dep": "17.17"
-      },
-      {
-       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
-       "idx": 18,
-       "arr": "17.21",
-       "dep": "17.21"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 22)",
-       "idx": 19,
-       "arr": "17.23",
-       "dep": "17.23"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
-       "idx": 20,
-       "arr": "17.24",
-       "dep": "17.24"
-      },
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 21,
-       "arr": "17.24",
-       "dep": "17.24"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "0515",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -3867,7 +3866,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": false,
@@ -4007,6 +4030,186 @@
       }
      ],
      "valid": true
+    },
+    {
+     "corsa": "0517",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "32 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-21",
+       "2026-12-22",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
+      ]
+     },
+     "reverse": false,
+     "variant": "SU5_51",
+     "stops": [
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 0,
+       "arr": "17.00",
+       "dep": "17.00"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 157)",
+       "idx": 1,
+       "arr": "17.00",
+       "dep": "17.00"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 11)",
+       "idx": 2,
+       "arr": "17.01",
+       "dep": "17.01"
+      },
+      {
+       "stop": "ENNA (Via S.Agata 82)",
+       "idx": 3,
+       "arr": "17.01",
+       "dep": "17.01"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 104)",
+       "idx": 4,
+       "arr": "17.02",
+       "dep": "17.02"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 210 (ex Vigorelli))",
+       "idx": 5,
+       "arr": "17.02",
+       "dep": "17.02"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 121))",
+       "idx": 6,
+       "arr": "17.03",
+       "dep": "17.03"
+      },
+      {
+       "stop": "ENNA (Via Pergusa(fronte Bonasera bibite))",
+       "idx": 7,
+       "arr": "17.04",
+       "dep": "17.04"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 8,
+       "arr": "17.06",
+       "dep": "17.06"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 9,
+       "arr": "17.07",
+       "dep": "17.07"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 10,
+       "arr": "17.08",
+       "dep": "17.08"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 11,
+       "arr": "17.10",
+       "dep": "17.10"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte 15))",
+       "idx": 12,
+       "arr": "17.11",
+       "dep": "17.11"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 13,
+       "arr": "17.12",
+       "dep": "17.12"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 14,
+       "arr": "17.14",
+       "dep": "17.14"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 15,
+       "arr": "17.14",
+       "dep": "17.14"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 16,
+       "arr": "17.15",
+       "dep": "17.15"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina(incr.Via delle Acacie))",
+       "idx": 17,
+       "arr": "17.17",
+       "dep": "17.17"
+      },
+      {
+       "stop": "PERGUSA (Strada Comunale 89 Siriano)",
+       "idx": 18,
+       "arr": "17.21",
+       "dep": "17.21"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 22)",
+       "idx": 19,
+       "arr": "17.23",
+       "dep": "17.23"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti (Campo Sportivo))",
+       "idx": 20,
+       "arr": "17.24",
+       "dep": "17.24"
+      },
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 21,
+       "arr": "17.24",
+       "dep": "17.24"
+      }
+     ],
+     "valid": true
     }
    ]
   },
@@ -4074,19 +4277,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -4094,7 +4286,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -4230,20 +4446,338 @@
      "valid": true
     },
     {
+     "corsa": "0550",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "22 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-21",
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
+      ]
+     },
+     "reverse": true,
+     "variant": "SU5_50",
+     "stops": [
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 0,
+       "arr": "8.30",
+       "dep": "8.30"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
+       "idx": 1,
+       "arr": "8.31",
+       "dep": "8.31"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
+       "idx": 2,
+       "arr": "8.32",
+       "dep": "8.32"
+      },
+      {
+       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
+       "idx": 3,
+       "arr": "8.37",
+       "dep": "8.37"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 4,
+       "arr": "8.39",
+       "dep": "8.39"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 5,
+       "arr": "8.39",
+       "dep": "8.39"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 6,
+       "arr": "8.40",
+       "dep": "8.40"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina 15)",
+       "idx": 7,
+       "arr": "8.41",
+       "dep": "8.41"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 8,
+       "arr": "8.42",
+       "dep": "8.42"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 9,
+       "arr": "8.44",
+       "dep": "8.44"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 10,
+       "arr": "8.45",
+       "dep": "8.45"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 11,
+       "arr": "8.46",
+       "dep": "8.46"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 153)",
+       "idx": 12,
+       "arr": "8.47",
+       "dep": "8.47"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
+       "idx": 13,
+       "arr": "8.48",
+       "dep": "8.48"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 139)",
+       "idx": 14,
+       "arr": "8.49",
+       "dep": "8.49"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 210))",
+       "idx": 15,
+       "arr": "8.50",
+       "dep": "8.50"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 104))",
+       "idx": 16,
+       "arr": "8.50",
+       "dep": "8.50"
+      },
+      {
+       "stop": "ENNA (Piazza Alessi)",
+       "idx": 17,
+       "arr": "8.52",
+       "dep": "8.52"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 2)",
+       "idx": 18,
+       "arr": "8.53",
+       "dep": "8.53"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 32)",
+       "idx": 19,
+       "arr": "8.54",
+       "dep": "8.54"
+      },
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 20,
+       "arr": "8.55",
+       "dep": "8.55"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "0534",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "9 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SU5_50",
+     "stops": [
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 0,
+       "arr": "12.00",
+       "dep": "12.00"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
+       "idx": 1,
+       "arr": "12.01",
+       "dep": "12.01"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
+       "idx": 2,
+       "arr": "12.02",
+       "dep": "12.02"
+      },
+      {
+       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
+       "idx": 3,
+       "arr": "12.07",
+       "dep": "12.07"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 4,
+       "arr": "12.09",
+       "dep": "12.09"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 5,
+       "arr": "12.09",
+       "dep": "12.09"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 6,
+       "arr": "12.10",
+       "dep": "12.10"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina 15)",
+       "idx": 7,
+       "arr": "12.11",
+       "dep": "12.11"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 8,
+       "arr": "12.12",
+       "dep": "12.12"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 9,
+       "arr": "12.14",
+       "dep": "12.14"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 10,
+       "arr": "12.15",
+       "dep": "12.15"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 11,
+       "arr": "12.16",
+       "dep": "12.16"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 153)",
+       "idx": 12,
+       "arr": "12.17",
+       "dep": "12.17"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
+       "idx": 13,
+       "arr": "12.18",
+       "dep": "12.18"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 139)",
+       "idx": 14,
+       "arr": "12.19",
+       "dep": "12.19"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 210))",
+       "idx": 15,
+       "arr": "12.20",
+       "dep": "12.20"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 104))",
+       "idx": 16,
+       "arr": "12.20",
+       "dep": "12.20"
+      },
+      {
+       "stop": "ENNA (Piazza Alessi)",
+       "idx": 17,
+       "arr": "12.22",
+       "dep": "12.22"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 2)",
+       "idx": 18,
+       "arr": "12.23",
+       "dep": "12.23"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 32)",
+       "idx": 19,
+       "arr": "12.24",
+       "dep": "12.24"
+      },
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 20,
+       "arr": "12.25",
+       "dep": "12.25"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "0538",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -4384,12 +4918,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates (merged templates)",
+      "raw": "20 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-23",
        "2026-12-24",
        "2026-12-25",
@@ -4398,7 +4928,18 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-01",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06",
+       "2027-01-07",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -4539,19 +5080,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -4559,7 +5089,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -4695,176 +5249,13 @@
      "valid": true
     },
     {
-     "corsa": "0534",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "7 exact dates (merged templates)",
-      "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
-       "2026-12-25",
-       "2026-12-26",
-       "2026-12-27"
-      ]
-     },
-     "reverse": true,
-     "variant": "SU5_50",
-     "stops": [
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 0,
-       "arr": "12.00",
-       "dep": "12.00"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
-       "idx": 1,
-       "arr": "12.01",
-       "dep": "12.01"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
-       "idx": 2,
-       "arr": "12.02",
-       "dep": "12.02"
-      },
-      {
-       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
-       "idx": 3,
-       "arr": "12.07",
-       "dep": "12.07"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 4,
-       "arr": "12.09",
-       "dep": "12.09"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 5,
-       "arr": "12.09",
-       "dep": "12.09"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 6,
-       "arr": "12.10",
-       "dep": "12.10"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina 15)",
-       "idx": 7,
-       "arr": "12.11",
-       "dep": "12.11"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 8,
-       "arr": "12.12",
-       "dep": "12.12"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 9,
-       "arr": "12.14",
-       "dep": "12.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 10,
-       "arr": "12.15",
-       "dep": "12.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 11,
-       "arr": "12.16",
-       "dep": "12.16"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 153)",
-       "idx": 12,
-       "arr": "12.17",
-       "dep": "12.17"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
-       "idx": 13,
-       "arr": "12.18",
-       "dep": "12.18"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 139)",
-       "idx": 14,
-       "arr": "12.19",
-       "dep": "12.19"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 210))",
-       "idx": 15,
-       "arr": "12.20",
-       "dep": "12.20"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 104))",
-       "idx": 16,
-       "arr": "12.20",
-       "dep": "12.20"
-      },
-      {
-       "stop": "ENNA (Piazza Alessi)",
-       "idx": 17,
-       "arr": "12.22",
-       "dep": "12.22"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 2)",
-       "idx": 18,
-       "arr": "12.23",
-       "dep": "12.23"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 32)",
-       "idx": 19,
-       "arr": "12.24",
-       "dep": "12.24"
-      },
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 20,
-       "arr": "12.25",
-       "dep": "12.25"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "0526",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "26 exact dates (merged templates)",
+      "raw": "42 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-13",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-20",
        "2026-12-21",
        "2026-12-22",
@@ -4876,7 +5267,37 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-10",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-17",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-24",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -5017,19 +5438,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -5037,7 +5447,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -5178,15 +5612,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -5327,19 +5764,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -5347,7 +5773,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -5488,19 +5938,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -5508,7 +5947,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -5644,24 +6107,13 @@
      "valid": true
     },
     {
-     "corsa": "0508",
+     "corsa": "0524",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -5669,7 +6121,205 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
+      ]
+     },
+     "reverse": true,
+     "variant": "SU5_50",
+     "stops": [
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 0,
+       "arr": "21.45",
+       "dep": "21.45"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
+       "idx": 1,
+       "arr": "21.46",
+       "dep": "21.46"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
+       "idx": 2,
+       "arr": "21.47",
+       "dep": "21.47"
+      },
+      {
+       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
+       "idx": 3,
+       "arr": "21.52",
+       "dep": "21.52"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 4,
+       "arr": "21.54",
+       "dep": "21.54"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 5,
+       "arr": "21.54",
+       "dep": "21.54"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 6,
+       "arr": "21.55",
+       "dep": "21.55"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina 15)",
+       "idx": 7,
+       "arr": "21.56",
+       "dep": "21.56"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 8,
+       "arr": "21.57",
+       "dep": "21.57"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 9,
+       "arr": "21.59",
+       "dep": "21.59"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 10,
+       "arr": "22.00",
+       "dep": "22.00"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 11,
+       "arr": "22.01",
+       "dep": "22.01"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 153)",
+       "idx": 12,
+       "arr": "22.02",
+       "dep": "22.02"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
+       "idx": 13,
+       "arr": "22.03",
+       "dep": "22.03"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 139)",
+       "idx": 14,
+       "arr": "22.04",
+       "dep": "22.04"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 210))",
+       "idx": 15,
+       "arr": "22.05",
+       "dep": "22.05"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 104))",
+       "idx": 16,
+       "arr": "22.05",
+       "dep": "22.05"
+      },
+      {
+       "stop": "ENNA (Piazza Alessi)",
+       "idx": 17,
+       "arr": "22.07",
+       "dep": "22.07"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 2)",
+       "idx": 18,
+       "arr": "22.08",
+       "dep": "22.08"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 32)",
+       "idx": 19,
+       "arr": "22.09",
+       "dep": "22.09"
+      },
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 20,
+       "arr": "22.10",
+       "dep": "22.10"
+      }
+     ],
+     "valid": true
+    },
+    {
+     "corsa": "0508",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "32 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-21",
+       "2026-12-22",
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-28",
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -5810,15 +6460,18 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -5954,328 +6607,13 @@
      "valid": true
     },
     {
-     "corsa": "0550",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "13 exact dates from Albatross validities",
-      "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22"
-      ]
-     },
-     "reverse": true,
-     "variant": "SU5_50",
-     "stops": [
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 0,
-       "arr": "8.30",
-       "dep": "8.30"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
-       "idx": 1,
-       "arr": "8.31",
-       "dep": "8.31"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
-       "idx": 2,
-       "arr": "8.32",
-       "dep": "8.32"
-      },
-      {
-       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
-       "idx": 3,
-       "arr": "8.37",
-       "dep": "8.37"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 4,
-       "arr": "8.39",
-       "dep": "8.39"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 5,
-       "arr": "8.39",
-       "dep": "8.39"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 6,
-       "arr": "8.40",
-       "dep": "8.40"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina 15)",
-       "idx": 7,
-       "arr": "8.41",
-       "dep": "8.41"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 8,
-       "arr": "8.42",
-       "dep": "8.42"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 9,
-       "arr": "8.44",
-       "dep": "8.44"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 10,
-       "arr": "8.45",
-       "dep": "8.45"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 11,
-       "arr": "8.46",
-       "dep": "8.46"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 153)",
-       "idx": 12,
-       "arr": "8.47",
-       "dep": "8.47"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
-       "idx": 13,
-       "arr": "8.48",
-       "dep": "8.48"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 139)",
-       "idx": 14,
-       "arr": "8.49",
-       "dep": "8.49"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 210))",
-       "idx": 15,
-       "arr": "8.50",
-       "dep": "8.50"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 104))",
-       "idx": 16,
-       "arr": "8.50",
-       "dep": "8.50"
-      },
-      {
-       "stop": "ENNA (Piazza Alessi)",
-       "idx": 17,
-       "arr": "8.52",
-       "dep": "8.52"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 2)",
-       "idx": 18,
-       "arr": "8.53",
-       "dep": "8.53"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 32)",
-       "idx": 19,
-       "arr": "8.54",
-       "dep": "8.54"
-      },
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 20,
-       "arr": "8.55",
-       "dep": "8.55"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "0542",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "7 exact dates (merged templates)",
-      "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
-       "2026-12-25",
-       "2026-12-26",
-       "2026-12-27"
-      ]
-     },
-     "reverse": true,
-     "variant": "SU5_50",
-     "stops": [
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 0,
-       "arr": "21.00",
-       "dep": "21.00"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
-       "idx": 1,
-       "arr": "21.01",
-       "dep": "21.01"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
-       "idx": 2,
-       "arr": "21.02",
-       "dep": "21.02"
-      },
-      {
-       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
-       "idx": 3,
-       "arr": "21.07",
-       "dep": "21.07"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 4,
-       "arr": "21.09",
-       "dep": "21.09"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 5,
-       "arr": "21.09",
-       "dep": "21.09"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 6,
-       "arr": "21.10",
-       "dep": "21.10"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina 15)",
-       "idx": 7,
-       "arr": "21.11",
-       "dep": "21.11"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 8,
-       "arr": "21.12",
-       "dep": "21.12"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 9,
-       "arr": "21.14",
-       "dep": "21.14"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 10,
-       "arr": "21.15",
-       "dep": "21.15"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 11,
-       "arr": "21.16",
-       "dep": "21.16"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 153)",
-       "idx": 12,
-       "arr": "21.17",
-       "dep": "21.17"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
-       "idx": 13,
-       "arr": "21.18",
-       "dep": "21.18"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 139)",
-       "idx": 14,
-       "arr": "21.19",
-       "dep": "21.19"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 210))",
-       "idx": 15,
-       "arr": "21.20",
-       "dep": "21.20"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 104))",
-       "idx": 16,
-       "arr": "21.20",
-       "dep": "21.20"
-      },
-      {
-       "stop": "ENNA (Piazza Alessi)",
-       "idx": 17,
-       "arr": "21.22",
-       "dep": "21.22"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 2)",
-       "idx": 18,
-       "arr": "21.23",
-       "dep": "21.23"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 32)",
-       "idx": 19,
-       "arr": "21.24",
-       "dep": "21.24"
-      },
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 20,
-       "arr": "21.25",
-       "dep": "21.25"
-      }
-     ],
-     "valid": true
-    },
-    {
      "corsa": "0520",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -6283,7 +6621,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -6419,20 +6781,23 @@
      "valid": true
     },
     {
-     "corsa": "0532",
+     "corsa": "0542",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "7 exact dates (merged templates)",
+      "raw": "10 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-06",
-       "2026-12-08",
-       "2026-12-13",
-       "2026-12-20",
        "2026-12-25",
        "2026-12-26",
-       "2026-12-27"
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
       ]
      },
      "reverse": true,
@@ -6441,289 +6806,128 @@
       {
        "stop": "PERGUSA (Via Apollo)",
        "idx": 0,
-       "arr": "11.00",
-       "dep": "11.00"
+       "arr": "21.00",
+       "dep": "21.00"
       },
       {
        "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
        "idx": 1,
-       "arr": "11.01",
-       "dep": "11.01"
+       "arr": "21.01",
+       "dep": "21.01"
       },
       {
        "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
        "idx": 2,
-       "arr": "11.02",
-       "dep": "11.02"
+       "arr": "21.02",
+       "dep": "21.02"
       },
       {
        "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
        "idx": 3,
-       "arr": "11.07",
-       "dep": "11.07"
+       "arr": "21.07",
+       "dep": "21.07"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 4,
-       "arr": "11.09",
-       "dep": "11.09"
+       "arr": "21.09",
+       "dep": "21.09"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
        "idx": 5,
-       "arr": "11.09",
-       "dep": "11.09"
+       "arr": "21.09",
+       "dep": "21.09"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
        "idx": 6,
-       "arr": "11.10",
-       "dep": "11.10"
+       "arr": "21.10",
+       "dep": "21.10"
       },
       {
        "stop": "ENNA BASSA (Via Pergusina 15)",
        "idx": 7,
-       "arr": "11.11",
-       "dep": "11.11"
+       "arr": "21.11",
+       "dep": "21.11"
       },
       {
        "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
        "idx": 8,
-       "arr": "11.12",
-       "dep": "11.12"
+       "arr": "21.12",
+       "dep": "21.12"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
        "idx": 9,
-       "arr": "11.14",
-       "dep": "11.14"
+       "arr": "21.14",
+       "dep": "21.14"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
        "idx": 10,
-       "arr": "11.15",
-       "dep": "11.15"
+       "arr": "21.15",
+       "dep": "21.15"
       },
       {
        "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
        "idx": 11,
-       "arr": "11.16",
-       "dep": "11.16"
+       "arr": "21.16",
+       "dep": "21.16"
       },
       {
        "stop": "ENNA (Via Pergusa 153)",
        "idx": 12,
-       "arr": "11.17",
-       "dep": "11.17"
+       "arr": "21.17",
+       "dep": "21.17"
       },
       {
        "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
        "idx": 13,
-       "arr": "11.18",
-       "dep": "11.18"
+       "arr": "21.18",
+       "dep": "21.18"
       },
       {
        "stop": "ENNA (Via Pergusa 139)",
        "idx": 14,
-       "arr": "11.19",
-       "dep": "11.19"
+       "arr": "21.19",
+       "dep": "21.19"
       },
       {
        "stop": "ENNA (Via Pergusa (fronte 210))",
        "idx": 15,
-       "arr": "11.20",
-       "dep": "11.20"
+       "arr": "21.20",
+       "dep": "21.20"
       },
       {
        "stop": "ENNA (Via Pergusa (fronte 104))",
        "idx": 16,
-       "arr": "11.20",
-       "dep": "11.20"
+       "arr": "21.20",
+       "dep": "21.20"
       },
       {
        "stop": "ENNA (Piazza Alessi)",
        "idx": 17,
-       "arr": "11.22",
-       "dep": "11.22"
+       "arr": "21.22",
+       "dep": "21.22"
       },
       {
        "stop": "ENNA (Corso Sicilia 2)",
        "idx": 18,
-       "arr": "11.23",
-       "dep": "11.23"
+       "arr": "21.23",
+       "dep": "21.23"
       },
       {
        "stop": "ENNA (Corso Sicilia 32)",
        "idx": 19,
-       "arr": "11.24",
-       "dep": "11.24"
+       "arr": "21.24",
+       "dep": "21.24"
       },
       {
        "stop": "ENNA (Terminal Bus Viale Diaz 80)",
        "idx": 20,
-       "arr": "11.25",
-       "dep": "11.25"
-      }
-     ],
-     "valid": true
-    },
-    {
-     "corsa": "0524",
-     "service": {
-      "days": "explicit",
-      "school": null,
-      "season": null,
-      "raw": "19 exact dates (merged templates)",
-      "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
-       "2026-12-21",
-       "2026-12-22",
-       "2026-12-23",
-       "2026-12-24",
-       "2026-12-28",
-       "2026-12-29",
-       "2026-12-30",
-       "2026-12-31"
-      ]
-     },
-     "reverse": true,
-     "variant": "SU5_50",
-     "stops": [
-      {
-       "stop": "PERGUSA (Via Apollo)",
-       "idx": 0,
-       "arr": "21.45",
-       "dep": "21.45"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
-       "idx": 1,
-       "arr": "21.46",
-       "dep": "21.46"
-      },
-      {
-       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
-       "idx": 2,
-       "arr": "21.47",
-       "dep": "21.47"
-      },
-      {
-       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
-       "idx": 3,
-       "arr": "21.52",
-       "dep": "21.52"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 4,
-       "arr": "21.54",
-       "dep": "21.54"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
-       "idx": 5,
-       "arr": "21.54",
-       "dep": "21.54"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
-       "idx": 6,
-       "arr": "21.55",
-       "dep": "21.55"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusina 15)",
-       "idx": 7,
-       "arr": "21.56",
-       "dep": "21.56"
-      },
-      {
-       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
-       "idx": 8,
-       "arr": "21.57",
-       "dep": "21.57"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
-       "idx": 9,
-       "arr": "21.59",
-       "dep": "21.59"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
-       "idx": 10,
-       "arr": "22.00",
-       "dep": "22.00"
-      },
-      {
-       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
-       "idx": 11,
-       "arr": "22.01",
-       "dep": "22.01"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 153)",
-       "idx": 12,
-       "arr": "22.02",
-       "dep": "22.02"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
-       "idx": 13,
-       "arr": "22.03",
-       "dep": "22.03"
-      },
-      {
-       "stop": "ENNA (Via Pergusa 139)",
-       "idx": 14,
-       "arr": "22.04",
-       "dep": "22.04"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 210))",
-       "idx": 15,
-       "arr": "22.05",
-       "dep": "22.05"
-      },
-      {
-       "stop": "ENNA (Via Pergusa (fronte 104))",
-       "idx": 16,
-       "arr": "22.05",
-       "dep": "22.05"
-      },
-      {
-       "stop": "ENNA (Piazza Alessi)",
-       "idx": 17,
-       "arr": "22.07",
-       "dep": "22.07"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 2)",
-       "idx": 18,
-       "arr": "22.08",
-       "dep": "22.08"
-      },
-      {
-       "stop": "ENNA (Corso Sicilia 32)",
-       "idx": 19,
-       "arr": "22.09",
-       "dep": "22.09"
-      },
-      {
-       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
-       "idx": 20,
-       "arr": "22.10",
-       "dep": "22.10"
+       "arr": "21.25",
+       "dep": "21.25"
       }
      ],
      "valid": true
@@ -6734,19 +6938,8 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "19 exact dates (merged templates)",
+      "raw": "32 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
        "2026-12-22",
        "2026-12-23",
@@ -6754,7 +6947,31 @@
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-02",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -6890,22 +7107,165 @@
      "valid": true
     },
     {
+     "corsa": "0532",
+     "service": {
+      "days": "explicit",
+      "school": null,
+      "season": null,
+      "raw": "10 exact dates (merged templates)",
+      "explicit_dates": [
+       "2026-12-25",
+       "2026-12-26",
+       "2026-12-27",
+       "2027-01-01",
+       "2027-01-03",
+       "2027-01-06",
+       "2027-01-10",
+       "2027-01-17",
+       "2027-01-24",
+       "2027-01-31"
+      ]
+     },
+     "reverse": true,
+     "variant": "SU5_50",
+     "stops": [
+      {
+       "stop": "PERGUSA (Via Apollo)",
+       "idx": 0,
+       "arr": "11.00",
+       "dep": "11.00"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti(fronte Campo Sportivo))",
+       "idx": 1,
+       "arr": "11.01",
+       "dep": "11.01"
+      },
+      {
+       "stop": "PERGUSA (Viale dei Miti 27 (rifornimento))",
+       "idx": 2,
+       "arr": "11.02",
+       "dep": "11.02"
+      },
+      {
+       "stop": "ENNA BASSA (Via Giuseppe D'Angelo)",
+       "idx": 3,
+       "arr": "11.07",
+       "dep": "11.07"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 4,
+       "arr": "11.09",
+       "dep": "11.09"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (Ospedale))",
+       "idx": 5,
+       "arr": "11.09",
+       "dep": "11.09"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina (fronte Via Acacie))",
+       "idx": 6,
+       "arr": "11.10",
+       "dep": "11.10"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusina 15)",
+       "idx": 7,
+       "arr": "11.11",
+       "dep": "11.11"
+      },
+      {
+       "stop": "ENNA BASSA (Terminal Bus - Via L.da Vinci 5)",
+       "idx": 8,
+       "arr": "11.12",
+       "dep": "11.12"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (sottopassaggio))",
+       "idx": 9,
+       "arr": "11.14",
+       "dep": "11.14"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa(PizzeriaPinocchio))",
+       "idx": 10,
+       "arr": "11.15",
+       "dep": "11.15"
+      },
+      {
+       "stop": "ENNA BASSA (Via Pergusa (Natura Viva))",
+       "idx": 11,
+       "arr": "11.16",
+       "dep": "11.16"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 153)",
+       "idx": 12,
+       "arr": "11.17",
+       "dep": "11.17"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 157 (Bonasera bibite))",
+       "idx": 13,
+       "arr": "11.18",
+       "dep": "11.18"
+      },
+      {
+       "stop": "ENNA (Via Pergusa 139)",
+       "idx": 14,
+       "arr": "11.19",
+       "dep": "11.19"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 210))",
+       "idx": 15,
+       "arr": "11.20",
+       "dep": "11.20"
+      },
+      {
+       "stop": "ENNA (Via Pergusa (fronte 104))",
+       "idx": 16,
+       "arr": "11.20",
+       "dep": "11.20"
+      },
+      {
+       "stop": "ENNA (Piazza Alessi)",
+       "idx": 17,
+       "arr": "11.22",
+       "dep": "11.22"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 2)",
+       "idx": 18,
+       "arr": "11.23",
+       "dep": "11.23"
+      },
+      {
+       "stop": "ENNA (Corso Sicilia 32)",
+       "idx": 19,
+       "arr": "11.24",
+       "dep": "11.24"
+      },
+      {
+       "stop": "ENNA (Terminal Bus Viale Diaz 80)",
+       "idx": 20,
+       "arr": "11.25",
+       "dep": "11.25"
+      }
+     ],
+     "valid": true
+    },
+    {
      "corsa": "0502",
      "service": {
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "11 exact dates from Albatross validities",
+      "raw": "2 exact dates from Albatross validities",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
        "2026-12-21",
        "2026-12-22"
       ]
@@ -7138,14 +7498,33 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "6 exact dates from Albatross validities",
+      "raw": "25 exact dates (merged templates)",
       "explicit_dates": [
        "2026-12-23",
        "2026-12-24",
        "2026-12-28",
        "2026-12-29",
        "2026-12-30",
-       "2026-12-31"
+       "2026-12-31",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-07",
+       "2027-01-08",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29"
       ]
      },
      "reverse": true,
@@ -7376,21 +7755,30 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -7531,21 +7919,30 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
@@ -7686,21 +8083,30 @@
       "days": "explicit",
       "school": null,
       "season": null,
-      "raw": "13 exact dates from Albatross validities",
+      "raw": "22 exact dates (merged templates)",
       "explicit_dates": [
-       "2026-12-07",
-       "2026-12-09",
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-12",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16",
-       "2026-12-17",
-       "2026-12-18",
-       "2026-12-19",
        "2026-12-21",
-       "2026-12-22"
+       "2026-12-22",
+       "2027-01-08",
+       "2027-01-09",
+       "2027-01-11",
+       "2027-01-12",
+       "2027-01-13",
+       "2027-01-14",
+       "2027-01-15",
+       "2027-01-16",
+       "2027-01-18",
+       "2027-01-19",
+       "2027-01-20",
+       "2027-01-21",
+       "2027-01-22",
+       "2027-01-23",
+       "2027-01-25",
+       "2027-01-26",
+       "2027-01-27",
+       "2027-01-28",
+       "2027-01-29",
+       "2027-01-30"
       ]
      },
      "reverse": true,
