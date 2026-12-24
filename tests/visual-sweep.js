@@ -12,12 +12,12 @@
 */
 'use strict';
 const { chromium } = require('playwright');
-const VS = 'C:/Users/micon/dev/visual-sweep/';
+const VS = require('path').join(__dirname, '../../mangonese-shared/visual-sweep/'); // mangonese-shared sits beside this repo, on the PC and in cloud sessions
 const { createSweep } = require(VS + 'sweep.js');
 const { explore, DENY } = require(VS + 'explore.js');
 
 const BASE = process.env.BASE || 'https://it.mangonese.dev/';
-const deny = new RegExp(DENY.source + '|back ?up|restore|cached|erase|choose on map|my location|tickets?|buy', 'i');
+const deny = new RegExp(DENY.source + '|back ?up|restore|cached|erase|choose on map|my location|tickets?|buy|google|sign ?in', 'i');
 const TRACE = (m) => { if (process.env.TRACE) console.log(m); };
 
 function tomorrow10() {
@@ -51,7 +51,11 @@ function tomorrow10() {
       await page.keyboard.press('Escape'); await pause(350);
     }
   };
-  const goTab = async (t) => { await closeAll(); await page.click('#nav-' + t); await pause(700); await page.evaluate(() => window.scrollTo(0, 0)); };
+  // Settings is a full page over the tabs since the gesture standard: step back until the target button shows
+  const goTab = async (t) => {
+    await closeAll();
+    for (let i = 0; i < 3 && !(await page.isVisible('#nav-' + t)); i++) { await page.goBack().catch(() => {}); await pause(500); }
+    await page.click('#nav-' + t); await pause(700); await page.evaluate(() => window.scrollTo(0, 0)); };
   const pick = async (inputSel, text) => {
     await page.fill(inputSel, text);
     const row = inputSel.replace('-input', '-suggest') + ' *:has-text("' + text + '")';
@@ -102,11 +106,12 @@ function tomorrow10() {
     await pause(1500);
     await sweep.shot('plan/route-sheet');
     await explore(sweep, { prefix: 'plan/route-sheet', root: '.sheet-overlay.show', deny, max: 8, reset: async () => {
-      await closeAll(); await page.evaluate(() => window.scrollTo(0, 0));
+      await closeAll(); if (!(await page.isVisible('#results .leg-strip >> nth=0'))) await goTab('home'); // a leg can open the Map tab
+      await page.evaluate(() => window.scrollTo(0, 0));
       await page.click('#results .leg-strip >> nth=0'); await page.waitForSelector('.sheet-title', { timeout: 15000 }); await pause(900);
     } });
     await closeAll();
-    await explore(sweep, { prefix: 'plan/results', root: '#results', deny, max: 10, skip: '.leg-strip', reset: async () => { await closeAll(); await page.evaluate(() => window.scrollTo(0, 0)); } });
+    await explore(sweep, { prefix: 'plan/results', root: '#results', deny, max: 10, skip: '.leg-strip', reset: async () => { await closeAll(); if (!(await page.isVisible('#results .leg-strip >> nth=0'))) await goTab('home'); await page.evaluate(() => window.scrollTo(0, 0)); } });
   } catch (e) { console.log('plan failed:', e.message.slice(0, 160)); await sweep.shot('plan/FAILED'); }
   try { await runPlan('Catania', 'Taormina'); await sweep.shot('plan/catania-taormina'); } catch (e) { console.log('plan 2 failed:', e.message.slice(0, 120)); }
 
@@ -150,7 +155,8 @@ function tomorrow10() {
   await closeAll();
   try {
     await goTab('map'); await pause(1500);
-    for (let i = 0; i < 7; i++) { await page.click('.leaflet-control-zoom-out'); await pause(450); }
+    await page.mouse.move(195, 420); // the map has no zoom buttons any more: wheel out
+    for (let i = 0; i < 9; i++) { await page.mouse.wheel(0, 300); await pause(450); }
     await pause(2500);
     await sweep.shot('map/island', { fullPage: false });
     const hub = await page.$('.hub-pin .hub-glyph');
@@ -177,7 +183,8 @@ function tomorrow10() {
     await page.fill('#from-input', 'Palermo'); await pause(1500);
     await sweep.shot('offline/typing', { fullPage: false });
     await page.fill('#to-input', 'Catania'); await pause(400);
-    if (await page.isVisible('#search-btn')) await page.click('#search-btn'); else await page.press('#to-input', 'Enter');
+    await page.evaluate(() => document.activeElement && document.activeElement.blur()); await pause(400); // the suggestion list covers Search
+    if (await page.isVisible('#search-btn')) await page.click('#search-btn', { timeout: 5000 }).catch(() => page.press('#to-input', 'Enter')); else await page.press('#to-input', 'Enter');
     await pause(3500);
     await sweep.shot('offline/search');
   } catch (e) { console.log('offline search failed:', e.message.slice(0, 100)); }
@@ -186,7 +193,7 @@ function tomorrow10() {
   await ctx.unroute('**/api/**');
 
   // ── DESKTOP ──
-  const dctx = await mk({ width: 1280, height: 900 });
+  const dctx = await mk({ width: 1440, height: 900 });
   const dp = await dctx.newPage();
   await dp.goto(BASE, { waitUntil: 'load' }); await dp.waitForTimeout(3000);
   for (const t of ['home', 'saved', 'map', 'settings']) {
